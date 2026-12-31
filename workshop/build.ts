@@ -62,7 +62,7 @@ if (isMainThread && import.meta.main) {
   await fetchSources(); say('sources are complete and unchanged');
   const maps = readMaps(), events = readEvents(), wrong = problems(maps, events);
   const { enough, printReport, regionBoxes } = await import('./report.ts');
-  rmSync(OUT, { recursive: true, force: true });
+  rmSync(OUT, { recursive: true, force: true }); mkdirSync(OUT, { recursive: true });
 
   const jobs: Job[] = maps.map((map) => ({ map }));
   const samples = process.argv.includes('--samples');
