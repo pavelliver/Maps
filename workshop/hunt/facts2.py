@@ -31,7 +31,6 @@ F={
 'ryogoku':('A bridge crosses the Sumida river. Ryōgoku Bridge was built after the fire of 1657.','Ryōgoku Bridge',['165\\d|166\\d']),
 'nagasaki':('A small fan-shaped island lies off Nagasaki: Dejima. The Dutch were sent there in 1641.','Dejima',['1641']),
 'nijo':('Nijō Castle stands in the west of the city. The shogun finished it in 1626.','Nijō Castle',['1626']),
-'odoi':('An earth wall runs around the city. Hideyoshi had it built in 1591.','Odoi',['1591']),
 'vienna83':('Many places on the lower Danube lie in Ottoman hands. The siege of Vienna failed in 1683 and the tide turned.','Battle of Vienna',['1683']),
 'budaback':('Ottoman and imperial armies fight along the Danube. Buda was won back in 1686.','Siege of Buda (1686)',['1686']),
 'skane':('The south of today\'s Sweden is coloured as Swedish. Denmark gave it up in 1658.','Treaty of Roskilde',['1658']),
@@ -80,8 +79,6 @@ F={
 'champmars':('The Champ de Mars and the École Militaire are missing. The school was founded in 1751.','École militaire',['175[01]']),
 'custom':('The new Custom House stands on the north quay. It was finished in 1791.','The Custom House',['1791']),
 'canaldub':('The Royal and Grand Canals circle the city. Work on the Royal Canal began in 1790.','Royal Canal of Ireland',['1790|1789']),
-'moscow':('The Kremlin and the rings of walls are clear. Moscow\'s outer customs wall was set up in 1742.','Kamer-Kollezhsky Wall',['174\\d']),
-'mainz':('Two circles show the path of an eclipse.','Solar eclipse of July 25, 1748',['1748']),
 'thirteen':('Switzerland has thirteen cantons. The number stayed the same from 1513 to 1798.','Old Swiss Confederacy',['1513','1798']),
 'venarm':('The text is Armenian, printed by the monks on San Lazzaro in Venice. They came there in 1717.','San Lazzaro degli Armeni',['1717']),
 'savoy93':('Savoy is shown as a duchy with its own king. France annexed it in 1792.','Savoy',['1792']),
@@ -99,5 +96,4 @@ F={
 'hudsonwar':('The seat of war lies along the Hudson. Burgoyne\'s army surrendered at Saratoga in 1777.','Battles of Saratoga',['1777']),
 'saussure':('Guinea is split among coasts named for ivory, gold and slaves. Britain ended its slave trade in 1807.','Slave Trade Act 1807',['1807']),
 'park':('Mungo Park\'s route to the Niger is drawn. He reached the river in 1796.','Mungo Park (explorer)',['1796']),
-'rennell':('James Rennell drew this map for the African Association, founded in 1788.','African Association',['1788']),
 }

@@ -1,0 +1,35 @@
+2013593292|1812|Persia and Afghanistan, by Pierre Lapie|Pierre Lapie|1850|Europe|2|29,21.5 gulistan|87.5,43 kashmir19
+2015591084|1813|Napoleon's march to Moscow, for Robert Ker Porter|Edward Orme, for Robert Ker Porter|1848|Europe|1|88,46 moscowfire|12.5,21 porter13
+86694260|1815|Persia, by Aaron Arrowsmith|Aaron Arrowsmith|1823|Europe|2|13,80 malcolm15|34.5,41 tehran
+2004629235|1815|Korea and Japan, by John Thomson|John Thomson|1840|Europe|2|13,45 hall16|80,35 perry
+2009583840|1816|North and West Africa, by John H. Eddy|John H. Eddy|1817|North America|2|17,88 riley15|40,56 kong2|60,69 nonigermouth
+2004629007|1816|Spanish Central America, by John Thomson|John Thomson|1840|Europe|2|20,83 centram21|76,75 panrail
+78692118|1817|The whole world, by John Melish|John Melish|1822|North America|2|84,60 austname|46,78 noantarc
+2018588065|1818|India, by Aaron Arrowsmith for Alexander Allan|Aaron Arrowsmith|1823|Europe|2|65,45 maratha18|20,22 punjab49
+2018688636|1820|The Kingdom of Poland, by the Russian army|Russian army topographers||Europe|2|47,14 congpol|37,88 krakow
+2005625320|1820|Africa, by Adrien Brué|Adrien-Hubert Brué|1832|Europe|2|15,81 monsieur|38,39 kong2|64,47 novict
+2008622175|1820|The United States, by John Melish|John Melish|1822|North America|1|83,21 maine20|44,47.5 arkansas19|87,58.5 mexsp
+2010589530|1820|The Black Sea in Armenian and Turkish, from San Lazzaro|Mekhitarist monks in Venice||Europe|2|13,20 venarm|78,52 adrian29
+2003682775|1821|Brazil, a map from the last year of Portuguese rule|Unknown maker||Latin America|1|79,76 brazil22|24,19 grancol
+2010593159|1826|The United States of Mexico, by Henry S. Tanner|Henry Schenck Tanner|1858|North America|1|83,14 mexrep|60,44 texas36|15,20 california48
+2009582744|1828|The Bay of Naples, by Giovanni Enrico Westphal|Johann Heinrich Westphal|1831|Europe|2|61.2,46.7 pompeii|41,49 railnaples
+99463787|1833|The world, drawn by the pupil Mary Van Schaack|Mary Van Schaack||North America|2|89,65 austname|28,82 noantarc
+2006458642|1834|China, after d'Anville and Karl Gützlaff|Karl Gützlaff, after Jean-Baptiste d'Anville|1851|North America|2|44.5,17 gutz|62,86 nohk
+2003627056|1834|Brazil, by David H. Burr|David H. Burr|1875|North America|2|26,57 bolivia25|80,85.5 brazil22b
+2006626074|1835|Iran and Central Asia, by Adolf Stieler's atlas|Julius Ludwig Grimm, for Stieler's atlas|1834|Europe|2|90.6,88.4 lahore49|60,22 khiva
+98688304|1839|The United States, by David H. Burr|David H. Burr|1875|North America|1|15,14 oregon46|52.9,29.2 iowa38|44,62 texas45
+2006627705|1840|Persia, Kabul and the Punjab, by Thunot Duvotenay|Thunot Duvotenay|1875|Europe|2|87,21 pendjab|64,45 kabul39
+2006629414|1840|China and Japan, by Jeremiah Greenleaf|Jeremiah Greenleaf|1864|North America|2|76,25 amur58|57,83 nohk
+2006458652|1840|Korea, after a Japanese map|After a Japanese original, published by Philipp Franz von Siebold|1866|Europe|3|83,36 siebold|50,55 korea76
+98687123|1842|The Cape of Good Hope, by John Arrowsmith|John Arrowsmith|1873|Europe|2|81.5,55 natal43|58,36 trek
+2003627035|1842|Afghanistan and north-western India, by Carl Zimmermann|Carl Zimmermann||Europe|2|56,30 retreat42|68,44 punjab49
+2014592610|1843|Palestine, by William Hughes|William Hughes|1876|Europe|2|20,16 sduk|81,81 jerusalem60
+2006635533|1843|China and Japan, by Heinrich Berghaus|Heinrich Berghaus|1884|Europe|2|87.5,89 klaproth|80,25 amur58
+99447835|1844|The Arctic and the North Pacific, by the Russian navy|Hydrographic department of the Russian navy||Europe|2|70,47 alaska67|18,75 amur58b
+2021668552|1845|Arabia, from Meyer's atlas|Carl Christian Franz Radefeld|1874|Europe|2|48,79 aden39|23,20 suez69
+2012593364|1847|The United States of Mexico, by John Disturnell|John Disturnell|1877|North America|1|78,14 disturnell|15,25 california48
+98685386|1847|The United States and Mexico, by Doolittle and Munson|Doolittle and Munson||North America|1|22,45 california48|24,13 oregon46b
+2006629423|1847|The Chinese Empire, by Samuel Wells Williams|Samuel Wells Williams|1884|North America|2|10,80 fiveports|75,15 amur58
+2012590218|1849|Europe, by Samuel Augustus Mitchell|Samuel Augustus Mitchell|1868|North America|2|13,22 germconf|40.4,70 italy61
+2007626897|1849|The United States with eagle and vines, by J. H. Colton|Joseph Hutchins Colton|1893|North America|1|17,28 california50|25,45 mexces
+2018588008|1850|Central America and the ways to the Pacific, by John Disturnell|John Disturnell|1877|North America|2|65,12 goldrush|90,30 panrail|58,40 mosquito

@@ -1,0 +1,36 @@
+2018694086|1775|The Siberian governorate, by Johann Treskot|Johann Friedrich Treskot|1786|Europe|3|78,26 sibgub|80,56 irkgub
+74696185|1775|California and the Russian discoveries, printed by Sayer and Bennett|Robert Sayer and John Bennett|1794|Europe|2|10,17 alaskaisl|35.5,23 beringtrack2
+77695833|1776|Saint Petersburg, by Christoph Melchior Roth|Christoph Melchior Roth|1798|Europe|2|77.3,14.7 cath3|46.3,52 admir
+2018694064|1776|Eastern Siberia, by Johann Treskot|Johann Friedrich Treskot|1786|Europe|3|19,20 irkgub|61,76 sakhsmall
+2004631556|1777|British North America, after Rigobert Bonne|Rigobert Bonne, printed by Schreiber in Leipzig|1794|Europe|2|50,68 colonies|17,12 colonies2
+gm71005448|1777|The seat of war in America, from the Courier de l'Europe|Courier de l'Europe||Europe|1|54,82 hudsonwar|63,6.7 courier
+2003684535|1783|The Amazon and New Granada, by Francisco Requena|Francisco Requena|1824|Latin America|2|21,17 viceg|20,31 amazon
+2004626925|1783|The British Isles with all their kings, by Louis Brion de la Tour|Louis Brion de la Tour|1803|Europe|2|47,10 union|32,57 union2
+gm71005486|1783|The United States, by John Wallis|John Wallis|1818|Europe|1|85.5,63.5 flag77|82,72 us83
+74693119|1783|The United States and British America, by Samuel Dunn|Samuel Dunn|1794|Europe|1|15,15 list13|73,85 us83
+2021668347|1785|Lisbon, by Francisco Milcent|Francisco D. Milcent||Europe|2|52,80 quake|54.9,85.2 jose75
+88690943|1786|The Russian Empire under Catherine the Great|Unknown maker in Russia||Europe|2|9,80 namest|13,70 crim83
+98687103|1786|The Old World, by William Faden|William Faden|1836|Europe|2|83,59 nobotany|78,69 vandj
+2001621056|1786|Europe in Armenian, by Elia Endasian|Elia Endasian, printed by the Mekhitarist monks in Venice|1789|Europe|2|16.8,10 balloon|18,23 venarm
+2001621055|1787|Asia in Armenian, by Elia Endasian|Elia Endasian, printed by the Mekhitarist monks in Venice|1789|Europe|2|18,72 venarm|67,46 jeso
+74693201|1787|Canada and the United States, by S. Hollingsworth|S. Hollingsworth||Europe|2|76,74 us83|47,42 nover
+2018588017|1789|The Austrian Netherlands, by William Faden|William Faden|1836|Europe|2|40,3 austneth|72,53 liege
+2021668417|1789|A new Paris, planned by Charles de Wailly|Charles de Wailly|1798|Europe|2|68.5,53.7 bastille2|22.6,35 concorde
+77694186|1791|The whole world, by Carington Bowles|Carington Bowles|1793|Europe|2|50,24 bougain|30,40 usgreen
+2018588009|1792|The marches against Tipu Sultan, by James Rennell|James Rennell|1830|Europe|2|9,80 tipu|38,24 mysore
+2018588063|1793|Savoy and Piedmont, by Johann Martin Will|Johann Martin Will|1806|Europe|2|86,16 savoy93|10,37 depart
+2018588069|1793|The seat of war in northern France|Printed in the Strand, London||Europe|2|9.5,22 coalit|45,46 depart
+2017585681|1794|The whole world with the seasons, by Samuel Dunn|Samuel Dunn|1794|Europe|2|86,64 dunnproj|82,68 vandj
+2021668549|1794|Arabia, after d'Anville, printed by Laurie and Whittle|Jean-Baptiste Bourguignon d'Anville, printed by Laurie and Whittle|1782|Europe|2|84,14.5 niebuhr|60,60 wahhabi
+2011589604|1794|India and Southeast Asia, by Thomas Jefferys|Thomas Jefferys, printed by Laurie and Whittle|1771|Europe|2|88,14 peace83|33,44 sindhia
+98687102|1795|The whole world, by Mathew Carey|Mathew Carey|1839|North America|2|51,2 carey|24,84 cooktracks|88,75 vandj
+2002628198|1796|Macau, for the British embassy to China|Benjamin Baker, after William Alexander||Europe|2|82,14 macao|60,45 macau2
+2021668391|1797|Sweden and Finland, by Samuel Gustaf Hermelin|Samuel Gustaf Hermelin, engraved by Fredrik Akrel|1820|Europe|1|25,17 gustav4|62,52 finswe
+2004629002|1797|Ireland, by Daniel Augustus Beaufort|Daniel Augustus Beaufort|1821|Europe|2|81,87 geo3pat|19,14 geo3pat2
+2004626017|1797|Dublin, by William Faden|William Faden|1836|Europe|2|66.5,39 custom|13,19 canaldub|36,49 fourcourts
+2009583841|1798|North Africa, by James Rennell|James Rennell|1830|Europe|2|30,63 kongmtn|87,13 park2
+2003630537|1799|The whole world, by Thomas Kitchin and John Evans|Thomas Kitchin, printed by John Evans|1784|Europe|2|50.5,21 bougain|87,65 nobotany|88,77 vandj
+2018588040|1800|The German Empire in its circles, by Hérisson|Eustache Hérisson||Europe|2|89,14 holyrom|21,40 frenchrhine
+2010587000|1804|Africa, by Johann Christoph Matthias Reinecke|Johann Christoph Matthias Reinecke|1818|Europe|2|30,38 kong2|40,46 nonigermouth
+2017585655|1810|The whole world, by Neely and Jones|Neely and Jones||North America|2|21,33 louisus|15,24 macken|88,79 bass
+2018588030|1812|The seat of war in northern Europe, by John Stockdale|John Stockdale|1814|Europe|1|13,10 napol12|37,43 finrus|13,46 norden

@@ -1,0 +1,24 @@
+99466740|1685|The Mediterranean, by William Berry|William Berry, after Nicolas Sanson|1718|Europe|1|13,86 james2|92,5 sansonp
+2025367152|1685|The Danube from source to sea, by Johann Ulrich Krauss|Johann Ulrich Krauss|1719|Europe|2|80,20 vienna83b|48,38 budaback
+99446209|1685|North America, by Philip Lea|Philip Lea|1700|Europe|1|14,54 calisle|64,55 pensylv2
+2021668279|1686|Kyoto, published by Hayashi Yoshinaga|Hayashi Yoshinaga||Japan|3|27.5,43.5 nijo|74,65 daibutsu
+2021668530|1688|The Kingdom of Sweden, by Carl Gripenhielm|Carl Gripenhielm|1694|Europe|2|17,85 skane|62,78 swedbalt
+2021668531|1689|Serbia, by Giacomo Cantelli da Vignola|Giacomo Cantelli da Vignola|1695|Europe|2|34.3,14.3 belgr88|11,82 cantelli
+2021668595|1690-1699|Post roads of France, by Alexis-Hubert Jaillot|Alexis-Hubert Jaillot|1712|Europe|2|92.5,32.3 fortlouis|84,26 sarlouis
+gm71005210|1691|Japan, by Ishikawa Ryūsen|Ishikawa Ryūsen||Japan|3|10,68 dutchship|45,93 tokug
+2006627251|1694|The whole world, by Alexis-Hubert Jaillot|Alexis-Hubert Jaillot|1712|Europe|1|49,16 dauphin|22,44 calisle
+2017585680|1700|The whole world, by Claude-Auguste Berey after Delisle|Claude-Auguste Berey, after Guillaume Delisle|1730|Europe|2|50,24 chartres|87,60 newholland
+2006629779|1702|The whole world, by William Godson and George Willdey|William Godson, for George Willdey|1737|Europe|2|25.5,40 calisle|81,56 newholland
+2017585646|1703|The whole world, by Pieter van der Aa|Pieter van der Aa|1733|Europe|2|14.5,64 tasman|90,61 newholland
+99446168|1706|Tartary, by Guillaume Delisle|Guillaume Delisle|1726|Europe|2|77,31 nerch|85,24 nokamch
+96685908|1710|The Buddhist world, by the monk Hōtan|Hōtan|1738|Japan|3|50,45 jambu|6,41 europeisl
+87691568|1711|America, by Henry Overton|Henry Overton|1751|Europe|1|15,82 anne|37,33 calisle
+gm71005443|1711|South America for the South Sea Company, by Herman Moll|Herman Moll|1732|Europe|1|70,41 southsea|50,6 harley
+99446137|1715|North America with the beaver colony, by Herman Moll|Herman Moll|1732|Europe|1|14,23 somers|35,60 calisle|62,67 nogeorgiausa
+2017585644|1718|The whole world, by Nicolas de Fer|Nicolas de Fer|1720|Europe|2|20,38 calisle|43,9 defer
+2005627023|1720|The whole world, by Guillaume Delisle|Guillaume Delisle|1726|Europe|2|86,11 delisle18|25,43 calpen2|19,34 nobering
+2004629243|1724|The Persian Empire, by Johann Baptist Homann|Johann Baptist Homann|1724|Europe|2|18,82 homann15|51,62 isfahan
+2013593203|1731|Paris and its surroundings, by Roussel|Roussel||Europe|3|39,53 champmars2|53,26 invalides2
+2013585226|1734|The Philippines, by Pedro Murillo Velarde and Nicolás de la Cruz Bagay|Pedro Murillo Velarde, engraved by Nicolás de la Cruz Bagay|1771|Southeast Asia|2|69,25 tamon|58,92 lazar
+80695489|1741|Kyoto with the hills around it, by Hayashi Yoshinaga|Hayashi Yoshinaga||Japan|3|43.5,61.5 nijo50|30,50 kyoto88
+96687096|1743|Guinea and the land of the blacks, by the Homann heirs|Homann heirs, after Jean-Baptiste d'Anville|1782|Europe|2|60,50 dahomey|40,33 nigerwest|27.7,4.8 homheirs

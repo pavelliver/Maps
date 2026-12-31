@@ -1,0 +1,24 @@
+2021668704|1744|Persia, by Isaak Tirion|Isaak Tirion|1765|Europe|2|30,57 nadir|27,20 georgpers
+2021589936|1744|The whole world, by Georges-Louis Le Rouge|Georges-Louis Le Rouge||Europe|2|50,19 maurepas|90,66 nocook|25,46 calpen2
+77695545|1745|Moscow, by Ivan Michurin|Ivan Michurin|1763|Europe|3|37,46 bely|29,41 gardenring
+76696823|1746|London, by John Rocque|John Rocque|1762|Europe|2|30.7,63.7 westm2|52.5,46 blackfriars
+2004629160|1747|Persia, by Emanuel Bowen|Emanuel Bowen|1767|Europe|2|45,57 nadir|93.4,62 karnal
+2006629393|1748|China, by Jacques-Nicolas Bellin|Jacques-Nicolas Bellin|1772|Europe|2|83,72 prevost|11,20 regis
+2021668633|1750|The North Pacific with the Sea of the West, by Philippe Buache|Philippe Buache, after Joseph-Nicolas Delisle|1773|Europe|2|48,21 jndelisle|63,62 merouest
+92680589|1751|Switzerland with thirteen cantons, by Tobias Mayer|Tobias Mayer, for the Homann heirs|1762|Europe|2|21,20 thirteen|14,17 mayer
+2013593009|1751|Western Asia and India, by Jean-Baptiste d'Anville|Jean-Baptiste Bourguignon d'Anville|1782|Europe|2|53,84 orleans52|49,33 durrani
+97683511|1752|America with scenes of the conquest, by Bailleul|Bailleul the younger||Europe|2|50,30 louis|39,24 merouest
+2021668560|1752|The whole world, by Gilles Robert de Vaugondy|Gilles Robert de Vaugondy|1766|Europe|2|20,28 beringpiece|85,64 nocook
+73695756|1753|Canada, by Robert de Vaugondy|Didier Robert de Vaugondy|1786|Europe|2|14,79 argenson|45,30 canadafr
+74696186|1754|Saint Croix in the Caribbean, by Jens Michelsen Beck|Jens Michelsen Beck||Europe|2|16,81 moltke|84,87 stcroix|30,48 danishking
+2003623385|1755|British and French lands in North America, by Thomas Bowen and John Gibson|Thomas Bowen||Europe|2|80,3 encroach|45,27 canadafr
+2017585683|1755|The whole world, by Jean-Baptiste Nolin|Jean-Baptiste Nolin the younger|1762|Europe|2|29,45 calpen2|79,58 nocook
+75693504|1761|North America, by John Spilsbury|John Spilsbury|1769|Europe|2|30,24 newfr60|10,66 louis
+75692515|1762|The attack on Manila|Unknown British officer||Europe|2|83,60 manila62|9,32 manilaleave
+74693460|1765|Mexico and New Granada, by Isaak Tirion|Isaak Tirion|1765|Europe|2|65,78 viceg|44,20 florida63
+2021668541|1770|Northern Greece, Macedonia and Albania, by the Homann heirs|Homann heirs||Europe|2|77,22 warturk|82,27.3 homheirs
+2021668444|1771|The east coast of Australia, by James Cook|James Cook|1779|Europe|1|25,22.5 cooklt|42,42 cook70
+85696123|1772|Asia as a jigsaw puzzle, by the shop of John Spilsbury|John Spilsbury|1769|Europe|2|53,55 spils|93,92 nocook
+2017585637|1774|The whole world, by Jean Janvier|Jean Denis Janvier||Europe|2|13.5,65 nzcook|88,60 cook70
+74694152|1774|The British Empire in North America, by Samuel Dunn|Samuel Dunn|1794|Europe|1|38,77 colonies|36,90 florbrit
+99446212|1775|The Russian discoveries, printed for Robert Sayer|Robert Sayer, after the Saint Petersburg academy|1794|Europe|2|57,79 beringtrack|65,56 nocookalaska

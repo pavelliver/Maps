@@ -3,7 +3,6 @@ F={
 'jorge':('The sea off China is still the Great Gulf of the ancients, drawn from hearsay. The first Portuguese reached China in 1513.','Jorge Álvares',['1513']),
 'cabral':('South America is only a strip of coast. Cabral reached Brazil in 1500.','Pedro Álvares Cabral',['1500','Brazil']),
 'ramusio':('South is at the top. The map was cut for the travel books of Ramusio, printed in Venice from 1550 on.','Giovanni Battista Ramusio',['1550']),
-'colwall':('The medieval city wall is still complete. Cologne began to tear it down in 1881.','Cologne',['1881']),
 'lafreri':('The note names the printer Antonio Lafreri in Rome. He died in 1577.','Antonio Lafreri',['1577']),
 'civitates':('People in local dress stand in front of the town. That is the style of the Civitates Orbis Terrarum, printed in Cologne from 1572.','Civitates orbis terrarum',['1572']),
 'japan43':('Japan is on the map, but in an odd shape. The first Europeans landed there in 1543.','Nanban trade',['1543']),

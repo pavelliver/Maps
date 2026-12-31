@@ -214,3 +214,4 @@ east-southeast-asia|2018588187|Bangkok, land survey|One sheet of a series, mostl
 east-southeast-asia|2019585154|Harbin|The scan shows two pieces with a gap.
 europe|2018588067|Operations of the Grande Armée|The title itself tells the campaign and its year.
 east-southeast-asia|80691955|Edo, Bushū Toshima-gun Edo shōzu|Printed in 1682 but shows the castle tower that burned down in 1657, so it copies an older map and misleads.
+europe|85695467|Europe as a jigsaw puzzle, John Wallis|Printed in 1814 but shows Poland and Swedish Finland as before 1795, so it misleads.
