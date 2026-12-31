@@ -237,3 +237,16 @@ The playable round shown after Task 4 runs without the room server, so its page 
 - 21 of the 30 makers are European. The goal for later batches is a larger share from Asia, Africa and the Ottoman and Persian world.
 - All 30 scans come from one library. Others follow, so that the mix does not depend on a single collection.
 - The scans are fetched from the library's image service. If it ever delivers a different file, the build stops and the map has to be looked at again.
+
+## Second round on the look (31 December 2026)
+
+**Your verdict:** the maps are great, the timer must be more visible, and the design does not appeal.
+
+| Choice | Why |
+|---|---|
+| The pale sea-blue atlas look and the frame that doubles as the clock are given up | The countdown was easy to miss. The design guide you asked for (ui-ux-pro-max) recommends vibrant blocks and quick reactions for quiz games and warns against "muted colors + low energy" |
+| The countdown is now a large number that is always there, with a shape that empties around or behind it | It turns red or coral and beats in the last ten seconds. Screen readers hear 30, 10 and 5 |
+| Three looks on the same playable round: Quiz show, Night, Poster | You choose by playing. The two that are not chosen are deleted |
+| All text pairs reach a contrast of at least 4.6 to 1 in all three | Checked by calculation |
+
+The guide has no entry on countdowns; that part is my own design.

@@ -1,0 +1,45 @@
+/* --bar is the height of anything above the game, such as the switch on the preview page. */
+.round { --full: calc(100svh - var(--bar, 0px)); height: var(--full); min-height: 560px; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; gap: 10px; padding: 10px 12px 14px; max-width: 1500px; margin: 0 auto; }
+.hud { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; min-height: 72px; }
+.hud .count, .hud .total { display: grid; gap: 1px; }
+.hud .total { text-align: right; }
+.hud span { font-size: 0.86rem; line-height: 1.2; color: var(--on-ground-soft); }
+.hud p b { font: var(--strong) 1.7rem/1 var(--condensed); font-variant-numeric: tabular-nums lining-nums; }
+.hud small { font-size: 0.62em; opacity: 0.75; }
+.over { font: var(--strong) 1.05rem/1.1 var(--condensed); text-align: center; }
+.plate { position: relative; min-height: 0; background: var(--plate); overflow: hidden; }
+.desk { display: grid; gap: 10px; }
+.ask { text-align: center; font: var(--strong) 1.15rem/1.15 var(--condensed); }
+
+.timer { position: relative; display: grid; place-items: center; font-variant-numeric: tabular-nums lining-nums; }
+.timer > * { grid-area: 1 / 1; }
+.timer svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+.timer circle { fill: none; stroke-width: 9; }
+.timer .run { transition: stroke-dashoffset 1s linear; }
+.timer .bar { transition: transform 1s linear; }
+.timer.last b { animation: beat 420ms ease-out; }
+@keyframes beat { from { transform: scale(1.45); } }
+
+.round.done { height: auto; min-height: var(--full); grid-template-rows: auto 42svh auto; }
+.reveal { gap: 14px; align-content: start; }
+.reveal h2 { font-size: 1.35rem; }
+.score { display: flex; justify-content: space-between; align-items: center; gap: 12px; animation: say 260ms ease-out both; }
+.score p { display: grid; gap: 4px; font: var(--strong) 1.05rem/1.1 var(--condensed); white-space: nowrap; }
+.score b { font: var(--strong) 3.1rem/0.9 var(--condensed); font-variant-numeric: tabular-nums lining-nums; }
+.score .btn { white-space: nowrap; }
+.score .win { color: var(--on-right); background: var(--right); padding: 8px 14px 10px; animation: stamp 260ms cubic-bezier(0.3, 1.6, 0.6, 1) 2.1s both; }
+@keyframes stamp { from { transform: scale(1.5) rotate(-4deg); opacity: 0; } }
+.clues { display: grid; gap: 8px; }
+.clues button { display: grid; grid-template-columns: 30px 1fr; gap: 12px; width: 100%; min-height: 48px; padding: 9px 10px; text-align: left; background: var(--row); line-height: 1.38; font-size: 1rem; }
+.clues i { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--ink); color: var(--paper); font: var(--strong) 16px/1 var(--condensed); font-style: normal; }
+
+@media (min-width: 900px) {
+  .round, .round.done { height: var(--full); min-height: 600px; grid-template: auto minmax(0, 1fr) / minmax(0, 1fr) clamp(340px, 30vw, 430px); gap: 18px 26px; padding: 22px 26px; }
+  .plate { grid-area: 1 / 1 / 3 / 2; }
+  .hud { grid-area: 1 / 2; }
+  .desk { grid-area: 2 / 2; align-content: center; gap: 26px; }
+  .desk.reveal { align-content: start; gap: 18px; overflow-y: auto; }
+  .typed { font-size: 5.6rem; }
+  .keys button { min-height: 64px; }
+  .ask { font-size: 1.45rem; }
+}

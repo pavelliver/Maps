@@ -5,12 +5,12 @@
 .ruler .dark { fill: var(--ink); }
 .ruler .tick { font-weight: 500; font-size: 14px; fill: var(--soft); }
 .ruler .window { fill: var(--right); }
-.ruler .hatch { stroke: var(--on-fill); stroke-width: 1.5; stroke-opacity: 0.55; }
+.ruler .hatch { stroke: var(--on-right); stroke-width: 1.5; stroke-opacity: 0.55; }
 .ruler .windowText { fill: var(--right-text); font-size: 21px; }
 .ruler .stem { stroke: var(--ink); stroke-width: 1.5; }
 .ruler .you .stem { stroke: var(--you); stroke-width: 2.5; }
 .ruler .you circle { fill: var(--you); }
-.ruler .you .name { fill: var(--on-fill); font-size: 15px; }
+.ruler .you .name { fill: var(--on-you); font-size: 15px; }
 .ruler .them rect { stroke: var(--on-tint); stroke-width: 1; }
 .ruler .them .name { fill: var(--on-tint); font-size: 14px; }
 .ruler .year { font-size: 15px; }

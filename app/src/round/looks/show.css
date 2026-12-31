@@ -1,0 +1,24 @@
+/* Quiz show: strong blue, a gold clock that sits on the map, keys that go down when pressed. */
+@import '@fontsource/lexend/latin-400.css';
+@import '@fontsource/lexend/latin-700.css';
+[data-look='show'] {
+  color-scheme: light; --strong: 700; --condensed: 'Lexend', system-ui, sans-serif; --text: 'Lexend', system-ui, sans-serif;
+  --ground: #2546e0; --ink: #101c4d; --soft: #4a5684; --on-ground-soft: #dfe5ff; --paper: #ffffff; --plate: #1a33ad; --row: #eef1ff; --key: #ffffff; --on-key: #101c4d; --hair: #ffffff80;
+  --act: #ffc928; --on-act: #101c4d; --off: #1c38bd; --on-off: #c9d3ff; --focus: #ffc928; --you: #e0264f; --on-you: #ffffff; --right: #0a7d4f; --on-right: #ffffff; --you-text: #c01c42; --right-text: #0a7d4f; --on-tint: #101c4d; --on-fill: #fff;
+}
+[data-look='show'] body { font-size: 16px; }
+[data-look='show'] .hud { color: #fff; } [data-look='show'] .ask, [data-look='show'] .typed { color: #fff; }
+[data-look='show'] .plate { border: 5px solid #fff; border-radius: 22px; }
+[data-look='show'] .timer { width: 100px; height: 100px; margin: 0 0 -38px; z-index: 2; background: #ffc928; border-radius: 50%; border: 5px solid #fff; color: #101c4d; }
+[data-look='show'] .timer .track { stroke: #ffc928; } [data-look='show'] .timer .run { stroke: #101c4d; }
+[data-look='show'] .timer b { font: 700 2.7rem/1 var(--condensed); letter-spacing: -0.04em; }
+[data-look='show'] .timer .bar, [data-look='show'] .timer .unit { display: none; }
+[data-look='show'] .timer.last { background: #e0264f; color: #fff; animation: jolt 1s ease-in-out infinite; } [data-look='show'] .timer.last .track { stroke: #e0264f; } [data-look='show'] .timer.last .run { stroke: #fff; }
+@keyframes jolt { 50% { transform: scale(1.08); } }
+[data-look='show'] .keys button { border-radius: 14px; box-shadow: 0 5px 0 #1329a0; } [data-look='show'] .keys .guess { box-shadow: 0 5px 0 #b98700; } [data-look='show'] .keys .guess:disabled { box-shadow: none; }
+[data-look='show'] .keys button:active:not(:disabled) { transform: translateY(5px); box-shadow: 0 0 0 #1329a0; }
+[data-look='show'] .keys { gap: 10px 8px; padding-bottom: 5px; }
+[data-look='show'] .btn { border-radius: 16px; box-shadow: 0 5px 0 #b98700; } [data-look='show'] .btn:active { transform: translateY(5px); box-shadow: none; }
+[data-look='show'] .reveal { background: #fff; border-radius: 22px; padding: 14px 14px 18px; }
+[data-look='show'] .score .win { border-radius: 16px; } [data-look='show'] .clues button { border-radius: 14px; }
+@media (min-width: 900px) { [data-look='show'] .timer { width: 158px; height: 158px; margin: 0; } [data-look='show'] .timer b { font-size: 4.4rem; } }

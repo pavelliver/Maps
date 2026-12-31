@@ -1,6 +1,7 @@
 /** Every word of the game, in one place, so that another language can be added. */
 export const T = {
   question: 'When was this map made?',
+  map: 'Map', total: 'Total', seconds: 'seconds', describe: 'An old map. Drag to move, pinch or scroll to zoom.',
   lowest: 'Lowest total wins',
   exact: 'Exactly right',
   off: (n: number) => `${n} ${n === 1 ? 'year' : 'years'} off`,
