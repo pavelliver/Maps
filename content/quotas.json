@@ -1,0 +1,31 @@
+{
+  "periods": [[-499, 499], [500, 1499], [1500, 1799], [1800, 1899], [1900, 9999]],
+  "region": {
+    "europe": [15, 40, 45, 25, 25],
+    "middle-east": [12, 22, 14, 10, 12],
+    "africa": [4, 14, 7, 20, 30],
+    "central-south-asia": [10, 30, 20, 8, 12],
+    "east-southeast-asia": [12, 28, 20, 9, 16],
+    "americas": [0, 0, 8, 28, 4]
+  },
+  "antique": {
+    "world": [0, 4, 34, 9, 3],
+    "europe": [0, 3, 34, 13, 5],
+    "middle-east": [0, 1, 12, 5, 2],
+    "africa": [0, 0, 20, 11, 4],
+    "central-south-asia": [0, 0, 15, 7, 3],
+    "east-southeast-asia": [0, 2, 26, 12, 5],
+    "americas": [0, 0, 29, 15, 6],
+    "oceania": [0, 0, 10, 8, 2]
+  },
+  "themed": {
+    "world": [0, 0, 0, 3, 7],
+    "europe": [5, 9, 8, 20, 13],
+    "middle-east": [6, 10, 5, 2, 2],
+    "africa": [2, 7, 5, 5, 6],
+    "central-south-asia": [5, 9, 8, 4, 4],
+    "east-southeast-asia": [4, 10, 8, 4, 4],
+    "americas": [0, 3, 4, 7, 6],
+    "oceania": [0, 0, 0, 1, 4]
+  }
+}

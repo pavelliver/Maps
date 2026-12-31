@@ -1,0 +1,202 @@
+# Decisions
+
+What was chosen and why. Newest task at the bottom. Status words: **decided** (mine, correct me), **open** (yours).
+
+## Task 0. Brainstorm (31 December 2026)
+
+### 1. What I measured before planning
+
+| Finding | Evidence | What it changes |
+|---|---|---|
+| Your quota numbers add up | Table and JSON agree in all 40 boxes: 500 + 300 + 200 | Used as written |
+| Your scoring table is consistent | All 7 test values reproduced | Used as written |
+| All five known errors are in the data | Looked up each city in the 13,246 records | They become permanent checks |
+| **Four of the five have one cause** | The data was drawn at 507 sample years and each drawing is stretched until the next one. Dhaka flips in 1973, Hong Kong in 2000, Dili in 2006, Juba in 2014: all sample years. All 11,282 records in play start on a sample year | See "Finding the window" below |
+| A sixth error: divided Berlin is wrong until 1990 | Checked district by district (corrected on closer look; my first note said all of Berlin was French): the British sector is drawn as France, the French one as Britain, the American one as East Germany, and part of East Berlin as the Soviet Union | Added to the checks. A map that shows Berlin between 1949 and 1990 is refused until West Berlin is redrawn |
+| Prague is wrong for longer than the brief says | The Soviet Union holds it from 1969 on, not only from 1975, and the Czech Republic starts in 1992 instead of 1993 | Repaired with the data's own outline of Czechoslovakia from 1968 |
+| Few recent drawings | After 1980 only 1983, 1987, 1990, 1991, 1992, 1996, 2000, 2006, 2014 | Recent region maps come from these moments only |
+| Region candidates are plentiful | Rough count with 33 trial regions on a 0.5° grid: every box has at least 3.3 times its quota | Upper limit, because a mere change of name counted as a change. The real count is part of Task 1 |
+| **NYPL cannot fill the antique quota for 1500 to 1799** | Its published metadata (snapshot of January 2016) lists 16,436 maps: 18 from the 1500s, 68 from the 1600s, 382 from the 1700s. We need 40, 60 and 80, spread over the world | Library of Congress and Wikimedia Commons come first for these centuries, NYPL for the 1800s |
+| The Library of Congress can carry much of the antique quota | Its catalogue answers without an account and lists 167 maps dated 1500 to 1599, 512 for the 1600s and 3,199 for the 1700s. Some are modern sheets filed under old dates, so each needs reading | First source for antique maps |
+| Wikimedia's interface refuses this cloud address ("too many requests"); normal Wikipedia pages load | Tried twice, with pauses | Pages are read one at a time, waiting as long as the site asks. If that is too slow for scans, I tell you before Task 2 |
+| Colours pass | Ink on the tints 6.08 to 8.88, white on Vermilion 5.26, on Verdigris 6.18 | Used as written |
+| Vermilion and Verdigris are equally dark | Contrast between them only 1.18 | They must also differ in shape: your guess is a round pin, the correct years are a hatched band |
+
+### 2. Home screen: three versions
+
+**A. The plate.** A real map fills the frame. The lower edge holds ten segments: your best game.
+
+```
+┌──────────────────────────────┐
+│▓▓░░▓▓░░▓▓░░▓▓░░▓▓░░▓▓░░▓▓░░▓▓│
+│▓                            ░│
+│░   YEAR OF THE MAP          ▓│
+│▓   See a map. Type its year. ░│
+│░   Lowest total wins.       ▓│
+│▓                            ░│
+│░      (map, very slow drift) ▓│
+│▓                            ░│
+│░  [ Play alone            ] ▓│
+│▓  [ Open a room           ] ░│
+│░  Join with a code  [_ _ _ _]▓│
+│▓                            ░│
+│ 1  2  3  4  5  6  7  8  9 10 │
+│▓▓ ░░ ▓▓ ░░ ▓▓ ░░ ▓▓ ░░ ▓▓ ░░ │ best total: 112
+└──────────────────────────────┘
+```
+
+**B. The time ruler.** You drag a year along the lower edge and the borders above change.
+
+```
+│   (borders of 1648)          │
+│ 1500 ─┼──┼──▼──┼──┼─ 1800    │
+│ [Play alone]  [Open a room]  │
+```
+
+**C. The score sheet.** No map. Large type, ten empty segments, one worked example.
+
+```
+│ Lowest total wins.           │
+│ You type 1700. True: 1648–1659.│
+│ 41 years off = 41 points     │
+│ Exactly right = −20          │
+│ [Play alone]  [Open a room]  │
+```
+
+**Choice: A, with the worked example from C** shown on the first visit only.
+- A shows the subject and the frame at once, and starts a game with one tap.
+- B is attractive but gives away answers and loads far more data before the first tap.
+- C explains the scoring best but looks like a form.
+
+### 3. Reveal: three versions
+
+**A. The frame becomes the ruler.** The map stays; only its lower edge changes.
+
+```
+│          M A P               │
+│        ●Ana     ●You         │
+│         │   ▒▒▒▒ │      ●Ben │
+│ ──┼─────┴───▒▒▒▒─┴───┼──┴──  │
+│  1640      1648–1659    1700 │
+│  You: 1662      3 points     │
+```
+
+**B. Full-screen ruler.** The map leaves and time fills the screen. Dramatic, but the hero is gone exactly when you want to look at it again.
+
+**C. Cards over the map.** One card per player with year and points. Clear, but it is a table, and nobody sees how close the guesses were.
+
+**Choice: A.** Timeline, skippable with a tap:
+
+| Seconds | What happens |
+|---|---|
+| 0.0 to 0.5 | Lower edge stretches into the ruler, year marks appear |
+| 0.5 to 1.6 | Pins drop, farthest guess first, each with a dry tick |
+| 1.6 to 2.1 | The window lights up in Verdigris with its years |
+| 2.1 to 2.9 | Points count; an exact answer gets a stamp and "−20" |
+| then | Two or three clues; tapping one moves the map there |
+
+- The ruler shows at most 100 years on either side of the window. Farther guesses cost 100 anyway, so they stand at the edge with an arrow and their year. Otherwise one wild guess would squash everyone else together.
+- With 8 players, pins that collide stack upwards.
+- With reduced motion everything appears at once, in the same order for screen readers.
+
+### 4. Finding the window (the most important method)
+
+Because every record starts on a sample year, each drawing has a known moment **S**, and the drawings before and after it are known too (on average 2 to 7 years away, at most 46 before 500 CE).
+
+1. A map shows the world as drawn for S. Its real window starts with the last border event at or before S and ends with the first one after S.
+2. Both events must lie between the neighbouring sample years. That tells us exactly where to search, and a date found outside that gap is an alarm.
+3. Both events are confirmed in two independent sources and stored once in `events.json`.
+4. A map whose drawing mixes two moments (one state as of 1450, another as of 1456) was never true. It is repaired or dropped.
+5. If a year counts only partly, it still counts as correct, as your rules say. Both event years are therefore inside the window.
+
+### 5. The five biggest risks
+
+| # | Risk | How I handle it |
+|---|---|---|
+| 1 | **A right answer is marked wrong** because a window is wrong | The method above. A second pass that does not see the first notes. A list of cities and years with known owners that every build must pass (your five, Berlin and more). From 1886 also compared with CShapes. In doubt the map is dropped |
+| 2 | **1,000 maps are never honestly finished.** 500 region and 130 empire maps have up to 1,260 window edges to prove, plus 300 scans to read closely | Events are shared between maps. Batches of 50, each saved with its evidence. The report counts only maps that passed both checks, so an unfinished map cannot look finished. The game is balanced at 30, 300 and every batch after |
+| 3 | **A licence turns out not to allow selling the game** | Allowed list in the build: public domain, CC0, CC BY. Rights are read on the page of each item and quoted in the record. Share-alike and non-commercial are refused. CShapes never enters the game files |
+| 4 | **The answer leaks**: a year in a cartouche, a dedication, a privilege, a file name, a message | Every scan is read in full at full size, in Arabic and Roman numerals and in other calendars, by text recognition and by eye. New files are written without metadata under random names. The server sends the answer only after the round. A test reads every message and file of whole games |
+| 5 | **It stutters or confuses on a phone**: heavy scans, a small map, or players who think high is good | Budgets checked in every build (start 2.5 s, 60 frames, map 55% of height). Only the current and next map are loaded. "Lowest total wins" on the home screen, points written as "3 years off = 3 points" in the first round |
+
+### 6. Technical choices
+
+| Choice | Why | Set aside |
+|---|---|---|
+| One language: TypeScript for game, server and map workshop | One command, one set of types for a map record | Python for the workshop: good geometry tools, but a second toolchain |
+| GEOS (WebAssembly) for cutting, closing gaps and simplifying | Its coverage tools treat all states as one sheet, so neighbours keep one shared border and no slivers appear. It runs only in the workshop | mapshaper: was the first plan, no longer needed. Simplifying each state alone leaves gaps |
+| Each region has its own equal-area projection; the workshop computes in kilometres and ships finished shapes | Areas and widths are true. The phone only draws, so it stays fast | Projecting on the phone |
+| d3-geo draws on a canvas; labels are redrawn when the map comes to rest | Smooth pinch and drag on a phone | SVG: slower with detailed coasts. Web-map libraries: look like a web map |
+| sharp cuts scans into WebP zoom levels for OpenSeadragon | Reads large scans quickly, writes no metadata | |
+| Rules as pure functions, used only by the server | One set of rules, easy to test | Counting points on the phone |
+| Cloudflare Workers and one Durable Object per room, tested locally with wrangler | As you suggested. No account is needed before Task 10 | |
+| A year is stored as a whole number without a gap: 1 BCE = 0, 2 BCE = −1 | "No year 0" is then solved in one place | Special cases in the scoring |
+
+Small rules the brief leaves open, **decided**:
+- A year typed but not sent when time runs out counts as no guess. In the last 10 seconds the Guess button pulses.
+- "With names" or "Without names" is chosen by the host and is the same for everyone in the room.
+- Colonies carry the name of the ruling state ("France"), in its colour. After the reveal the clues use full historical names.
+- Without a time limit the frame stays full.
+- The game is in English. All texts are in one file, so another language can be added.
+- With fewer than 500 finished maps the 50-game memory cannot be met, so your fallback applies (seen by the fewest players, longest ago).
+
+### 7. Plan
+
+```
+year-of-the-map/
+  workshop/   sources → maps, report, contact sheet       (Tasks 1, 2, 7)
+  content/    map records, events.json, quotas.json       (Tasks 2, 7)
+  rules/      points, windows, years, map selection       (Task 3)
+  server/     rooms, clock, reconnecting                  (Tasks 3, 6)
+  app/        screens, design system, sound               (Tasks 2, 4, 5, 6)
+  tests/      rules, leaks, whole games, screen sizes     (all)
+```
+
+| Task | Built in this order | Proof before moving on |
+|---|---|---|
+| 1 Workshop | Download with checksums → regions → cut and simplify → tints → sample-year method → known-city check → scan cutter → date patches → report | One command from a clean folder; six known errors caught; at least 1.5 times as many region candidates as each box needs |
+| 2 First 30 | Evidence for 15 region, 9 antique, 6 themed maps → design system → contact sheet | Every record passes the build check. **Stop** |
+| 3 Rules and server | Tests first: points, years, selection → room → reconnecting | Test table, 10,000 simulated games, leak test |
+| 4 One round | Map → keys → clock → guess → reveal → clues → sound | Four screen sizes, 60 frames on a slowed-down processor. **Stop** |
+| 5 Alone | Home, settings, ten rounds, result, best total | Start within two taps, full game by automated play |
+| 6 Together | Room, code, link, QR, waiting room, standings, rematch | 2, 5 and 8 phones with bad connection, reload, dropout, host leaving |
+| 7 1,000 maps | Batches of 50, second pass after each | Failure share per batch at most 1 in 20. **Stop at 300** |
+| 8 Balance | Difficulty, luck-only maps replaced | A written way to within 25 years for every map |
+| 9 Polish | Speed, access, sound, errors, dark version | Chrome, Safari engine and Firefox; no console errors |
+| 10 Release | Credits, preview picture, icon, instructions | One command, run only after your yes |
+
+### 8. Still to confirm
+
+- Licences of the railway data sets (Italy, Spain, Galicia), the city data and the night-light data: read on their own pages before use. Search results alone did not settle any of them.
+- Cloudflare's daily limits on the free plan: read on the pricing page before Task 10.
+- Whether the largest scans fit in 10 GB: measured after the first 30 maps.
+
+### 9. Questions and your answers (31 December 2026)
+
+| Question | Your answer | What follows |
+|---|---|---|
+| Which home screen? | A, the plate | Built as sketched, with the scoring example from C on the first visit |
+| Where is the project kept? | Private GitHub repository | Every finished step and every batch of maps is saved there. Large scans and downloads stay out; the workshop fetches them again |
+| May the stops be shown as private pages on claude.ai? | Yes | Contact sheet (Task 2), playable round (Task 4), 300 maps (Task 7). No Cloudflare account before Task 10 |
+| May Wikipedia count as one of the two sources? | Yes, as one of two | The second is always a reference work, a scholarly publication or an official document. The build refuses an event whose two links are both Wikipedia |
+
+The playable round shown after Task 4 runs without the room server, so its page contains the answers. It is for judging look and feel; the real game keeps them on the server.
+
+## Task 1. Map workshop (31 December 2026)
+
+**Result.** `npm run maps` downloads the pinned sources, builds every map, checks every record and writes the quota report. With 33 regions the data offers 4,443 candidates. The tightest box (Americas, 1800 to 1899) has 2.5 times what it needs; 1.5 was the minimum.
+
+| Choice | Why |
+|---|---|
+| A candidate ends at the next visible change, not at the next large one | "Every year in which that exact map was true": a small change also ends the window. Visible means at least 0.15% of the land on the plate |
+| A state that only changes its name on the same land is no change | Otherwise every new dynasty would look like a new map |
+| Known places are tested twice | Once over the raw data, to find its errors, and once per map: a map is refused when a known place inside it has the wrong owner or changes hands within the claimed years |
+| Narrow strips along coasts, and small islets, go to the nearest state | The two sources draw coasts a little differently. On the three maps measured this moved 0.7 to 2.3% of the land |
+| Years that date the sheet are covered; library notes are cropped away; years in old captions stay | On the trial scan (world map of 1639) the year stood in the cartouche **and** in a librarian's pencilled call number. A caption such as "Davis 1586" does not date the sheet and is a fair clue |
+| Event sources must come from different places | Two Wikipedia pages in two languages do not count as two |
+
+**Known limits**
+- Known places cover seven spots since 1946 so far. The list grows with every event that is checked.
+- The comparison with CShapes from 1886 on is not done yet: its site is not open to this machine.
+- A map file has 16 to 24 KB compressed on the maps measured, not 5 KB as in the brief, because it also carries coast, rivers, lakes and grid. That is still small next to one scan.
+- Flevoland and other reclaimed land still shows on early maps of the Netherlands. This must be fixed before such a map is used.

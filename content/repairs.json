@@ -1,0 +1,16 @@
+[
+  {
+    "why": "The data gives Czechoslovakia to the Soviet Union from 1969 and splits it in 1992, a year early",
+    "from": 1969,
+    "to": 1992,
+    "name": "Czechoslovakia",
+    "shapeOf": {
+      "name": "Czechoslovakia",
+      "year": 1968
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dissolution_of_Czechoslovakia",
+      "https://70.coe.int/1993-czechoslovakia-ceases-to-exist-en.html"
+    ]
+  }
+]

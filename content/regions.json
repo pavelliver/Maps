@@ -1,0 +1,40 @@
+[
+  { "id": "balkans-anatolia", "part": "europe", "title": "Balkans and Anatolia", "lon": 29, "lat": 40, "km": 2000 },
+  { "id": "iberia-maghreb", "part": "europe", "title": "Iberia and the Maghreb", "lon": -3.5, "lat": 37.5, "km": 1700 },
+  { "id": "central-europe", "part": "europe", "title": "Central Europe", "lon": 14, "lat": 49.5, "km": 1500 },
+  { "id": "british-isles", "part": "europe", "title": "British Isles", "lon": -4, "lat": 54.3, "km": 1300 },
+  { "id": "baltic-scandinavia", "part": "europe", "title": "Baltic and Scandinavia", "lon": 17, "lat": 60.5, "km": 2000 },
+  { "id": "eastern-europe", "part": "europe", "title": "Eastern Europe", "lon": 36, "lat": 51, "km": 2600 },
+  { "id": "italy-adriatic", "part": "europe", "title": "Italy and the Adriatic", "lon": 13, "lat": 42.5, "km": 1400 },
+  { "id": "france-low-countries", "part": "europe", "title": "France and the Low Countries", "lon": 3, "lat": 47.5, "km": 1300 },
+
+  { "id": "levant-mesopotamia", "part": "middle-east", "title": "Levant and Mesopotamia", "lon": 41, "lat": 34, "km": 1700 },
+  { "id": "iran", "part": "middle-east", "title": "Iran and its neighbours", "lon": 54, "lat": 33, "km": 2300 },
+  { "id": "arabia", "part": "middle-east", "title": "Arabia and the Red Sea", "lon": 47, "lat": 22, "km": 2700 },
+  { "id": "anatolia-caucasus", "part": "middle-east", "title": "Anatolia and the Caucasus", "lon": 41, "lat": 40, "km": 1700 },
+  { "id": "near-east", "part": "middle-east", "title": "The Middle East", "lon": 45, "lat": 32, "km": 4200 },
+
+  { "id": "west-africa", "part": "africa", "title": "West Africa", "lon": 0, "lat": 13, "km": 3300 },
+  { "id": "horn-nile", "part": "africa", "title": "Nile and Horn of Africa", "lon": 37, "lat": 13, "km": 3400 },
+  { "id": "southern-africa", "part": "africa", "title": "Southern Africa", "lon": 26, "lat": -20, "km": 3300 },
+  { "id": "north-africa", "part": "africa", "title": "North Africa", "lon": 10, "lat": 28, "km": 3800 },
+  { "id": "central-africa", "part": "africa", "title": "Central and East Africa", "lon": 25, "lat": -1, "km": 3500 },
+  { "id": "africa", "part": "africa", "title": "Africa", "lon": 18, "lat": 2, "km": 8200 },
+
+  { "id": "indian-subcontinent", "part": "central-south-asia", "title": "Indian subcontinent", "lon": 80, "lat": 22, "km": 3600 },
+  { "id": "north-india", "part": "central-south-asia", "title": "Northern India", "lon": 80, "lat": 27, "km": 2200 },
+  { "id": "south-india", "part": "central-south-asia", "title": "Southern India", "lon": 78, "lat": 14, "km": 1900 },
+  { "id": "central-asia", "part": "central-south-asia", "title": "Central Asia", "lon": 68, "lat": 42, "km": 3400 },
+  { "id": "indus-hindu-kush", "part": "central-south-asia", "title": "Indus and Hindu Kush", "lon": 69, "lat": 31, "km": 2200 },
+
+  { "id": "china", "part": "east-southeast-asia", "title": "China and its neighbours", "lon": 108, "lat": 34, "km": 5000 },
+  { "id": "mainland-southeast-asia", "part": "east-southeast-asia", "title": "Mainland Southeast Asia", "lon": 101, "lat": 16, "km": 2700 },
+  { "id": "maritime-southeast-asia", "part": "east-southeast-asia", "title": "Maritime Southeast Asia", "lon": 114, "lat": 2, "km": 4400 },
+  { "id": "korea-japan", "part": "east-southeast-asia", "title": "Korea, Japan and Manchuria", "lon": 130, "lat": 38, "km": 2500 },
+  { "id": "eastern-steppe", "part": "east-southeast-asia", "title": "Mongolia and the eastern steppe", "lon": 102, "lat": 46, "km": 4000 },
+
+  { "id": "north-america", "part": "americas", "title": "North America", "lon": -97, "lat": 42, "km": 5200 },
+  { "id": "mexico-caribbean", "part": "americas", "title": "Mexico and the Caribbean", "lon": -88, "lat": 19, "km": 3800 },
+  { "id": "south-america", "part": "americas", "title": "South America", "lon": -60, "lat": -20, "km": 7600 },
+  { "id": "andes-plata", "part": "americas", "title": "Andes and Río de la Plata", "lon": -65, "lat": -25, "km": 4200 }
+]
