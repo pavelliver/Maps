@@ -200,3 +200,15 @@ The playable round shown after Task 4 runs without the room server, so its page 
 - The comparison with CShapes from 1886 on is not done yet: its site is not open to this machine.
 - A map file has 16 to 24 KB compressed on the maps measured, not 5 KB as in the brief, because it also carries coast, rivers, lakes and grid. That is still small next to one scan.
 - Flevoland and other reclaimed land still shows on early maps of the Netherlands. This must be fixed before such a map is used.
+
+## Change of direction: real pictures instead of drawn maps (31 December 2026)
+
+**Your decision:** the game shows actual pictures of maps, not maps drawn from border data. The brief had 500 drawn region maps and 130 drawn empire maps; these stop. The cutter for region maps stays in the workshop but is not used.
+
+| Finding | Evidence |
+|---|---|
+| Enough real maps from 1500 to 1930 | Library of Congress: 167 entries dated 1500 to 1599, 512 for the 1600s, 3,199 for the 1700s, 21,517 for the 1800s, 21,971 for 1900 to 1930. Many later ones are fire-insurance plans of small US towns and do not suit the game |
+| Sharp enough | Seven of seven scans checked are 5,999 to 19,819 pixels wide or high |
+| Before 1500 there are almost no real maps | The quotas ask for 267 maps before 1500. Pages of old history atlases could stand in, but mostly show Europe, carry printed years in many places, and the one checked on Commons is only 960 pixels wide |
+
+**Open:** what happens to the 267 places before 1500. The quotas are rewritten once that is answered.
