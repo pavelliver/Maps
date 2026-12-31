@@ -34,14 +34,16 @@ async function cover(p: Patch): Promise<{ input: Buffer; left: number; top: numb
  * Cuts a scan into zoom levels. The tiles show the covered dates only; what lies under the covers goes into
  * separate files that the server names after the round. Nothing of the original's metadata is written.
  */
-export async function cutScan(m: MapRecord, path: string, out: string): Promise<{ width: number; height: number; bytes: number }> {
-  const s = m.scan!, original = sharp(path, { limitInputPixels: false }).rotate();
+export async function cutScan(m: MapRecord, path: string, out: string): Promise<{ source: { width: number; height: number }; bytes: number }> {
+  const s = m.scan, original = sharp(path, { limitInputPixels: false }).rotate();
   const meta = await sharp(path, { limitInputPixels: false }).metadata();
   const turned = (meta.orientation ?? 1) >= 5;
-  const crop = s.crop ?? { x: 0, y: 0, w: turned ? meta.height! : meta.width!, h: turned ? meta.width! : meta.height! };
+  const source = { width: turned ? meta.height : meta.width, height: turned ? meta.width : meta.height };
+  const crop = s.crop ?? { x: 0, y: 0, w: source.width, h: source.height };
   if (Math.max(crop.w, crop.h) < MIN_LONG_SIDE) throw new Error(`${m.id}: the long side has only ${Math.max(crop.w, crop.h)} pixels`);
-  const inside = s.patches.map((p) => ({ ...p, x: p.x - crop.x, y: p.y - crop.y }));
-  for (const p of inside) if (p.x < 0 || p.y < 0 || p.x + p.w > crop.w || p.y + p.h > crop.h) throw new Error(`${m.id}: a date cover lies outside the map`);
+  // Covers may reach over the edge of the crop; only the part inside is needed.
+  const inside = s.patches.map((p) => { const x = Math.max(p.x, crop.x), y = Math.max(p.y, crop.y); return { ...p, x: x - crop.x, y: y - crop.y, w: Math.min(p.x + p.w, crop.x + crop.w) - x, h: Math.min(p.y + p.h, crop.y + crop.h) - y }; });
+  for (const p of inside) if (p.w < 8 || p.h < 8) throw new Error(`${m.id}: a date cover lies outside the map`);
 
   const base = await original.extract({ left: crop.x, top: crop.y, width: crop.w, height: crop.h }).removeAlpha().toColourspace('srgb').raw().toBuffer({ resolveWithObject: true });
   const raw = { raw: { width: base.info.width, height: base.info.height, channels: base.info.channels } };
@@ -52,5 +54,5 @@ export async function cutScan(m: MapRecord, path: string, out: string): Promise<
   const done = await sharp(covered, { ...raw, limitInputPixels: false }).webp({ quality: 78 }).tile({ size: 512, overlap: 1, layout: 'dz' }).toFile(at);
   rmSync(`${at}_files/vips-properties.xml`, { force: true });
   await Promise.all(inside.map((p, i) => sharp(base.data, { ...raw, limitInputPixels: false }).extract({ left: p.x, top: p.y, width: p.w, height: p.h }).webp({ quality: 86 }).toFile(`${out}/${m.files.reveal}-${i}.webp`)));
-  return { width: base.info.width, height: base.info.height, bytes: done.size };
+  return { source, bytes: done.size };
 }
