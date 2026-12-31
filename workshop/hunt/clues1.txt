@@ -1,0 +1,47 @@
+2021668715|1519|The Atlantic, from the Miller Atlas|Lopo Homem, Pedro and Jorge Reinel, António de Holanda||Europe|2|23,88 mundus|18,22 bimini
+2021668717|1519|The Indian Ocean, from the Miller Atlas|Lopo Homem, Pedro and Jorge Reinel, António de Holanda||Europe|2|38,80 gama|80,47 malaccaflag
+2021668718|1519|The China Sea, from the Miller Atlas|Lopo Homem, Pedro and Jorge Reinel, António de Holanda||Europe|3|41,38 jorge|80,40 japanmiss
+2021668706|1525|Arabia after Ptolemy, by Willibald Pirckheimer|Willibald Pirckheimer, after Ptolemy|1530|Europe|3|30,50 ptol|60,26 pirck
+2005630228|1531|The world in two hearts, by Oronce Fine|Oronce Fine|1555|Europe|2|76,48 terraaus|81,62 magel
+2021668435|1538|The world in two hearts, by Gerard Mercator|Gerard Mercator|1594|Europe|2|85,78 america38|78,45 terraaus
+2017585806|1541|The whole world, by Lorenz Fries|Lorenz Fries, after Martin Waldseemüller|1532|Europe|3|33,74 dias|8,75 cabral
+84696976|1550|The whole world, by Sebastian Münster|Sebastian Münster|1552|Europe|2|20,42 verraz|19,66 magel|50,7 cosmog
+2021668688|1556|Sumatra with south at the top, by Giacomo Gastaldi|Giacomo Gastaldi, for Giovanni Battista Ramusio|1566|Europe|3|45,50 parment|50,8 ramusio
+2021668638|1566|The world with south at the top, by Nicolas Desliens|Nicolas Desliens||Europe|2|20,30 dieppe|85,72 cartier
+2021668431|1567|Hungary, by Matthias Zündt|Matthias Zündt|1572|Europe|2|44,42 buda|86,77 mohacs
+2021668700|1570|The Turkish Empire, by Abraham Ortelius|Abraham Ortelius|1598|Europe|2|88,35 sophy|38,51 egypt17
+2021668585|1571|Cologne, by Arnold Mercator|Arnold Mercator|1587|Europe|2|62,62 crane|15,42 colwall
+2021668418|1572|The northern lands with sea monsters, after Olaus Magnus|Antonio Lafreri, after Olaus Magnus|1577|Europe|2|12,48 carta|8,86 lafreri
+2021668695|1575|Algiers, by Georg Braun and Frans Hogenberg|Frans Hogenberg and Georg Braun|1622|Europe|2|68,62 penon|13,86 civitates
+2021668707|1578|Arabia after Ptolemy, by Gerard Mercator|Gerard Mercator, after Ptolemy|1594|Europe|3|40,45 ptol|79,87 merc78
+2021668733|1579|Asia, by Abraham Ortelius|Abraham Ortelius|1598|Europe|2|86,22 japan43|90,82 newguin|74,47 macau57
+2017585830|1581|The New World, by André Thevet|André Thevet|1590|Europe|2|12,80 thevet|45,87 terraaus|13,66 newguin
+2021668532|1589|Wallachia, Serbia and Bulgaria, by Gerard Mercator|Gerard Mercator|1594|Europe|3|24,13 wallach|31,81 mercd
+2021668295|1595|Goa, by Jan Huygen van Linschoten|Jan Huygen van Linschoten|1611|Europe|2|52,57 goa|8,86 linsch
+2021668673|1596|Arabia, Persia and India, by Henricus van Langren|Henricus van Langren, for Jan Huygen van Linschoten||Europe|2|40,44 ormuz|80,20 linsch2
+2021668690|1596-1598|West Africa, by Arnold van Langren|Arnold van Langren, for Jan Huygen van Linschoten||Europe|2|55,83 helena|60,63 wolfe
+2021668584|1597|Amsterdam from above, by Pieter Bast|Pieter Bast|1605|Europe|2|84,32 canals|58,91 fleet97
+2021668301|1598|Guiana and the golden city, by Jodocus Hondius|Jodocus Hondius|1612|Europe|2|52,69 parime|58.5,79 ewai
+99446134|1600|California, New Spain and Florida, by Gabriel Tatton|Gabriel Tatton, engraved by Benjamin Wright||Europe|2|12,45 calpen|92,38 nojames
+2021668689|1606|Fez and Morocco, by Jodocus Hondius|Jodocus Hondius|1612|Europe|2|17,20 velez|52,57 mansur|86,84 hond06
+99466746|1606|Ireland with west at the top, by Baptista Boazio|Baptista Boazio||Europe|2|83,40 ulster|75,45 oneill
+2021668454|1610|Spain and Portugal, by Jodocus Hondius|Jodocus Hondius|1612|Europe|1|49,92 philip3|11,85 hond12|16,45 iberia
+97683562|1611|The Low Countries as a lion, by Jodocus Hondius|Jodocus Hondius|1612|Europe|2|30,22 leo|80,46 beemster
+2021668652|1612|New France, by Samuel de Champlain|Samuel de Champlain|1635|Europe|1|38,28 quebec|20,65 champ13
+2017585805|1618|The whole world, by Jan Jansson|Jan Jansson|1664|Europe|2|35,75 nolemaire|22,71 spilb
+2021668722|1622|The Pacific, by Hessel Gerritsz|Hessel Gerritsz|1632|Europe|2|80,15 lemaire|7,56 carpent
+2017585786|1628|The whole world, by Melchior Tavernier|Melchior Tavernier, engraved by Cornelis Danckerts|1665|Europe|2|23,40 calis22|86,69 terraaus|35,77 lemaire
+2017585801|1639|The whole world, by Claes Jansz. Visscher|Claes Jansz. Visscher|1652|Europe|2|33,27 hudsonbay|87,59 terraaus
+2017585800|1646|The whole world, by Jean Boisseau|Jean Boisseau||Europe|2|32,29 hudsonbay|83,64 notasman
+2013593206|1654|India under the Great Mogul, by Nicolas Sanson|Nicolas Sanson|1667|Europe|2|88,20 mogul|88,30 sansonp
+96686642|1657|New Netherland and New England, by Jan Jansson|Jan Jansson|1664|Europe|1|41,60 newams|75,46 plymouth
+2003623103|1657|America, by Gérard Jollain after Nicolaes Visscher|Gérard Jollain, after Nicolaes Visscher|1683|Europe|3|75,81 terraaus|57,79 magel
+2006627253|1660|The whole world, by Frederik de Wit|Frederik de Wit|1706|Europe|1|25,43 calisle|15,64 tasman|88,62 newholland
+91683567|1661|The whole world, by Pierre Duval|Pierre Duval|1683|Europe|2|21,40 calisle|10,68 tasman|84,61 newholland
+96686646|1663|America, printed for Anne Seile|Robert Vaughan, for Anne Seile||Europe|2|28,30 calisle|57,94 lemaire
+91683575|1664|Canada, by Pierre Duval after Champlain|Pierre Duval, after Samuel de Champlain|1683|Europe|1|52,62 newnl|65,81 newswe
+2021668635|1673|The first map of the Mississippi, by Louis Jolliet|Louis Jolliet|1700|Europe|1|40,50 marquette|10,62 nolouis
+89696524|1674|Ukraine, by Guillaume Sanson|Guillaume Sanson|1703|Europe|2|57,58 andrus|57,67 mazepa
+gm71005200|1676|Edo, by Ochikochi Dōin|Ochikochi Dōin||Japan|3|54,47 edo57|61,74 ryogoku
+2017585711|1677|World map of trade, by Pierre Duval|Pierre Duval|1683|Europe|2|21,37 calisle|20,8 compagnie|90,60 newholland
+2005625331|1679|The Sahara and West Africa, by Nicolas Sanson|Nicolas Sanson|1667|Europe|2|22,43 timbukt|80,80 sansonp

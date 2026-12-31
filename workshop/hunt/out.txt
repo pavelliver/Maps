@@ -1,0 +1,216 @@
+europe|2018759311|Russiae, Moscoviae et Tartariae descriptio, Anthony Jenkinson|The scan shows a printed facsimile with Russian notes, not the sheet of 1562.
+europe|2018759312|Tabula Russiae, Hessel Gerritsz|A later facsimile, not the sheet of 1613.
+europe|2018759314|Map of all Siberian towns and lands, Semyon Remezov|A later facsimile, not the drawing of 1699.
+europe|2021668434|Mediterranean Sea region, Paolo Forlani|Dated 1569, but the imprint "Claudij Ducheti formis" belongs to a later reissue in Rome. The edition is unclear.
+europe|2004629175|Expeditionis Hispanorum in Angliam vera descriptio|A title page, not a map.
+europe|00556409|Map of the Empire of Germany, L. Delarochette|The scan shows two separate halves with a gap.
+europe|2021668473|Plan of Warsaw, Rizzi Zannoni|A town plan; nothing on it allows the year to be reasoned out.
+europe|2013593155|Eclipse of the sun over Europe, Isaak Tirion|The sheet is about the eclipse of 1748 and names it everywhere.
+europe|2004629232|Russia in Empire, M. J. Kruming|The scan shows a folder, its cover and two maps at once.
+middle-east|2021668401|Holy Land, Heinrich Bünting|Nothing on it narrows the year; pure luck.
+middle-east|2005625325|The three Arabias, Nicolas Sanson|There are already three maps by the Sanson family.
+middle-east|2009580106|Deserts of Egypt, Michallet|Nothing on it narrows the year; pure luck.
+middle-east|2006629146|Holy Land, Nicolaes Visscher|Nothing on it narrows the year; pure luck.
+middle-east|2021668547|Persian Gulf, Bellin|The map fills only a small part of the scan and is under 4,000 pixels wide.
+middle-east|2021668677|Red Sea, d'Anville|Nothing on it narrows the year; pure luck.
+africa|2020587731|Chart of the South Atlantic, John Thornton|Mostly empty sea and faded; nothing narrows the year.
+africa|2021668451|Africa after d'Anville, Laurie & Whittle|The scan shows two separate halves with a dark gap.
+middle-east|2021668729|Arabia, Lizars|Nothing on it narrows the year enough.
+central-south-asia|2024592869|India after Ptolemy, Lorenz Fries|Shows the India of the 2nd century; nothing narrows the year of printing.
+central-south-asia|2021668613|Great Tartary, Covens and Mortier|Nearly the same map as Delisle's of 1706.
+central-south-asia|2013593037|General map of Central Asia, Vienna|One sheet out of twelve, mostly title and legend.
+central-south-asia|2007627497|Tibet, Royal Geographical Society|The varnish has darkened so much that the names cannot be read.
+central-south-asia|2021668597|Afghanistan and its neighbours, Carl Flemming|Nearly the same subject and years as the War Office map of 1912.
+east-southeast-asia|2021668270|Huang Ming zhi fang di tu|One opening of an atlas; nothing on it narrows the year.
+east-southeast-asia|2021668272|Outline map of Japan, Ishikawa Tomonobu|Nearly the same as the map of 1691 by the same maker, and smaller in the scan.
+east-southeast-asia|2006629364|China, Cluver|The catalogue says 1697, a note on the sheet 1704.
+east-southeast-asia|83691553|Chosŏn chido, map of Korea|The scan lies on its side and half of it is a later Japanese text with the date.
+east-southeast-asia|89691027|San cai yi guan tu, Lü Fu|A chart of all knowledge, mostly text; the map is a small part.
+east-southeast-asia|2006629386|China, Mathew Carey|Nothing on it narrows the year; pure luck.
+east-southeast-asia|2006458368|China, Rand McNally|Three later library stamps with years lie in the middle of the map.
+americas|2021668321|Brazil, Gastaldi for Ramusio|Printed in 1556, 1565 and 1606; the edition is not stated.
+americas|2003627080|Brazil, Nicolas Sanson|There are already three maps by the Sanson family.
+americas|2004629170|South America, Levinus Hulsius|The scan shows two separate halves.
+americas|2021668384|Brazil, Albrizzi|Nothing on it narrows the year; pure luck.
+oceania|97683597|The Great Ocean, voyage of La Pérouse|The catalogue says 1788, but the atlas of the voyage appeared in 1797.
+oceania|2018693831|New Zealand, Krusenstern|Part of the sheet is missing from the scan.
+africa|2021668727|Land of Prester John, Jodocus Hondius|The catalogue gives 1619, but the plate was printed earlier.
+africa|2021668731|Egypt, Nubia and Abyssinia, Guillaume Delisle|Faint, and nothing on it narrows the year.
+africa|2007630121|Algeria by tribes, Carette and Warnier|The scan shows two sheets with a gap.
+africa|2008629057|Colony of Eritrea, Italian military institute|The scan is a title sheet.
+africa|2009578537|Colony of Eritrea, Italian military institute|One sheet of a series, mostly empty.
+africa|2009578552|German East Africa, sheet Moa|One sheet of a series.
+africa|2005625330|Africa, John Senex|The catalogue only guesses the year (1725?).
+africa|2005625339|Barbary, Nigritia and Guinea, Guillaume Delisle|The catalogue only guesses the year of this print (1707 or 1718).
+africa|2017585730|Africa, R. and J. Ottens|The catalogue only guesses the year (1730?), and the varnish is dark.
+africa|2009578548|Eastern Equatorial Africa, E. G. Ravenstein|One sheet of a series, mostly title.
+africa|2009580104|The Nile valley, Stanford|The catalogue only gives "about 1910".
+africa|2012593359|Libreville, French Equatorial Africa|The catalogue only guesses the year (1910?).
+africa|2012593695|The Anglo-Egyptian Sudan of 1921|The same subject as the War Office map of 1904.
+africa|2021668433|Africa, Giacomo Gastaldi|The scan shows two halves with a gap and a missing part.
+africa|2020587728|Chart of the Mediterranean, Jaume Olives|Nothing on it narrows the year; pure luck.
+africa|98687116|Journeys of Barth and Livingstone, August Petermann|The scan is only 3,226 pixels high, below the limit of 4,000.
+europe|2021668388|The northern kingdoms, Covens and Mortier|The catalogue says 1700, but the firm Covens and Mortier did not exist before 1721.
+europe|2009579459|Switzerland, John Senex|Nothing on it narrows the year; pure luck.
+europe|2002624014|France, after Sanson|There are already three maps by the Sanson family.
+europe|2009579457|Switzerland, Brion de la Tour|There is already a map of Switzerland from these years, and nothing narrows the year.
+europe|85694389|Spain and Portugal, Robert Sayer|Nothing on it narrows the year; pure luck.
+europe|2021668376|Holland, Homann heirs|Nothing on it narrows the year; pure luck.
+europe|2009579456|Switzerland, Laurie and Whittle|There is already a map of Switzerland from these years.
+europe|2021668382|Spain and Portugal, Tomás López|Nothing on it narrows the year; pure luck.
+europe|2009579458|Swisserland, Dobson after Pinkerton|There are already two maps of Switzerland from these years.
+europe|2018588038|Post and railway map of Germany, Justus Perthes|Nearly the same as the Berlin railway map of 1855.
+europe|2018588028|Post and travel map of Germany, Carl Jügel|Nearly the same as the Berlin railway map of 1855.
+europe|2016585055|The proposed frontiers of Poland|The catalogue only guesses the year (1918?).
+europe|2012593211|Peoples and states in Central Europe, Wilhelm Winkler|The catalogue only guesses the year (1924?).
+europe|2016585552|The victory of October and its importance, 1928|The rights of the poster's artist are not clear.
+europe|2012593201|Sicily, Antonio Vallardi|Torn, and nothing on it narrows the year.
+europe|2007627466|Zones of civilization of the Balkans, Jovan Cvijić|Nearly the same as his ethnographic map of 1918.
+europe|2020587132|Index sheet to the map of western Russia|An index sheet, not a map to look at.
+europe|99446224|Sea chart behind Ireland, Hendrick Doncker|Two pieces of the sheet are missing.
+europe|2005634040|Sea atlas, Jean André Brémond|Nothing on it narrows the year; pure luck.
+europe|2010588171|Sagamore Hill, National Park Service|A leaflet of 2010.
+middle-east|2021668544|Arabia and the Red Sea, John Cary|Nothing on it narrows the year; pure luck.
+middle-east|2021668546|Arabia, Heinrich Kiepert for Carl Ritter|Nearly the same subject and years as Meyer's map of 1845.
+middle-east|2021668539|European Turkey, Brué, revised by Levasseur|The catalogue says 1816, but the publisher and the reviser named on the sheet belong to the 1870s.
+middle-east|2013593025|Persia and Arabia, Colton|Nearly the same as Johnson's map of 1864.
+middle-east|2013593036|Asian provinces of the Ottoman Empire, Kiepert|The scan shows six sections with wide gaps.
+middle-east|2003627036|Persian Empire of Darius, Moullart-Sanson|Shows antiquity, and there are already three maps by the Sanson family.
+middle-east|2017586278|Armenia and Georgia, Bellin|Nothing on it narrows the year; pure luck.
+middle-east|2021668730|Arabia and Asian Turkey, Bachiene after Bowen|Nothing on it narrows the year; pure luck.
+middle-east|2021668590|Arabia, Rigobert Bonne|Nothing on it narrows the year; pure luck.
+middle-east|2017586288|Empire of the Great Turk, William Berry|The catalogue says 1680, but the sheet is dedicated to James II, king from 1685.
+middle-east|2021668412|Arabia, Jan Jansson|The plate was reprinted and nothing on it narrows the year.
+middle-east|2013593032|The Euphrates valley, Stanford|The catalogue gives no year.
+middle-east|2021668625|War map of Egypt and the Near East, Alexander Gross|The maker died in 1958, so it is still protected in Europe.
+middle-east|2016585164|Ethnographical maps, War Office|The scan shows a book cover.
+central-south-asia|2024592872|Farther India after Ptolemy, Lorenz Fries|Shows the India of the 2nd century; nothing narrows the year of printing.
+central-south-asia|2021668698|Persia, Armenia, Anatolia and Arabia, de Wit|The plate was reprinted and nothing on it narrows the year.
+central-south-asia|2013593014|The expedition of Alexander, d'Anville|Shows antiquity; nothing narrows the year of printing.
+central-south-asia|2018588070|Hindostan, George and John Cary|The scan shows sections with gaps.
+central-south-asia|2006626073|Highland of Iran, C. F. Weiland|Nearly the same subject and years as Stieler's map of 1835.
+central-south-asia|2013593003|Turkey in Asia, Persia and Afghanistan, Lapie|Too faint to read, and nothing narrows the year.
+central-south-asia|2021668593|Asia, south western sheet, Colton|Nearly the same as Johnson's map of 1864.
+central-south-asia|2006627700|Asia and Europe, Rand McNally|Contains the same map as the sheet of 1881 by the same maker.
+central-south-asia|2004629231|Persia, Afghanistan and Baluchistan, Rand McNally|More than half of the scan is text.
+central-south-asia|2007628530|Map of Tibet, 1904|The scan shows three strips with wide gaps.
+americas|2006626018|New Spain, after Humboldt|The sheet is torn and partly missing.
+americas|2001620474|Brazil, now called New Portugal, Mathew Carey|Nothing on it narrows the year; pure luck.
+americas|2015591088|The United States and Canada, J. and A. Walker|The scan shows four sections with gaps.
+americas|2021668361|The Brazilian Empire, Conrado de Niemeyer|The varnish has darkened so much that the names cannot be read.
+americas|98687149|The Spanish-American War, Goff|The sheet names the year of the war in dozens of notes.
+americas|2021668478|Argentine railways 1899|Nearly the same as the map of 1911 by the same railway company.
+americas|2007627461|Republic of Guatemala, 1895|The legend dates every line; the year stands everywhere.
+americas|2004629152|Republic of Colombia, Enrique Vidal|The maker's year of death is not known, so the rights in Europe are unclear.
+americas|74693876|British colonies, Homann heirs|There are already three maps by this maker.
+americas|73691858|The thirteen United States, Homann heirs|There are already three maps by this maker.
+americas|2010592453|Strait of Magellan, Jodocus Hondius|There are already three maps by this maker.
+americas|2021668440|North-west coast of America, George Vancouver|Too faint to read, and the scan has a gap.
+americas|2001620472|Brazil, National Exhibition of 1908|Nearly the same as the railway map of 1910 from the same ministry.
+americas|74695637|The Antilles, Antonio Zatta|Nothing on it narrows the year; pure luck.
+americas|74693288|The whole continent of America, Sayer and Bennett|The scan shows two halves with a gap.
+americas|97683586|Manatus, the Vingboons map of Manhattan|The catalogue gives 1639, the year of the survey, but the sheet is a later copy.
+americas|2021668369|Paraguay, Willem Blaeu|The catalogue year 1616 does not fit the first printing of this plate.
+americas|2003629916|All America, Giovanni Giacomo Rossi|The scan shows only the western half.
+east-southeast-asia|2002626725|Guang yu tu atlas|The scan shows a book cover.
+east-southeast-asia|2021668356|Interior of Malacca, Godinho de Eredia|Without the scanner bed the map is under 4,000 pixels.
+east-southeast-asia|2021668278|Sea and land routes from Edo to Nagasaki|One part of a long scroll; nothing on it narrows the year.
+east-southeast-asia|gm71005171|Japan, Nagakubo Sekisui, 1791|Too dark to read, and there is already an earlier print of this map.
+east-southeast-asia|gm71005053|World map, Zhuang Tingfu|Too dark to read.
+east-southeast-asia|2011585243|Asia, Homann heirs|There are already three maps by this maker.
+east-southeast-asia|2006636641|Asia, Guillaume Delisle|The sheet says 1700, but the address on it is that of a later printing.
+east-southeast-asia|2006629363|China, Herman Moll|A small map on a page of text.
+east-southeast-asia|2006635530|China, Bonne and Santini|Nothing on it narrows the year; pure luck.
+east-southeast-asia|2006636623|Asia, Laurie and Whittle|There are already three maps by this maker.
+east-southeast-asia|2015588080|Japan and Korea, Admiralty chart|The scan is in odd pieces with a gap.
+east-southeast-asia|2007627805|Amoy tea districts|Nothing on it narrows the year; pure luck.
+east-southeast-asia|2006458352|Chinese Empire, Century Atlas|There are already three maps from this atlas.
+east-southeast-asia|2007633876|China, China Inland Mission|The scan shows four sheets with gaps.
+east-southeast-asia|2011458821|Maps of Korea and Taiwan, Ozawa Tokuhei|One harbour plan out of an album.
+central-south-asia|2021668687|Coasts from Gujarat to Siam, Pieter van der Aa|Nothing on it narrows the year; pure luck.
+central-south-asia|98687107|Malabar and Coromandel, Homann heirs|There are already three maps by this maker.
+central-south-asia|2003627034|Afghanistan, US Army engineers|Nearly the same subject and years as three other maps.
+central-south-asia|2021668610|Part of Central Asia, Royal Geographical Society|Nothing on it narrows the year; pure luck.
+central-south-asia|2013593007|Persia and Arabia, Cowperthwait|Nearly the same as Johnson's map of 1864.
+central-south-asia|2006626293|Map of Tibet, after 1862|The catalogue only gives the earliest possible year.
+central-south-asia|99447692|Routes of Asiatic Russia, 1901|The scan shows three strips with gaps.
+middle-east|2021668702|Arabia, Herman Moll|Nothing on it narrows the year; pure luck.
+middle-east|2021668703|Red Sea, d'Après de Mannevillette|Nothing on it narrows the year; pure luck.
+middle-east|2021668551|Arabia, Samuel Dunn|Nearly the same as the Arabia of the same year and publisher.
+middle-east|99446187|Palestine, d'Anville and Remondini|Nothing on it narrows the year; pure luck.
+middle-east|2021668618|Arabia and the Persian Gulf, Survey of India|The scan shows two halves with a gap.
+middle-east|2021668619|Schools of law and sects in Arabia, Achille Dardano|The maker's year of death is not confirmed, so the rights in Europe are unclear.
+middle-east|2021668659|Lebanon after the French expedition|The catalogue says 1913, the sheet itself 1862.
+middle-east|2021668405|Western East Indies, Frederik de Wit|The plate was reprinted for decades and nothing on it narrows the year.
+africa|98687196|Barbary, Nigritia and Guinea, Elwe after Delisle|Printed in 1792 from a map of 1707, so what it shows is misleading.
+africa|2021668305|Travel diary of Francisco de Lacerda|The scan shows a page of handwriting.
+africa|2024586199|The Western Ocean, Emanuel Bowen|Nearly all sea, and the notes name the year several times.
+oceania|2018693834|Fiji Islands, Krusenstern|A stained grey copy; nothing on it narrows the year.
+world|2017585632|World, Nicolas de Fer|There are already two world maps by this maker.
+world|2017585702|World, Jaillot after Sanson|There are already three maps by the Sanson family.
+europe|2021668709|Europe, Hendrik Hondius|The catalogue year 1620 does not fit; the sheet names a later publisher.
+europe|2009581687|Pieter van den Keere's atlas of the Netherlands|The scan shows a book cover.
+europe|2016586563|Sea chart of the Mediterranean, Giovanni Battista Cavallini|Nothing on it narrows the year; pure luck.
+europe|2010592710|Dordrecht and Briel, Matthäus Merian|Nothing on it narrows the year; pure luck.
+world|2021668720|Hemisphere from the Miller Atlas|There are already three maps from this atlas.
+europe|76516940|Blaeu's towns of the Netherlands|The scan shows a book cover.
+europe|99446222|Southern Ireland, Nicolas Sanson|There are already three maps by the Sanson family.
+europe|2014588813|Sea chart, Cavallini 1678|Nothing on it narrows the year; pure luck.
+europe|2021668370|Marquisate of Antwerp, Carel Allard|Too dark, and nothing on it narrows the year.
+europe|2021668375|Fortress of Ath, Frederik de Wit|Nothing on it narrows the year; pure luck.
+europe|2021668671|Ulster, William Berry after Petty|Nothing on it narrows the year; pure luck.
+europe|2018587217|Holland and Dutch Brabant, Covens and Mortier|Nothing on it narrows the year; pure luck.
+europe|2012593525|Scotland, Emanuel Bowen|Nothing on it narrows the year; pure luck.
+europe|2021668681|Bay of Vigo, James Basire|Printed in 1759 but shows the battle of 1702, which misleads.
+europe|2012586601|Venice, Bellin|Nothing on it narrows the year; pure luck.
+europe|2018588066|Siege of Mainz|Burnt and stained, and nothing on it narrows the year.
+europe|85695464|England and Wales, puzzle map by John Wallis|Half of the scan shows the wooden box.
+europe|2021668670|Ireland, Johann Baptist Homann|There are already three maps by this maker.
+europe|14002124|Plan of Saint Petersburg 1753|The scan shows a title page.
+europe|2008627963|Twenty-five miles round London, William Faden|Nothing on it narrows the year; pure luck.
+europe|2021668535|Macedonia, Franz von Reilly|Without its margins the map is under 4,000 pixels.
+europe|85690166|Vienna, Joseph Daniel von Huber|The scan shows only the upper half of the plan.
+europe|2021668455|Valencia, Tomás Vicente Tosca|The scan shows only a quarter of the plan.
+africa|2021668694|Oran, Matthaeus Seutter|The catalogue year 1750 is only a guess at a plate made after 1732.
+africa|90683990|Table Bay|Nothing on it narrows the year; pure luck.
+africa|2019589113|The river Senegal, Bellin|Nothing on it narrows the year; pure luck.
+central-south-asia|2013593205|The East Indies with the roads, Thomas Jefferys|The scan shows four pieces with gaps.
+middle-east|2021668711|Turkish Empire|The catalogue names Blaeu, the sheet itself Jan Jansson, so the year is in doubt.
+east-southeast-asia|gm71005094|Settsu province, Osaka region|Nothing on it narrows the year; pure luck.
+east-southeast-asia|83675011|Atlas of Korea|The scan shows a book cover.
+east-southeast-asia|2025367040|Bengal and Bihar, James Rennell|The scan shows two halves with a gap.
+east-southeast-asia|73691546|Islands between Formosa and the Philippines|Nothing on it narrows the year; pure luck.
+oceania|96682027|Pacific Ocean, Aaron Arrowsmith|Two of nine sheets are missing.
+oceania|2017585865|The South Sea, Nicolas de Fer|The scan shows four pieces with gaps.
+middle-east|2021668536|Turkey in Europe, Pieter van der Aa|Nothing on it narrows the year; pure luck.
+middle-east|2012593220|Mediterranean, William Heather|The catalogue says 1797, but the dedication gives Nelson a title he received in 1798.
+middle-east|2021668399|Holy Land, Hendrik Hondius|Nothing on it narrows the year; pure luck.
+middle-east|2004629154|Ancient Assyria, Philippe de la Rue|Shows antiquity; nothing narrows the year of printing.
+middle-east|94681976|A child's map of the ancient world, Alice York|The maker's year of death is not known, so the rights in Europe are unclear.
+middle-east|2021590502|Bible lands, Sunday School Board|Shows antiquity; nothing narrows the year of printing.
+middle-east|2021668693|Jerusalem, Nicolaes Visscher|The catalogue says 1756, long after the publisher's death.
+middle-east|2009582796|Tehran under Naser al-Din Shah|The catalogue year 1889 does not match the year 1309 it quotes, which is 1891 or 1892.
+world|99463788|World, drawn by a pupil in 1811|The scan is only 3,478 pixels wide, below the limit of 4,000.
+east-southeast-asia|gm71005068|The 23 provinces of the Great Qing|The catalogue only gives the earliest possible year.
+east-southeast-asia|2006629017|Korea and the Bohai coast, Japanese army survey|The scan shows pieces with a gap.
+east-southeast-asia|2019585138|Plan of Dalny|The catalogue only gives "around 1899".
+east-southeast-asia|2019588123|Canton, Daniel Vrooman|Too faint to read.
+east-southeast-asia|73692130|Hong Kong from the anchorage|A view, not a map.
+east-southeast-asia|2003627000|Macao from the sea|A view, not a map.
+east-southeast-asia|2007627808|Isothermal lines of China|Torn, and nothing on it narrows the year.
+africa|2016432163|Submarine blockade areas, Wagner and Debes|The scan shows two sheets with a gap.
+europe|2018588041|The Portuguese Douro, Joseph James Forrester|Much too long and low for a phone screen.
+europe|92684034|Offensive of the Saint-Mihiel salient|The sheet names November 1918 in its subject; nothing is left to guess.
+europe|2026355003|Georgian Military Road|Half profile, half plan; nothing on it narrows the year.
+east-southeast-asia|gm71002481|The Qing empire, Li Zhaoluo|One part of a larger map, with empty areas.
+east-southeast-asia|gm71002478|The island of Hainan|The catalogue only gives the latest possible year.
+americas|00556406|Frontier of New Spain, José de Urrutia|The scan shows four sheets with gaps.
+americas|2010593343|Hispaniola, Thomas Kitchin|Nothing on it narrows the year; pure luck.
+americas|2004629010|Mexico, d'Anville and Santini|Nothing on it narrows the year; pure luck.
+oceania|2005625316|Molokai, Hawaiian Government Survey|There are already three maps from this survey.
+central-south-asia|2013593027|Central Asia, Colton|The same map as the Colton map of Afghanistan that is already in the game.
+east-southeast-asia|2007627526|Asia, F. L. Güssefeld|There are already three maps by this publisher.
+east-southeast-asia|2018588187|Bangkok, land survey|One sheet of a series, mostly empty.
+east-southeast-asia|2019585154|Harbin|The scan shows two pieces with a gap.
+europe|2018588067|Operations of the Grande Armée|The title itself tells the campaign and its year.
+east-southeast-asia|80691955|Edo, Bushū Toshima-gun Edo shōzu|Printed in 1682 but shows the castle tower that burned down in 1657, so it copies an older map and misleads.
