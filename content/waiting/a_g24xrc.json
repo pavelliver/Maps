@@ -1,0 +1,81 @@
+{
+  "id": "a_g24xrc",
+  "kind": "antique",
+  "part": "europe",
+  "region": "europe",
+  "title": "The Austrian Empire, by Franz Fried",
+  "firstYear": 1854,
+  "lastYear": 1854,
+  "difficulty": 2,
+  "maker": {
+    "name": "Franz Fried",
+    "died": null,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6481:g6481p:fi000183r/full/!7000,7000/0/default.jpg",
+    "sha256": "cd850383d60ac2af92ba3fc5d3326fd468a3a6eb28bad88e735781b5dffac53c",
+    "width": 6999,
+    "height": 4909,
+    "patches": [
+      {
+        "x": 1616,
+        "y": 1762,
+        "w": 94,
+        "h": 50,
+        "says": "im Jahre 1854"
+      },
+      {
+        "x": 6619,
+        "y": 1030,
+        "w": 59,
+        "h": 61,
+        "says": "1848 (1848)"
+      },
+      {
+        "x": 560,
+        "y": 3718,
+        "w": 91,
+        "h": 41,
+        "says": "1851) (1851)"
+      },
+      {
+        "x": 6470,
+        "y": 4775,
+        "w": 65,
+        "h": 44,
+        "says": "191g (1919)"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "ikkamzhbkgpd",
+    "reveal": "vmvrcdiqfjpo"
+  },
+  "clues": [
+    {
+      "text": "Lombardy and Venice belong to Austria. Austria lost Lombardy in 1859.",
+      "x": 980,
+      "y": 2798,
+      "source": "https://en.wikipedia.org/wiki/Second_Italian_War_of_Independence"
+    },
+    {
+      "text": "The Serbian Voivodeship and the Banat form a land of their own. It was set up in 1849.",
+      "x": 4759,
+      "y": 3044,
+      "source": "https://en.wikipedia.org/wiki/Voivodeship_of_Serbia_and_Banat_of_Temeschwar"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2018588019/",
+    "says": "Wien : Bei Artaria & compagie., [1854]"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

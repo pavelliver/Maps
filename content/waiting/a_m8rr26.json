@@ -1,0 +1,66 @@
+{
+  "id": "a_m8rr26",
+  "kind": "antique",
+  "part": "east-southeast-asia",
+  "region": "east-southeast-asia",
+  "title": "Osaka, by Itamiya Zenbei",
+  "firstYear": 1863,
+  "lastYear": 1863,
+  "difficulty": 2,
+  "maker": {
+    "name": "Itamiya Zenbei",
+    "died": null,
+    "from": "Japan"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7964:g7964o:ct011898/full/!7000,7000/0/default.jpg",
+    "sha256": "b5f1993fa1662ba38afb8ca73efd877b2783e4e3a2ff0bfd2292de47ed9e4ccf",
+    "width": 3966,
+    "height": 7000,
+    "crop": {
+      "x": 79,
+      "y": 140,
+      "w": 3807,
+      "h": 5446
+    },
+    "patches": [
+      {
+        "x": 189,
+        "y": 4938,
+        "w": 54,
+        "h": 325,
+        "says": "文久三癸亥年 (1863)"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "lswxfvdtkasl",
+    "reveal": "grrsbrppkfna"
+  },
+  "clues": [
+    {
+      "text": "The castle is only a white spot, as the shogun did not allow it to be drawn. It burned in the civil war of 1868.",
+      "x": 1428,
+      "y": 1085,
+      "source": "https://en.wikipedia.org/wiki/Osaka_Castle"
+    },
+    {
+      "text": "Houses of the feudal lords line the river. Their lands were abolished in 1871.",
+      "x": 833,
+      "y": 2030,
+      "source": "https://en.wikipedia.org/wiki/Abolition_of_the_han_system"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/80695485/",
+    "says": "Naniwa : Itamiya Zembē, Bunkyū 3 [1863]; Naniwa : Itamiya Zembē : Kawachiya Tasuke : Sekitendō zōban, Bunkyū 3 [1863]"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

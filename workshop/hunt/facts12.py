@@ -1,0 +1,15 @@
+F={
+'doge97':('The key names the palace of the Doge. Venice was a republic of its own until 1797.','Republic of Venice',['1797']),
+'vauban68':('The town is ringed by star-shaped walls. Vauban built them for Louis XIV after France took Ath in 1667.','Ath',['1667|1668']),
+'ath97':('The Dutch text calls the town Aeth. French troops besieged it again in 1697.','Siege of Ath (1697)',['1697']),
+'derry13':('The county is called Londonderry. It got this name in 1613, when London merchants settled here.','County Londonderry',['1613']),
+'funj':('The kingdom of the Funj is marked on the Nile. Egypt conquered it in 1821.','Funj Sultanate',['1821']),
+'gulistan2':('Baku and the coast of the Caspian Sea are part of Persia\'s lands. Russia took them in 1813.','Treaty of Gulistan',['1813']),
+'bonne':('Rigobert Bonne made this map. He took over from Bellin as the navy\'s mapmaker in 1773.','Rigobert Bonne',['1773']),
+'careyguth':('The line at the top names Carey\'s American edition of a British geography book. Carey came to Philadelphia in 1784.','Mathew Carey',['1784']),
+'forthcl':('No canal joins the Forth and the Clyde. Digging began in 1768.','Forth and Clyde Canal',['1768']),
+'caledon':('Loch Ness has no canal to the sea. The Caledonian Canal opened in 1822.','Caledonian Canal',['1822']),
+'haiti04':('The west of the island is called French Quarters. It became independent as Haiti in 1804.','Haiti',['1804']),
+'rijswijk':('France and Spain share the island. Spain accepted the French part in 1697.','Peace of Ryswick',['1697']),
+'newspain21':('The title calls the land New Spain. It became independent as Mexico in 1821.','New Spain',['1821']),
+}

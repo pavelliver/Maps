@@ -1,0 +1,10 @@
+2012586601|1764|Venice, by Jacques-Nicolas Bellin|Jacques-Nicolas Bellin|1772|Europe|2|15,45 venbridge|69,18 doge97
+2021668375|1694|The fortress of Ath, by Frederik de Wit|Frederik de Wit|1706|Europe|3|49,28 vauban68|23,71 ath97
+2021668671|1689|Ulster, by William Berry after William Petty|William Berry, after William Petty|1718|Europe|2|49,35 derry13|41,29 derry89
+2017586278|1764|Armenia and Georgia, by Jacques-Nicolas Bellin|Jacques-Nicolas Bellin|1772|Europe|3|55,32 georgpers|83,42 gulistan2
+2021668590|1780|Arabia, by Rigobert Bonne|Rigobert Bonne|1795|Europe|3|21,12 suez69|22,58 funj|50,45 wahhabi
+2006635530|1779|China, by Rigobert Bonne and Paolo Santini|Rigobert Bonne, printed by Paolo Santini|1795|Europe|3|82,81.5 bonne|82,18 jeso
+2006629386|1804|China, by Mathew Carey|Mathew Carey|1839|North America|3|50,5.7 careyguth|56,81 nohk
+2012593525|1752|Scotland, by Emanuel Bowen|Emanuel Bowen|1767|Europe|3|57,65 forthcl|52,50 caledon
+2010593343|1758|Hispaniola, by Thomas Kitchin|Thomas Kitchin|1784|Europe|2|40,48.5 haiti04|52,55 rijswijk
+2004629010|1779|Mexico, by Jean-Baptiste d'Anville and Paolo Santini|Jean-Baptiste Bourguignon d'Anville, printed by Paolo Santini|1782|Europe|2|17,70 newspain21|15,74 danv82|66,5.5 louis

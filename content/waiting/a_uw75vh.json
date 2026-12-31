@@ -1,0 +1,67 @@
+{
+  "id": "a_uw75vh",
+  "kind": "antique",
+  "part": "europe",
+  "region": "europe",
+  "title": "European Russia, by C. S. Hammond",
+  "firstYear": 1918,
+  "lastYear": 1918,
+  "difficulty": 2,
+  "maker": {
+    "name": "C. S. Hammond and Company",
+    "died": null,
+    "from": "North America"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7000:g7000:ct001067/full/!7000,7000/0/default.jpg",
+    "sha256": "5e231afe3012ea935534ca73b2ef98e704e14772afecc5b2e5a649aafdd50305",
+    "width": 6054,
+    "height": 7000,
+    "patches": [
+      {
+        "x": 702,
+        "y": 6446,
+        "w": 100,
+        "h": 54,
+        "says": "Copyright 1918"
+      },
+      {
+        "x": 5083,
+        "y": 6839,
+        "w": 139,
+        "h": 161,
+        "says": "1962 (1962)"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "ssodgfmlofon",
+    "reveal": "onlqtrtrgdtx"
+  },
+  "clues": [
+    {
+      "text": "The capital is called Petrograd. It had this name from 1914 to 1924.",
+      "x": 1877,
+      "y": 2590,
+      "source": "https://en.wikipedia.org/wiki/Saint_Petersburg"
+    },
+    {
+      "text": "Austria-Hungary is one large state. It existed from 1867 to 1918.",
+      "x": 726,
+      "y": 5530,
+      "source": "https://en.wikipedia.org/wiki/Austria-Hungary"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2003627052/",
+    "says": "[S.l.], 1918"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

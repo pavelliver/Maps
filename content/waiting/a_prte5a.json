@@ -1,0 +1,66 @@
+{
+  "id": "a_prte5a",
+  "kind": "antique",
+  "part": "americas",
+  "region": "americas",
+  "title": "Canada, by Pierre Duval after Champlain",
+  "firstYear": 1664,
+  "lastYear": 1664,
+  "difficulty": 1,
+  "maker": {
+    "name": "Pierre Duval, after Samuel de Champlain",
+    "died": 1683,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3400:g3400:ct007539/full/full/0/default.jpg",
+    "sha256": "950f55e3ecb085b650f9f2fc68d755d4d3e55055ff10d70de7a6181dc98d2fb3",
+    "width": 6918,
+    "height": 5150,
+    "crop": {
+      "x": 242,
+      "y": 386,
+      "w": 6468,
+      "h": 4172
+    },
+    "patches": [
+      {
+        "x": 4390,
+        "y": 4446,
+        "w": 125,
+        "h": 72,
+        "says": "Avec Privilege 1664"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "ipfeozewswuf",
+    "reveal": "saldblfmwovx"
+  },
+  "clues": [
+    {
+      "text": "New Netherland is shown between the French and the English. The English took it in 1664.",
+      "x": 3597,
+      "y": 3193,
+      "source": "https://en.wikipedia.org/wiki/New_Netherland"
+    },
+    {
+      "text": "The title names New Sweden. This colony on the Delaware lasted from 1638 to 1655.",
+      "x": 4497,
+      "y": 4172,
+      "source": "https://en.wikipedia.org/wiki/New_Sweden"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/91683575/",
+    "says": "Paris : [s.n.], 1664."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

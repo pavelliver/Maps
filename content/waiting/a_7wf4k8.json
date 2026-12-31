@@ -1,0 +1,67 @@
+{
+  "id": "a_7wf4k8",
+  "kind": "antique",
+  "part": "europe",
+  "region": "europe",
+  "title": "Savoy and Piedmont, by Johann Martin Will",
+  "firstYear": 1793,
+  "lastYear": 1793,
+  "difficulty": 2,
+  "maker": {
+    "name": "Johann Martin Will",
+    "died": 1806,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5833:g5833s:fi000233/full/full/0/default.jpg",
+    "sha256": "9b5c86d4b6fbfa4028b081076f2e9455ec4a6229807db19aa4d5d17ccb030c45",
+    "width": 6788,
+    "height": 6041,
+    "patches": [
+      {
+        "x": 5706,
+        "y": 1352,
+        "w": 188,
+        "h": 84,
+        "says": "1793"
+      },
+      {
+        "x": 6006,
+        "y": 5422,
+        "w": 110,
+        "h": 70,
+        "says": "library stamp 1916"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "omdipcocphim",
+    "reveal": "skzoebasevkr"
+  },
+  "clues": [
+    {
+      "text": "Savoy still belongs to the king of Sardinia. French troops took it in 1792.",
+      "x": 5838,
+      "y": 967,
+      "source": "https://en.wikipedia.org/wiki/Savoy"
+    },
+    {
+      "text": "France is divided into departments. They replaced the old provinces in 1790.",
+      "x": 679,
+      "y": 2235,
+      "source": "https://en.wikipedia.org/wiki/Departments_of_France"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2018588063/",
+    "says": "Auguststae Vindelicorum : Prostat in officinii M. Will, 1793."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

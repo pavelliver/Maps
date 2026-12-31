@@ -1,0 +1,67 @@
+{
+  "id": "a_gd7q6g",
+  "kind": "antique",
+  "part": "europe",
+  "region": "europe",
+  "title": "The Russian Empire under Catherine the Great",
+  "firstYear": 1786,
+  "lastYear": 1786,
+  "difficulty": 2,
+  "maker": {
+    "name": "Unknown maker in Russia",
+    "died": null,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7000:g7000:mf000069/full/!7000,7000/0/default.jpg",
+    "sha256": "4a12d0db634f1a1b90e1f144777727faf9e12abdd80655f9eaaf2fd64b93a433",
+    "width": 6999,
+    "height": 3436,
+    "patches": [
+      {
+        "x": 4000,
+        "y": 580,
+        "w": 72,
+        "h": 56,
+        "says": "1786"
+      },
+      {
+        "x": 6922,
+        "y": 3398,
+        "w": 62,
+        "h": 36,
+        "says": "pencilled 1786"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "ygftzfpmkuve",
+    "reveal": "uvpgfwljbrgx"
+  },
+  "clues": [
+    {
+      "text": "The arms of Russia's provinces cover the pyramid. Catherine the Great redrew them in a reform that began in 1775.",
+      "x": 630,
+      "y": 2749,
+      "source": "https://en.wikipedia.org/wiki/History_of_the_administrative_division_of_Russia"
+    },
+    {
+      "text": "Crimea belongs to Russia, which annexed it in 1783.",
+      "x": 910,
+      "y": 2405,
+      "source": "https://en.wikipedia.org/wiki/Annexation_of_the_Crimean_Khanate_by_the_Russian_Empire"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/88690943/",
+    "says": "[Saint Petersburg? : s.n., 1786]"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

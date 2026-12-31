@@ -1,0 +1,67 @@
+{
+  "id": "a_mmjdkf",
+  "kind": "antique",
+  "part": "europe",
+  "region": "europe",
+  "title": "Europe with its clocks, from the Century Atlas",
+  "firstYear": 1897,
+  "lastYear": 1897,
+  "difficulty": 2,
+  "maker": {
+    "name": "The Century Company",
+    "died": null,
+    "from": "North America"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5700:g5700:ct000371/full/full/0/default.jpg",
+    "sha256": "5ff39177240816b565e59fe3e7e73cc8797f1a0657fd634a0428dc226695fcf8",
+    "width": 5114,
+    "height": 3738,
+    "crop": {
+      "x": 281,
+      "y": 131,
+      "w": 4551,
+      "h": 3226
+    },
+    "patches": [
+      {
+        "x": 678,
+        "y": 1098,
+        "w": 76,
+        "h": 46,
+        "says": "Copyright 1897"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye",
+    "series": "Century Atlas"
+  },
+  "files": {
+    "map": "hzznwmnyjoce",
+    "reveal": "xdekhqzqekzi"
+  },
+  "clues": [
+    {
+      "text": "A note explains the new time zones of Europe. Germany and Austria got Central European Time in the early 1890s.",
+      "x": 767,
+      "y": 1981,
+      "source": "https://en.wikipedia.org/wiki/Central_European_Time"
+    },
+    {
+      "text": "Austria-Hungary is one large state. It existed from 1867 to 1918.",
+      "x": 2915,
+      "y": 2280,
+      "source": "https://en.wikipedia.org/wiki/Austria-Hungary"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/99466750/",
+    "says": "New York, 1897"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "a_j3rfk6",
+  "kind": "antique",
+  "part": "europe",
+  "region": "europe",
+  "title": "The Mediterranean, by William Berry",
+  "firstYear": 1685,
+  "lastYear": 1685,
+  "difficulty": 1,
+  "maker": {
+    "name": "William Berry, after Nicolas Sanson",
+    "died": 1718,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5672:g5672m:ct000228/full/!7000,7000/0/default.jpg",
+    "sha256": "61b49735330aa8eca54e9ade4af8927ff0e7bd6ecf574b57cadcd16a8441e8fc",
+    "width": 7000,
+    "height": 4573,
+    "patches": [
+      {
+        "x": 6743,
+        "y": 4212,
+        "w": 110,
+        "h": 117,
+        "says": "1910 (1910)"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "lkxfzuijphlv",
+    "reveal": "yqsnidsbkkws"
+  },
+  "clues": [
+    {
+      "text": "The map is dedicated to King James II, who ruled from 1685 to 1688.",
+      "x": 910,
+      "y": 3933,
+      "source": "https://en.wikipedia.org/wiki/James_II_of_England"
+    },
+    {
+      "text": "The name in the title is Sanson, France's leading mapmaker, who died in 1667.",
+      "x": 6440,
+      "y": 229,
+      "source": "https://en.wikipedia.org/wiki/Nicolas_Sanson"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/99466740/",
+    "says": "London, Sold by William Berry, 1685."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

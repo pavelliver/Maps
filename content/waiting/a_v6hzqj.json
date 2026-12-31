@@ -1,0 +1,73 @@
+{
+  "id": "a_v6hzqj",
+  "kind": "antique",
+  "part": "americas",
+  "region": "americas",
+  "title": "The first map of the Mississippi, by Louis Jolliet",
+  "firstYear": 1673,
+  "lastYear": 1673,
+  "difficulty": 1,
+  "maker": {
+    "name": "Louis Jolliet",
+    "died": 1700,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:48:7:wdl_15487:F0000001/full/full/0/default.jpg",
+    "sha256": "9526f55cb570e0ca4afece6451667d697b9fee18088e8219f49d8cffde58087a",
+    "width": 6144,
+    "height": 3876,
+    "crop": {
+      "x": 61,
+      "y": 252,
+      "w": 6021,
+      "h": 3372
+    },
+    "patches": [
+      {
+        "x": 770,
+        "y": 2988,
+        "w": 150,
+        "h": 92,
+        "says": "1672"
+      },
+      {
+        "x": 1405,
+        "y": 3120,
+        "w": 185,
+        "h": 90,
+        "says": "1673"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "withuygdhfyh",
+    "reveal": "oljieqofezoo"
+  },
+  "clues": [
+    {
+      "text": "The Mississippi appears for the first time. Marquette and Jolliet travelled down it in 1673.",
+      "x": 2458,
+      "y": 1938,
+      "source": "https://en.wikipedia.org/wiki/Jacques_Marquette"
+    },
+    {
+      "text": "The lower Mississippi has no French name yet. La Salle called the land Louisiana in 1682.",
+      "x": 614,
+      "y": 2403,
+      "source": "https://en.wikipedia.org/wiki/Louisiana_(New_France)"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2021668635/",
+    "says": "[place of publication not identified] : [publisher not identified], 1673."
+  },
+  "credit": "World Digital Library, National Library of France",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

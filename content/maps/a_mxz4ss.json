@@ -1,0 +1,52 @@
+{
+  "id": "a_mxz4ss",
+  "kind": "antique",
+  "part": "east-southeast-asia",
+  "region": "east-southeast-asia",
+  "title": "Sumatra with south at the top, by Giacomo Gastaldi",
+  "firstYear": 1556,
+  "lastYear": 1556,
+  "difficulty": 3,
+  "maker": {
+    "name": "Giacomo Gastaldi, for Giovanni Battista Ramusio",
+    "died": 1566,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:56:5:wdl_17565:231/full/full/0/default.jpg",
+    "sha256": "7bf25af2bbfa6e5bc050650a139faedbf4249f4fc9576b7015f24d8a53761107",
+    "width": 6252,
+    "height": 4678,
+    "patches": [],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "xpvftahqegqu",
+    "reveal": "tpxdqlhpragx"
+  },
+  "clues": [
+    {
+      "text": "The names come from the voyage of the brothers Parmentier of Dieppe. They reached Sumatra in 1529.",
+      "x": 2813,
+      "y": 2339,
+      "source": "https://en.wikipedia.org/wiki/Jean_Parmentier_(explorer)"
+    },
+    {
+      "text": "South is at the top. The map was cut for the travel books of Ramusio, printed in Venice from 1550 on.",
+      "x": 3126,
+      "y": 374,
+      "source": "https://en.wikipedia.org/wiki/Giovanni_Battista_Ramusio"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2021668688/",
+    "says": "Venice : [publisher not identified], 1556."
+  },
+  "credit": "World Digital Library, Qatar National Library",
+  "licence": "public domain",
+  "rights": "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse.",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

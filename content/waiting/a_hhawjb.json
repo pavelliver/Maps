@@ -1,0 +1,66 @@
+{
+  "id": "a_hhawjb",
+  "kind": "antique",
+  "part": "africa",
+  "region": "africa",
+  "title": "The Sahara and West Africa, by Nicolas Sanson",
+  "firstYear": 1679,
+  "lastYear": 1679,
+  "difficulty": 2,
+  "maker": {
+    "name": "Nicolas Sanson",
+    "died": 1667,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8735:g8735:ct001449/full/!7000,7000/0/default.jpg",
+    "sha256": "c986d441627b300efd45ba06455893d649016af45ad7a428136f185e12f748cc",
+    "width": 7000,
+    "height": 4547,
+    "crop": {
+      "x": 230,
+      "y": 170,
+      "w": 6460,
+      "h": 4040
+    },
+    "patches": [
+      {
+        "x": 5596,
+        "y": 3902,
+        "w": 184,
+        "h": 90,
+        "says": "1679"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "vmzqqshcqjnl",
+    "reveal": "azzidcnkbbzw"
+  },
+  "clues": [
+    {
+      "text": "The empires of the Sahara, such as Songhai and Tombut, are drawn as kingdoms. Morocco conquered Timbuktu in 1591.",
+      "x": 1540,
+      "y": 1955,
+      "source": "https://en.wikipedia.org/wiki/Timbuktu"
+    },
+    {
+      "text": "The name in the title is Sanson, France's leading mapmaker, who died in 1667.",
+      "x": 5600,
+      "y": 3638,
+      "source": "https://en.wikipedia.org/wiki/Nicolas_Sanson"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2005625331/",
+    "says": "A Paris : Chez l'autheur, 1679."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "a_9kxhq4",
+  "kind": "antique",
+  "part": "central-south-asia",
+  "region": "central-south-asia",
+  "title": "Railways and roads of the Russian Empire",
+  "firstYear": 1916,
+  "lastYear": 1916,
+  "difficulty": 2,
+  "maker": {
+    "name": "Russian ministry of transport",
+    "died": null,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7001:g7001p:ct000890/full/!7000,7000/0/default.jpg",
+    "sha256": "733314ff91c5ff006ac429b357800c425c2f71e4df8bf429dfbbc607c8c4c803",
+    "width": 7000,
+    "height": 4757,
+    "crop": {
+      "x": 560,
+      "y": 333,
+      "w": 5880,
+      "h": 4010
+    },
+    "patches": [
+      {
+        "x": 985,
+        "y": 3882,
+        "w": 258,
+        "h": 46,
+        "says": "earlier editions 1901, 1905, 1908, 1910"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "xxkuybzziprb",
+    "reveal": "lxvfadihzwha"
+  },
+  "clues": [
+    {
+      "text": "The railway stays north of the Amur, on Russian soil. This part was finished in 1916.",
+      "x": 5180,
+      "y": 2474,
+      "source": "https://en.wikipedia.org/wiki/Amur_Railway"
+    },
+    {
+      "text": "The border cuts Sakhalin in two. Japan got the southern half in 1905.",
+      "x": 5621,
+      "y": 2236,
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Portsmouth"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2003630522/",
+    "says": "[St. Petersburg? : Otdi︠e︡l statistiki i kartografīi Ministerstva puteĭ soobshchenīi︠a︡], 1916"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "a_rycu4j",
+  "kind": "antique",
+  "part": "americas",
+  "region": "americas",
+  "title": "North America, by Philip Lea",
+  "firstYear": 1685,
+  "lastYear": 1685,
+  "difficulty": 1,
+  "maker": {
+    "name": "Philip Lea",
+    "died": 1700,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3300:g3300:mf000041/full/full/0/default.jpg",
+    "sha256": "13e2358121e0dbb42f762c39180a0c5aef6cb3c10cb7f14386eedd372a8b6c30",
+    "width": 6930,
+    "height": 6143,
+    "patches": [
+      {
+        "x": 575,
+        "y": 5796,
+        "w": 120,
+        "h": 66,
+        "says": "library stamp 1908"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "hcgcagvbelbh",
+    "reveal": "ltxyiemyvjsi"
+  },
+  "clues": [
+    {
+      "text": "California is drawn as an island. Father Kino showed around 1700 that it is not, and expeditions of 1774 to 1776 settled it.",
+      "x": 970,
+      "y": 3317,
+      "source": "https://en.wikipedia.org/wiki/Island_of_California"
+    },
+    {
+      "text": "Pennsylvania is on the map. William Penn received the land from the king in 1681.",
+      "x": 4435,
+      "y": 3379,
+      "source": "https://en.wikipedia.org/wiki/Province_of_Pennsylvania"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/99446209/",
+    "says": "[S.l., 1685]"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

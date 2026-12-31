@@ -1,0 +1,60 @@
+{
+  "id": "a_xczw3q",
+  "kind": "antique",
+  "part": "world",
+  "region": "world",
+  "title": "The whole world, by Gilles Robert de Vaugondy",
+  "firstYear": 1752,
+  "lastYear": 1752,
+  "difficulty": 2,
+  "maker": {
+    "name": "Gilles Robert de Vaugondy",
+    "died": 1766,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:23:3:wdl_14233:T0000001/full/!7000,7000/0/default.jpg",
+    "sha256": "4f85a7278c7a5230448fb563e3bdac025df131290b57c957a68ba208bdd3f380",
+    "width": 7000,
+    "height": 4453,
+    "patches": [
+      {
+        "x": 3450,
+        "y": 1082,
+        "w": 94,
+        "h": 68,
+        "says": "1752"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "gxbqmohvnnef",
+    "reveal": "abkeskjbftqj"
+  },
+  "clues": [
+    {
+      "text": "A single piece of Alaska floats in the far north-west. Bering reached that coast in 1741.",
+      "x": 1400,
+      "y": 1247,
+      "source": "https://en.wikipedia.org/wiki/Vitus_Bering"
+    },
+    {
+      "text": "The east coast of Australia is missing. Cook charted it in 1770.",
+      "x": 5950,
+      "y": 2850,
+      "source": "https://en.wikipedia.org/wiki/James_Cook"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2021668560/",
+    "says": "Paris : Didier Robert de Vaugondy and Antoine Boudet, 1752."
+  },
+  "credit": "World Digital Library, National Library of France",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

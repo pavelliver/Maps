@@ -1,0 +1,66 @@
+{
+  "id": "a_xmzs7u",
+  "kind": "antique",
+  "part": "oceania",
+  "region": "oceania",
+  "title": "The east coast of Australia, by James Cook",
+  "firstYear": 1771,
+  "lastYear": 1771,
+  "difficulty": 1,
+  "maker": {
+    "name": "James Cook",
+    "died": 1779,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:06:77:5:wdl_06775:am005458/full/!7000,7000/0/default.jpg",
+    "sha256": "14438810cb33451f8d57ed38c9f90f2ae4fcae995e42aa29bbd47b27687d967f",
+    "width": 7000,
+    "height": 4972,
+    "crop": {
+      "x": 510,
+      "y": 390,
+      "w": 5975,
+      "h": 4110
+    },
+    "patches": [
+      {
+        "x": 1816,
+        "y": 1180,
+        "w": 190,
+        "h": 114,
+        "says": "1770"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "fvdrgewtdzyj",
+    "reveal": "dlpsvzsoixxs"
+  },
+  "clues": [
+    {
+      "text": "The title calls Cook a lieutenant and commander of the Endeavour. That voyage ended in 1771.",
+      "x": 1750,
+      "y": 1119,
+      "source": "https://en.wikipedia.org/wiki/First_voyage_of_James_Cook"
+    },
+    {
+      "text": "The east coast of Australia is drawn. Cook charted it in 1770.",
+      "x": 2940,
+      "y": 2088,
+      "source": "https://en.wikipedia.org/wiki/James_Cook"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2021668444/",
+    "says": "[place of publication not identified] : [publisher not identified], 1771."
+  },
+  "credit": "World Digital Library, University of Wisconsin-Milwaukee Libraries",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

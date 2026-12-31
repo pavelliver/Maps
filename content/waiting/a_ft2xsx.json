@@ -1,0 +1,88 @@
+{
+  "id": "a_ft2xsx",
+  "kind": "antique",
+  "part": "central-south-asia",
+  "region": "central-south-asia",
+  "title": "Iran and Central Asia, by Adolf Stieler's atlas",
+  "firstYear": 1835,
+  "lastYear": 1835,
+  "difficulty": 2,
+  "maker": {
+    "name": "Julius Ludwig Grimm, for Stieler's atlas",
+    "died": 1834,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7620:g7620:ct001143/full/full/0/default.jpg",
+    "sha256": "4adb1fe6b918652f70a09470acb66785e54d983ad4407ec480918c192704904c",
+    "width": 5179,
+    "height": 4172,
+    "crop": {
+      "x": 155,
+      "y": 167,
+      "w": 4765,
+      "h": 3776
+    },
+    "patches": [
+      {
+        "x": 425,
+        "y": 3660,
+        "w": 440,
+        "h": 68,
+        "says": "1829 and 1834"
+      },
+      {
+        "x": 920,
+        "y": 3748,
+        "w": 140,
+        "h": 50,
+        "says": "1831"
+      },
+      {
+        "x": 745,
+        "y": 3776,
+        "w": 150,
+        "h": 60,
+        "says": "1835"
+      },
+      {
+        "x": 4160,
+        "y": 2912,
+        "w": 124,
+        "h": 60,
+        "says": "Jahre 1834"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye",
+    "series": "Stielers Hand-Atlas"
+  },
+  "files": {
+    "map": "ruprairdtzys",
+    "reveal": "nfguffkfgbhs"
+  },
+  "clues": [
+    {
+      "text": "The list counts Lahore as a state of its own. Britain took this kingdom of the Sikhs in 1849.",
+      "x": 4692,
+      "y": 3688,
+      "source": "https://en.wikipedia.org/wiki/Sikh_Empire"
+    },
+    {
+      "text": "Khiva, Bukhara and Kokand are states of their own. Russia conquered them between 1865 and 1876.",
+      "x": 3107,
+      "y": 918,
+      "source": "https://en.wikipedia.org/wiki/Russian_conquest_of_Central_Asia"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2006626074/",
+    "says": "Gotha : Justus Perthes, 1835"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

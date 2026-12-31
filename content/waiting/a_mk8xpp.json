@@ -1,0 +1,80 @@
+{
+  "id": "a_mk8xpp",
+  "kind": "antique",
+  "part": "europe",
+  "region": "europe",
+  "title": "Europe, by Rand McNally",
+  "firstYear": 1894,
+  "lastYear": 1894,
+  "difficulty": 2,
+  "maker": {
+    "name": "Rand McNally and Company",
+    "died": null,
+    "from": "North America"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5700:g5700:ct001974/full/!7000,7000/0/default.jpg",
+    "sha256": "210069119fdf4ee0e7dd5084fe30f8c9cd1e97a777c727d699d4f6f1eacdb63c",
+    "width": 5598,
+    "height": 7000,
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "w": 5542,
+      "h": 7000
+    },
+    "patches": [
+      {
+        "x": 1558,
+        "y": 6538,
+        "w": 76,
+        "h": 52,
+        "says": "library stamp 1894"
+      },
+      {
+        "x": 4998,
+        "y": 6778,
+        "w": 240,
+        "h": 30,
+        "says": "Copyright 1890 and 1894"
+      },
+      {
+        "x": 130,
+        "y": 3355,
+        "w": 64,
+        "h": 43,
+        "says": "1884 (1884)"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "szmawupwyrme",
+    "reveal": "ewxrsyjpwlaf"
+  },
+  "clues": [
+    {
+      "text": "Norway and Sweden share one colour. Their union ended in 1905.",
+      "x": 2351,
+      "y": 2590,
+      "source": "https://en.wikipedia.org/wiki/Union_between_Sweden_and_Norway"
+    },
+    {
+      "text": "Serbia, Romania and Bulgaria are countries of their own. The Congress of Berlin decided this in 1878.",
+      "x": 3135,
+      "y": 4830,
+      "source": "https://en.wikipedia.org/wiki/Congress_of_Berlin"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2006636627/",
+    "says": "Chicago : Rand McNally Co., 1894."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

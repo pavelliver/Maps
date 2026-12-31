@@ -1,0 +1,73 @@
+{
+  "id": "a_3wy6y7",
+  "kind": "antique",
+  "part": "africa",
+  "region": "africa",
+  "title": "Stanley's way through the great forest",
+  "firstYear": 1890,
+  "lastYear": 1890,
+  "difficulty": 2,
+  "maker": {
+    "name": "Henry Morton Stanley",
+    "died": 1904,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8650:g8650:ct001275/full/!7000,7000/0/default.jpg",
+    "sha256": "14e3f5a1d8f6fb364a29a7162137ec6fb63fbccdc5ead4590dd510869f7d3259",
+    "width": 7000,
+    "height": 5082,
+    "crop": {
+      "x": 200,
+      "y": 150,
+      "w": 6610,
+      "h": 4765
+    },
+    "patches": [
+      {
+        "x": 1218,
+        "y": 3711,
+        "w": 68,
+        "h": 59,
+        "says": "1888, (1888)"
+      },
+      {
+        "x": 970,
+        "y": 4778,
+        "w": 60,
+        "h": 41,
+        "says": "1883 (1883)"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "mjhschmivzla",
+    "reveal": "biqzabhvnjbm"
+  },
+  "clues": [
+    {
+      "text": "The title names Stanley's expedition to rescue Emin Pasha. It lasted from 1887 to 1889.",
+      "x": 700,
+      "y": 4294,
+      "source": "https://en.wikipedia.org/wiki/Emin_Pasha_Relief_Expedition"
+    },
+    {
+      "text": "Ruanda is only a name at the edge of the forest. The first European crossed the country in 1894.",
+      "x": 4900,
+      "y": 3212,
+      "source": "https://en.wikipedia.org/wiki/Gustav_Adolf_von_G%C3%B6tzen"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2006627674/",
+    "says": "New York : Charles Scribner's Sons, 1890."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

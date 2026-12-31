@@ -8,7 +8,6 @@ F={
 'japan43':('Japan is on the map, but in an odd shape. The first Europeans landed there in 1543.','Nanban trade',['1543']),
 'linsch2':('The map comes from Jan Huygen van Linschoten\'s book about the East. It was printed in 1596.','Jan Huyghen van Linschoten',['1596']),
 'wolfe':('The note says it was printed in London by John Wolfe. Linschoten\'s book came out in 1596, and in English in 1598.','Jan Huyghen van Linschoten',['1598']),
-'ewai':('The note tells of people with their faces on their chests. Raleigh brought that story back from Guiana in 1595.','Headless men',['Raleigh|Ralegh']),
 'calpen':('California is a peninsula, as it should be. From the 1620s many maps wrongly drew it as an island.','Island of California',['162\\d']),
 'nojames':('The coast north of Florida has no English towns. Jamestown was founded in 1607.','Jamestown, Virginia',['1607']),
 'velez':('The inset shows the Peñón de Vélez. Spain took this rock for good in 1564.','Peñón de Vélez de la Gomera',['1564']),

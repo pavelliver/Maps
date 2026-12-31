@@ -1,0 +1,73 @@
+{
+  "id": "a_wy2vtt",
+  "kind": "antique",
+  "part": "americas",
+  "region": "americas",
+  "title": "Central America and the ways to the Pacific, by John Disturnell",
+  "firstYear": 1850,
+  "lastYear": 1850,
+  "difficulty": 2,
+  "maker": {
+    "name": "John Disturnell",
+    "died": 1877,
+    "from": "North America"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd4:g4801:g4801p:fi000202/full/!7000,7000/0/default.jpg",
+    "sha256": "bba90ea2a920524b492e9a637550348367e50f2ddf443da79339dd6616d8f1bd",
+    "width": 7000,
+    "height": 5064,
+    "patches": [
+      {
+        "x": 4978,
+        "y": 839,
+        "w": 171,
+        "h": 84,
+        "says": "1850"
+      },
+      {
+        "x": 3699,
+        "y": 385,
+        "w": 215,
+        "h": 84,
+        "says": "library stamp 1916"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "lyzfuelyptkn",
+    "reveal": "czbkzksmsyng"
+  },
+  "clues": [
+    {
+      "text": "The title promises ways between the Atlantic and the Pacific. Gold in California made people want them in 1849.",
+      "x": 4550,
+      "y": 608,
+      "source": "https://en.wikipedia.org/wiki/California_Gold_Rush"
+    },
+    {
+      "text": "There is no railway across Panama yet. It opened in 1855.",
+      "x": 6300,
+      "y": 1519,
+      "source": "https://en.wikipedia.org/wiki/Panama_Canal_Railway"
+    },
+    {
+      "text": "The Mosquito Coast has a border of its own. Britain gave up its protection in 1860.",
+      "x": 4060,
+      "y": 2026,
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Managua"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2018588008/",
+    "says": "New York : J. Disturnell, 1850.; New York : Lith. of Sarony & Major, 1850."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

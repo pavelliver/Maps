@@ -1,0 +1,73 @@
+{
+  "id": "a_46grxq",
+  "kind": "antique",
+  "part": "world",
+  "region": "world",
+  "title": "The whole world, by Carington Bowles",
+  "firstYear": 1791,
+  "lastYear": 1791,
+  "difficulty": 2,
+  "maker": {
+    "name": "Carington Bowles",
+    "died": 1793,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct007081/full/!7000,7000/0/default.jpg",
+    "sha256": "1373c101e5e0c2ab19a077498fbcda388fc6607f5e22d944e0f2bcdc45b997b1",
+    "width": 7000,
+    "height": 5265,
+    "crop": {
+      "x": 0,
+      "y": 711,
+      "w": 7000,
+      "h": 3791
+    },
+    "patches": [
+      {
+        "x": 3301,
+        "y": 1569,
+        "w": 434,
+        "h": 69,
+        "says": "imprint with 1791"
+      },
+      {
+        "x": 6195,
+        "y": 4290,
+        "w": 116,
+        "h": 77,
+        "says": "1963 (1963)"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "adnqhxvyeywu",
+    "reveal": "cbvzpxvjgaty"
+  },
+  "clues": [
+    {
+      "text": "The title praises the discoveries of Cook, Bougainville and others in the southern seas. Cook's last ships came home in 1780.",
+      "x": 3500,
+      "y": 1264,
+      "source": "https://en.wikipedia.org/wiki/Third_voyage_of_James_Cook"
+    },
+    {
+      "text": "The United States have a colour of their own. Britain recognised them in 1783.",
+      "x": 2100,
+      "y": 2106,
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Paris_(1783)"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/77694186/",
+    "says": "London, 1791."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

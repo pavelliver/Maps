@@ -1,0 +1,58 @@
+{
+  "id": "a_y9x4sp",
+  "kind": "antique",
+  "part": "americas",
+  "region": "americas",
+  "title": "Hispaniola, by Thomas Kitchin",
+  "firstYear": 1758,
+  "lastYear": 1758,
+  "difficulty": 2,
+  "maker": {
+    "name": "Thomas Kitchin",
+    "died": 1784,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd4:g4930:g4930:ar185200/full/full/0/default.jpg",
+    "sha256": "c658fdd0512a4d8e3b46d6dc725e6594880ffe4cc469fdd9c82072ffca539ac2",
+    "width": 4228,
+    "height": 3230,
+    "crop": {
+      "x": 78,
+      "y": 205,
+      "w": 4032,
+      "h": 2790
+    },
+    "patches": [],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "yrjnpscwxoyj",
+    "reveal": "cjoxunlynmaa"
+  },
+  "clues": [
+    {
+      "text": "The west of the island is called French Quarters. It became independent as Haiti in 1804.",
+      "x": 1691,
+      "y": 1567,
+      "source": "https://en.wikipedia.org/wiki/Haiti"
+    },
+    {
+      "text": "France and Spain share the island. Spain accepted the French part in 1697.",
+      "x": 2199,
+      "y": 1776,
+      "source": "https://en.wikipedia.org/wiki/Peace_of_Ryswick"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2010593343/",
+    "says": "[London : Printed for R. Baldwin, 1758]"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

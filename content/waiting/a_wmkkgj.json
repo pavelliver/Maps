@@ -1,0 +1,81 @@
+{
+  "id": "a_wmkkgj",
+  "kind": "antique",
+  "part": "americas",
+  "region": "americas",
+  "title": "Central America, by John Baily",
+  "firstYear": 1850,
+  "lastYear": 1850,
+  "difficulty": 2,
+  "maker": {
+    "name": "John Baily, published by Trelawney Saunders",
+    "died": 1910,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd4:g4800:g4800:ma001000/full/!7000,7000/0/default.jpg",
+    "sha256": "19bde936981074f546aa7da640d5ea6c334b518ee2a96b0f81a9ac89a9ae8230",
+    "width": 7000,
+    "height": 4789,
+    "patches": [
+      {
+        "x": 1288,
+        "y": 4078,
+        "w": 171,
+        "h": 84,
+        "says": "August 1850"
+      },
+      {
+        "x": 966,
+        "y": 1381,
+        "w": 71,
+        "h": 65,
+        "says": "‘1843 (1843)"
+      },
+      {
+        "x": 395,
+        "y": 4424,
+        "w": 69,
+        "h": 40,
+        "says": "1844. (1844)"
+      },
+      {
+        "x": 2466,
+        "y": 3925,
+        "w": 60,
+        "h": 37,
+        "says": "1848, (1848)"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "vobvrokxezjk",
+    "reveal": "vicqzfvjtrtd"
+  },
+  "clues": [
+    {
+      "text": "The map shows planned ways between the two oceans. Britain and the United States made a treaty about a canal in 1850.",
+      "x": 1470,
+      "y": 3448,
+      "source": "https://en.wikipedia.org/wiki/Clayton%E2%80%93Bulwer_Treaty"
+    },
+    {
+      "text": "There is no railway across Panama yet. It opened in 1855.",
+      "x": 6440,
+      "y": 3831,
+      "source": "https://en.wikipedia.org/wiki/Panama_Canal_Railway"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2004629005/",
+    "says": "London : Trelawney Saunders, 1850."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

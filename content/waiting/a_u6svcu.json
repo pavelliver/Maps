@@ -1,0 +1,60 @@
+{
+  "id": "a_u6svcu",
+  "kind": "antique",
+  "part": "central-south-asia",
+  "region": "central-south-asia",
+  "title": "India under the Great Mogul, by Nicolas Sanson",
+  "firstYear": 1654,
+  "lastYear": 1654,
+  "difficulty": 2,
+  "maker": {
+    "name": "Nicolas Sanson",
+    "died": 1667,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7650:g7650:ct003848/full/full/0/default.jpg",
+    "sha256": "ace6b20bb5e2cbe4c7e331918b01a05685fad02777ee0b9424b07ef913af2783",
+    "width": 6699,
+    "height": 4626,
+    "patches": [
+      {
+        "x": 5642,
+        "y": 1416,
+        "w": 176,
+        "h": 74,
+        "says": "1654"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "nqfkruxvmmos",
+    "reveal": "ecytaupdljsy"
+  },
+  "clues": [
+    {
+      "text": "The Great Mogul rules India. The Mughal empire began in 1526.",
+      "x": 5895,
+      "y": 925,
+      "source": "https://en.wikipedia.org/wiki/Mughal_Empire"
+    },
+    {
+      "text": "The name in the title is Sanson, France's leading mapmaker, who died in 1667.",
+      "x": 5895,
+      "y": 1388,
+      "source": "https://en.wikipedia.org/wiki/Nicolas_Sanson"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2013593206/",
+    "says": "A Paris : Chez Pierre Mariette, rue St. Iacques a l'Esperance, 1654."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

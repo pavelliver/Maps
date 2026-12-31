@@ -1,0 +1,58 @@
+{
+  "id": "a_6jsj96",
+  "kind": "antique",
+  "part": "americas",
+  "region": "americas",
+  "title": "The seat of war in America, from the Courier de l'Europe",
+  "firstYear": 1777,
+  "lastYear": 1777,
+  "difficulty": 1,
+  "maker": {
+    "name": "Courier de l'Europe",
+    "died": null,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd371:g3710:g3710:ar073100/full/full/0/default.jpg",
+    "sha256": "54f64432242f57899044aa9c726f5ad091e80f94f691032086cabc44ed55c8ff",
+    "width": 5422,
+    "height": 3507,
+    "crop": {
+      "x": 298,
+      "y": 140,
+      "w": 4706,
+      "h": 3044
+    },
+    "patches": [],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "lzcxxvtdknls",
+    "reveal": "uclcjudlxqdj"
+  },
+  "clues": [
+    {
+      "text": "The seat of war lies along the Hudson. Burgoyne's army surrendered at Saratoga in 1777.",
+      "x": 2928,
+      "y": 2876,
+      "source": "https://en.wikipedia.org/wiki/Battles_of_Saratoga"
+    },
+    {
+      "text": "The map belongs to the newspaper Courier de l'Europe. It was printed for readers who followed the American war, which began in 1775.",
+      "x": 3416,
+      "y": 235,
+      "source": "https://en.wikipedia.org/wiki/American_Revolutionary_War"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/gm71005448/",
+    "says": "[Londres, 1777]"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

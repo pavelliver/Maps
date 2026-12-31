@@ -1,0 +1,80 @@
+{
+  "id": "a_zzc47x",
+  "kind": "antique",
+  "part": "east-southeast-asia",
+  "region": "east-southeast-asia",
+  "title": "Indochina, by the Pavie Mission",
+  "firstYear": 1895,
+  "lastYear": 1895,
+  "difficulty": 2,
+  "maker": {
+    "name": "Pierre Cupet, Jean-Baptiste Friquegnon and Joseph de Malglaive",
+    "died": 1934,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8005:g8005:ct002399/full/!7000,7000/0/default.jpg",
+    "sha256": "a3e05016d4780af9be4ea6d4af120555a00d834adda21ca6380cc537ed6d8052",
+    "width": 5336,
+    "height": 7000,
+    "crop": {
+      "x": 80,
+      "y": 140,
+      "w": 5123,
+      "h": 6790
+    },
+    "patches": [
+      {
+        "x": 4962,
+        "y": 6556,
+        "w": 155,
+        "h": 84,
+        "says": "1895"
+      },
+      {
+        "x": 4290,
+        "y": 6362,
+        "w": 655,
+        "h": 92,
+        "says": "surveys 1886-95"
+      },
+      {
+        "x": 4102,
+        "y": 6507,
+        "w": 86,
+        "h": 61,
+        "says": "1961 (1961)"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "dbyxjqsgkevk",
+    "reveal": "cmyfirnflkzw"
+  },
+  "clues": [
+    {
+      "text": "The title says Indochina. France joined its lands here into one union in 1887.",
+      "x": 4589,
+      "y": 5915,
+      "source": "https://en.wikipedia.org/wiki/French_Indochina"
+    },
+    {
+      "text": "The title names the Pavie Mission. Auguste Pavie's teams explored the country until 1895.",
+      "x": 4589,
+      "y": 6230,
+      "source": "https://en.wikipedia.org/wiki/Auguste_Pavie"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2008621654/",
+    "says": "Paris : Augustin Challamel, 1895."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

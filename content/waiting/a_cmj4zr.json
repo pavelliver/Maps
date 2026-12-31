@@ -1,0 +1,67 @@
+{
+  "id": "a_cmj4zr",
+  "kind": "antique",
+  "part": "central-south-asia",
+  "region": "central-south-asia",
+  "title": "China, after d'Anville and Karl Gützlaff",
+  "firstYear": 1834,
+  "lastYear": 1834,
+  "difficulty": 2,
+  "maker": {
+    "name": "Karl Gützlaff, after Jean-Baptiste d'Anville",
+    "died": 1851,
+    "from": "North America"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7820:g7820:ct005060/full/!7000,7000/0/default.jpg",
+    "sha256": "1f53057c2d5153712f08196025bfa3208e3a9491fbffcf7449b228b5832a7846",
+    "width": 7000,
+    "height": 4678,
+    "patches": [
+      {
+        "x": 3016,
+        "y": 962,
+        "w": 126,
+        "h": 50,
+        "says": "1834"
+      },
+      {
+        "x": 3684,
+        "y": 751,
+        "w": 101,
+        "h": 60,
+        "says": "1905 (1905)"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "odgxwbfgwyxi",
+    "reveal": "bhviywzqxpgl"
+  },
+  "clues": [
+    {
+      "text": "The title names the missionary Charles Gützlaff. He sailed along the coast of China for the first time in 1831.",
+      "x": 3115,
+      "y": 795,
+      "source": "https://en.wikipedia.org/wiki/Karl_G%C3%BCtzlaff"
+    },
+    {
+      "text": "Hong Kong is not marked. China gave it to Britain in 1842.",
+      "x": 4340,
+      "y": 4023,
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Nanking"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2006458642/",
+    "says": "New York : Published by John P. Haven, 1834"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

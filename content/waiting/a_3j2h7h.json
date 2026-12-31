@@ -1,0 +1,58 @@
+{
+  "id": "a_3j2h7h",
+  "kind": "antique",
+  "part": "central-south-asia",
+  "region": "central-south-asia",
+  "title": "Afghanistan, by the War Office",
+  "firstYear": 1912,
+  "lastYear": 1912,
+  "difficulty": 2,
+  "maker": {
+    "name": "British War Office",
+    "died": null,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7630:g7630:ct001184/full/full/0/default.jpg",
+    "sha256": "5792dc493d97abb3cd13e597490eb8ba3f71dcdfe347cda2a29c76710f9e819c",
+    "width": 6281,
+    "height": 5271,
+    "crop": {
+      "x": 545,
+      "y": 300,
+      "w": 5000,
+      "h": 4320
+    },
+    "patches": [],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "nsastxpcdxyc",
+    "reveal": "gdddumhqncqa"
+  },
+  "clues": [
+    {
+      "text": "The border between Afghanistan and India follows the Durand Line. It was agreed in 1893.",
+      "x": 2701,
+      "y": 3742,
+      "source": "https://en.wikipedia.org/wiki/Durand_Line"
+    },
+    {
+      "text": "Railways end at Peshawar. The line up the Khyber Pass opened in 1925.",
+      "x": 3769,
+      "y": 2688,
+      "source": "https://en.wikipedia.org/wiki/Khyber_Pass_Railway"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2004629161/",
+    "says": "[England] : War Office, 1912."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

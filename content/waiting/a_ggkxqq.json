@@ -1,0 +1,66 @@
+{
+  "id": "a_ggkxqq",
+  "kind": "antique",
+  "part": "americas",
+  "region": "americas",
+  "title": "The British Empire in North America, by Samuel Dunn",
+  "firstYear": 1774,
+  "lastYear": 1774,
+  "difficulty": 1,
+  "maker": {
+    "name": "Samuel Dunn",
+    "died": 1794,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3300:g3300:ar012800/full/full/0/default.jpg",
+    "sha256": "fa0ba38a70451fbd72809fbcf1bb18ef60d2fef77f7d81a7f9b712d951e2d38b",
+    "width": 4213,
+    "height": 6250,
+    "crop": {
+      "x": 190,
+      "y": 406,
+      "w": 3644,
+      "h": 5781
+    },
+    "patches": [
+      {
+        "x": 3150,
+        "y": 5675,
+        "w": 134,
+        "h": 74,
+        "says": "10 January 1774"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "vxwinickbtyk",
+    "reveal": "xlkidmoaoqop"
+  },
+  "clues": [
+    {
+      "text": "The Thirteen Colonies are still British. They declared independence in 1776.",
+      "x": 1601,
+      "y": 4812,
+      "source": "https://en.wikipedia.org/wiki/Thirteen_Colonies"
+    },
+    {
+      "text": "East and West Florida are two British colonies. That was so from 1763 to 1783.",
+      "x": 1517,
+      "y": 5625,
+      "source": "https://en.wikipedia.org/wiki/West_Florida"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/74694152/",
+    "says": "London, Printed for Robt. Sayer, 1774."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

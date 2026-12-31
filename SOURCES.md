@@ -1,6 +1,6 @@
 # Sources
 
-Generated from the records in `content/maps`. Do not edit by hand. 30 maps.
+Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 
 ## 1507: The whole world, by Martin Waldseemüller
 
@@ -15,6 +15,78 @@ Generated from the records in `content/maps`. Do not edit by hand. 30 maps.
 - Clue 3: Ships can sail around Africa. Vasco da Gama reached India that way in 1498. [source](https://en.wikipedia.org/wiki/Vasco_da_Gama)
 - Checked: 2026-12-31, second check still to do
 
+## 1519: The Atlantic, from the Miller Atlas
+
+- Maker: Lopo Homem, Pedro and Jorge Reinel, António de Holanda
+- Library: [catalogue](https://www.loc.gov/item/2021668715/), [scan](https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:18:55:7:wdl_18557:T0000001/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: [place of publication not identified] : [publisher not identified], 1519.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: World Digital Library, National Library of France
+- Hidden on the sheet: nothing, no year on it
+- Clue 1: South America is called Mundus Novus, the New World. The name America was first used in 1507. [source](https://en.wikipedia.org/wiki/Naming_of_the_Americas)
+- Clue 2: This land is labelled Bimini. Juan Ponce de León reached Florida in 1513 on a voyage said to look for it. [source](https://en.wikipedia.org/wiki/Bimini)
+- Checked: 2026-12-31, second check still to do
+
+## 1519: The China Sea, from the Miller Atlas
+
+- Maker: Lopo Homem, Pedro and Jorge Reinel, António de Holanda
+- Library: [catalogue](https://www.loc.gov/item/2021668718/), [scan](https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:18:56:0:wdl_18560:T0000001/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: [place of publication not identified] : [publisher not identified], 1519.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: World Digital Library, National Library of France
+- Hidden on the sheet: margins cropped
+- Clue 1: The sea off China is still the Great Gulf of the ancients, drawn from hearsay. The first Portuguese reached China in 1513. [source](https://en.wikipedia.org/wiki/Jorge_%C3%81lvares)
+- Clue 2: Japan is missing. The first Europeans landed there in 1543. [source](https://en.wikipedia.org/wiki/Nanban_trade)
+- Checked: 2026-12-31, second check still to do
+
+## 1519: The Indian Ocean, from the Miller Atlas
+
+- Maker: Lopo Homem, Pedro and Jorge Reinel, António de Holanda
+- Library: [catalogue](https://www.loc.gov/item/2021668717/), [scan](https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:18:55:9:wdl_18559:T0000001/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: [place of publication not identified] : [publisher not identified], 1519.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: World Digital Library, National Library of France
+- Hidden on the sheet: margins cropped
+- Clue 1: Portuguese ships cross the Indian Ocean. Vasco da Gama was the first to reach India by sea, in 1498. [source](https://en.wikipedia.org/wiki/Vasco_da_Gama)
+- Clue 2: Portuguese flags fly as far as the Malay coast. Portugal took Malacca in 1511. [source](https://en.wikipedia.org/wiki/Capture_of_Malacca_(1511))
+- Checked: 2026-12-31, second check still to do
+
+## 1525: Arabia after Ptolemy, by Willibald Pirckheimer
+
+- Maker: Willibald Pirckheimer, after Ptolemy (died 1530)
+- Library: [catalogue](https://www.loc.gov/item/2021668706/), [scan](https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:58:3:wdl_17583:164/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: Strasbourg : Johann Grüninger, 1525.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: World Digital Library, Qatar National Library
+- Hidden on the sheet: margins cropped
+- Clue 1: This is the Arabia of Ptolemy, who wrote around the year 150. Printed editions with maps began in 1477. [source](https://en.wikipedia.org/wiki/Geography_(Ptolemy))
+- Clue 2: This print belongs to the translation by Willibald Pirckheimer, published in 1525. [source](https://en.wikipedia.org/wiki/Willibald_Pirckheimer)
+- Checked: 2026-12-31, second check still to do
+
+## 1531: The world in two hearts, by Oronce Fine
+
+- Maker: Oronce Fine (died 1555)
+- Library: [catalogue](https://www.loc.gov/item/2005630228/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct001393/full/full/0/default.jpg)
+- Date in the catalogue: [Paris?] : Orontius Fineus, 1531.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: Anno 1531
+- Clue 1: A huge southern continent fills the south. Cook's second voyage, 1772 to 1775, proved it was not there. [source](https://en.wikipedia.org/wiki/Terra_Australis)
+- Clue 2: The strait at the tip of South America is open. Magellan sailed through it in 1520. [source](https://en.wikipedia.org/wiki/Strait_of_Magellan)
+- Checked: 2026-12-31, second check still to do
+
+## 1538: The world in two hearts, by Gerard Mercator
+
+- Maker: Gerard Mercator (died 1594)
+- Library: [catalogue](https://www.loc.gov/item/2021668435/), [scan](https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:06:76:6:wdl_06766:am000289/full/full/0/default.jpg)
+- Date in the catalogue: [place of publication not identified] : [publisher not identified], 1538.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: World Digital Library, University of Wisconsin-Milwaukee Libraries
+- Hidden on the sheet: 1538; capta anno 1530
+- Clue 1: The name America stands on both the northern and the southern part. Mercator was the first to do this, in 1538. [source](https://en.wikipedia.org/wiki/Naming_of_the_Americas)
+- Clue 2: A huge southern continent fills the south. Cook's second voyage, 1772 to 1775, proved it was not there. [source](https://en.wikipedia.org/wiki/Terra_Australis)
+- Checked: 2026-12-31, second check still to do
+
 ## 1541: India and Southeast Asia, by Lorenz Fries
 
 - Maker: Lorenz Fries (died 1531)
@@ -25,6 +97,43 @@ Generated from the records in `content/maps`. Do not edit by hand. 30 maps.
 - Hidden on the sheet: margins cropped
 - Clue 1: The King of Narsinga rules southern India. That is the empire of Vijayanagara, broken in battle in 1565. [source](https://en.wikipedia.org/wiki/Battle_of_Talikota)
 - Clue 2: Calicut is on the coast. Vasco da Gama landed there in 1498. [source](https://en.wikipedia.org/wiki/Vasco_da_Gama)
+- Checked: 2026-12-31, second check still to do
+
+## 1541: The whole world, by Lorenz Fries
+
+- Maker: Lorenz Fries, after Martin Waldseemüller (died 1532)
+- Library: [catalogue](https://www.loc.gov/item/2017585806/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct007012/full/full/0/default.jpg)
+- Date in the catalogue: [Vienne] : [Gaspard Trechsel], [1541]
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: margins cropped
+- Clue 1: Africa can be sailed around. Bartolomeu Dias rounded the Cape in 1488. [source](https://en.wikipedia.org/wiki/Bartolomeu_Dias)
+- Clue 2: South America is only a strip of coast. Cabral reached Brazil in 1500. [source](https://en.wikipedia.org/wiki/Pedro_%C3%81lvares_Cabral)
+- Checked: 2026-12-31, second check still to do
+
+## 1550: The whole world, by Sebastian Münster
+
+- Maker: Sebastian Münster (died 1552)
+- Library: [catalogue](https://www.loc.gov/item/84696976/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct007013r/full/full/0/default.jpg)
+- Date in the catalogue: [S.l. : s.n., 1550]
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: margins cropped
+- Clue 1: A sea nearly cuts North America in two. Verrazzano believed he saw it in 1524. [source](https://en.wikipedia.org/wiki/Giovanni_da_Verrazzano)
+- Clue 2: The strait at the tip of South America is open. Magellan sailed through it in 1520. [source](https://en.wikipedia.org/wiki/Strait_of_Magellan)
+- Clue 3: This is the world map of Sebastian Münster's Cosmographia, first printed in 1544. [source](https://en.wikipedia.org/wiki/Cosmographia_(Sebastian_M%C3%BCnster))
+- Checked: 2026-12-31, second check still to do
+
+## 1556: Sumatra with south at the top, by Giacomo Gastaldi
+
+- Maker: Giacomo Gastaldi, for Giovanni Battista Ramusio (died 1566)
+- Library: [catalogue](https://www.loc.gov/item/2021668688/), [scan](https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:56:5:wdl_17565:231/full/full/0/default.jpg)
+- Date in the catalogue: Venice : [publisher not identified], 1556.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: World Digital Library, Qatar National Library
+- Hidden on the sheet: nothing, no year on it
+- Clue 1: The names come from the voyage of the brothers Parmentier of Dieppe. They reached Sumatra in 1529. [source](https://en.wikipedia.org/wiki/Jean_Parmentier_(explorer))
+- Clue 2: South is at the top. The map was cut for the travel books of Ramusio, printed in Venice from 1550 on. [source](https://en.wikipedia.org/wiki/Giovanni_Battista_Ramusio)
 - Checked: 2026-12-31, second check still to do
 
 ## 1559: Sea chart of Europe and the Mediterranean, by Mateu Prunes
@@ -51,6 +160,200 @@ Generated from the records in `content/maps`. Do not edit by hand. 30 maps.
 - Clue 2: A cape is labelled C. California. This is the first map to use that name. [source](https://en.wikipedia.org/wiki/Americae_Sive_Quartae_Orbis_Partis_Nova_Et_Exactissima_Descriptio)
 - Checked: 2026-12-31, second check still to do
 
+## 1566: The world with south at the top, by Nicolas Desliens
+
+- Maker: Nicolas Desliens
+- Library: [catalogue](https://www.loc.gov/item/2021668638/), [scan](https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:49:0:wdl_15490:T0000001/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: [place of publication not identified] : [publisher not identified], 1566.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: World Digital Library, National Library of France
+- Hidden on the sheet: nothing, no year on it
+- Clue 1: A large land stretches south of Java. It is typical of the maps made at Dieppe between the 1540s and 1560s. [source](https://en.wikipedia.org/wiki/Dieppe_maps)
+- Clue 2: Canada's great river is there, with French names. Jacques Cartier explored it from 1534. [source](https://en.wikipedia.org/wiki/Jacques_Cartier)
+- Checked: 2026-12-31, second check still to do
+
+## 1567: Hungary, by Matthias Zündt
+
+- Maker: Matthias Zündt (died 1572)
+- Library: [catalogue](https://www.loc.gov/item/2021668431/), [scan](https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:06:76:1:wdl_06761:am001835/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: Nuremberg : [publisher not identified], 1567.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: World Digital Library, University of Wisconsin-Milwaukee Libraries
+- Hidden on the sheet: M.D.LXVII; 1567
+- Clue 1: The middle of Hungary was under Ottoman rule. Buda fell to the sultan in 1541. [source](https://en.wikipedia.org/wiki/Siege_of_Buda_(1541))
+- Clue 2: Hungary is drawn with many battle scenes. The Ottomans won the battle of Mohács in 1526. [source](https://en.wikipedia.org/wiki/Battle_of_Moh%C3%A1cs)
+- Checked: 2026-12-31, second check still to do
+
+## 1570: The Turkish Empire, by Abraham Ortelius
+
+- Maker: Abraham Ortelius (died 1598)
+- Library: [catalogue](https://www.loc.gov/item/2021668700/), [scan](https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:57:7:wdl_17577:59/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: [place of publication not identified] : [publisher not identified], 1570.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: World Digital Library, Qatar National Library
+- Hidden on the sheet: nothing, no year on it
+- Clue 1: Persia is ruled by the Sophy, as Europeans called the Safavid shahs. Their rule began in 1501. [source](https://en.wikipedia.org/wiki/Safavid_Iran)
+- Clue 2: Egypt counts as part of the Turkish empire. The Ottomans conquered it in 1517. [source](https://en.wikipedia.org/wiki/Ottoman%E2%80%93Mamluk_War_(1516%E2%80%931517))
+- Checked: 2026-12-31, second check still to do
+
+## 1571: Cologne, by Arnold Mercator
+
+- Maker: Arnold Mercator (died 1587)
+- Library: [catalogue](https://www.loc.gov/item/2021668585/), [scan](https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:39:0:wdl_14390:koln_1571_DelaG_151_Cologne/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: [place of publication not identified] : [publisher not identified], 1571.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: World Digital Library, National Library of Sweden
+- Hidden on the sheet: M.D.LXXI
+- Clue 1: A crane stands on the unfinished cathedral tower. Building stopped in the 1500s and began again in 1842. [source](https://en.wikipedia.org/wiki/Cologne_Cathedral)
+- Clue 2: Arnold Mercator drew this plan. He was the son of the famous Gerard Mercator and died in 1587. [source](https://en.wikipedia.org/wiki/Arnold_Mercator)
+- Checked: 2026-12-31, second check still to do
+
+## 1572: The northern lands with sea monsters, after Olaus Magnus
+
+- Maker: Antonio Lafreri, after Olaus Magnus (died 1577)
+- Library: [catalogue](https://www.loc.gov/item/2021668418/), [scan](https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:03:03:7:wdl_03037:001998377/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: Rome : Antoine Lafréry, 1572.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: World Digital Library, National Library of Sweden
+- Hidden on the sheet: Anno M D LXXII
+- Clue 1: Sea monsters fill the northern sea. They come from the Carta marina of Olaus Magnus, printed in 1539. [source](https://en.wikipedia.org/wiki/Carta_marina)
+- Clue 2: The note names the printer Antonio Lafreri in Rome. He died in 1577. [source](https://en.wikipedia.org/wiki/Antonio_Lafreri)
+- Checked: 2026-12-31, second check still to do
+
+## 1575: Algiers, by Georg Braun and Frans Hogenberg
+
+- Maker: Frans Hogenberg and Georg Braun (died 1622)
+- Library: [catalogue](https://www.loc.gov/item/2021668695/), [scan](https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:57:2:wdl_17572:253/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: Cologne : Philippe Galle, 1575.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: World Digital Library, Qatar National Library
+- Hidden on the sheet: margins cropped
+- Clue 1: A stone pier joins the islet to the town. The Ottomans took the Spanish fort on it in 1529 and built the harbour. [source](https://en.wikipedia.org/wiki/Pe%C3%B1%C3%B3n_of_Algiers)
+- Clue 2: People in local dress stand in front of the town. That is the style of the Civitates Orbis Terrarum, printed in Cologne from 1572. [source](https://en.wikipedia.org/wiki/Civitates_orbis_terrarum)
+- Checked: 2026-12-31, second check still to do
+
+## 1578: Arabia after Ptolemy, by Gerard Mercator
+
+- Maker: Gerard Mercator, after Ptolemy (died 1594)
+- Library: [catalogue](https://www.loc.gov/item/2021668707/), [scan](https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:58:4:wdl_17584:175/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: [place of publication not identified] : [publisher not identified], 1578.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: World Digital Library, Qatar National Library
+- Hidden on the sheet: nothing, no year on it
+- Clue 1: This is the Arabia of Ptolemy, who wrote around the year 150. Printed editions with maps began in 1477. [source](https://en.wikipedia.org/wiki/Geography_(Ptolemy))
+- Clue 2: The clear engraved lettering is Mercator's. He published his Ptolemy in 1578. [source](https://en.wikipedia.org/wiki/Gerardus_Mercator)
+- Checked: 2026-12-31, second check still to do
+
+## 1579: Asia, by Abraham Ortelius
+
+- Maker: Abraham Ortelius (died 1598)
+- Library: [catalogue](https://www.loc.gov/item/2021668733/), [scan](https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:18:90:1:wdl_18901:HC.MAP.1187_A/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: [place of publication not identified] : [publisher not identified], 1579.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: World Digital Library, Qatar National Library
+- Hidden on the sheet: nothing, no year on it
+- Clue 1: Japan is on the map, but in an odd shape. The first Europeans landed there in 1543. [source](https://en.wikipedia.org/wiki/Nanban_trade)
+- Clue 2: New Guinea is on the map. It got this name in 1545. [source](https://en.wikipedia.org/wiki/New_Guinea)
+- Clue 3: China is drawn from Portuguese reports. Portugal settled at Macau in 1557. [source](https://en.wikipedia.org/wiki/Macau)
+- Checked: 2026-12-31, second check still to do
+
+## 1581: The New World, by André Thevet
+
+- Maker: André Thevet (died 1590)
+- Library: [catalogue](https://www.loc.gov/item/2017585830/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3290:g3290:ct007017/full/full/0/default.jpg)
+- Date in the catalogue: A Paris : Chez Guillaume Chaudiere, ruë S. Iaques, à l'enseigne du temps & de l'Homme Sauuge, 1581.
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: margins cropped
+- Clue 1: André Thevet speaks to the reader here. He had been in the French colony in Brazil in 1555. [source](https://en.wikipedia.org/wiki/Andr%C3%A9_Thevet)
+- Clue 2: A huge southern continent fills the south. Cook's second voyage, 1772 to 1775, proved it was not there. [source](https://en.wikipedia.org/wiki/Terra_Australis)
+- Clue 3: New Guinea is on the map. It got this name in 1545. [source](https://en.wikipedia.org/wiki/New_Guinea)
+- Checked: 2026-12-31, second check still to do
+
+## 1589: Wallachia, Serbia and Bulgaria, by Gerard Mercator
+
+- Maker: Gerard Mercator (died 1594)
+- Library: [catalogue](https://www.loc.gov/item/2021668532/), [scan](https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:81:1:wdl_11811:KKR-11/full/full/0/default.jpg)
+- Date in the catalogue: Duisburg : [publisher not identified], 1589.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: World Digital Library, National and University Library "St Kliment Ohridski" -- Skopje
+- Hidden on the sheet: margins cropped
+- Clue 1: A crescent stands over the title. Wallachia and its neighbours lay under the Ottoman sultan. [source](https://en.wikipedia.org/wiki/Wallachia)
+- Clue 2: The signature is that of Gerard Mercator, who died in 1594. [source](https://en.wikipedia.org/wiki/Gerardus_Mercator)
+- Checked: 2026-12-31, second check still to do
+
+## 1595: Goa, by Jan Huygen van Linschoten
+
+- Maker: Jan Huygen van Linschoten (died 1611)
+- Library: [catalogue](https://www.loc.gov/item/2021668295/), [scan](https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:00:02:2:wdl_00022:cart325183/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: [place of publication not identified] : [publisher not identified], 1595.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: World Digital Library, National Library of Brazil
+- Hidden on the sheet: 1595; ao. 1595; margins cropped
+- Clue 1: Goa was the capital of Portuguese India. Portugal took it in 1510. [source](https://en.wikipedia.org/wiki/Portuguese_conquest_of_Goa)
+- Clue 2: The Dutch text gives Jan Huygen van Linschoten as author. His book on the East came out in 1596. [source](https://en.wikipedia.org/wiki/Jan_Huyghen_van_Linschoten)
+- Checked: 2026-12-31, second check still to do
+
+## 1596: Arabia, Persia and India, by Henricus van Langren
+
+- Maker: Henricus van Langren, for Jan Huygen van Linschoten
+- Library: [catalogue](https://www.loc.gov/item/2021668673/), [scan](https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:16:19:5:wdl_16195:41/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: Amsterdam : Cornelis Claesz, 1596.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: World Digital Library, Qatar National Library
+- Hidden on the sheet: margins cropped
+- Clue 1: Hormuz is shown as the key to the Gulf. Portugal lost it to Persia and England in 1622. [source](https://en.wikipedia.org/wiki/Hormuz_Island)
+- Clue 2: The map comes from Jan Huygen van Linschoten's book about the East. It was printed in 1596. [source](https://en.wikipedia.org/wiki/Jan_Huyghen_van_Linschoten)
+- Checked: 2026-12-31, second check still to do
+
+## 1596 to 1598: West Africa, by Arnold van Langren
+
+- Maker: Arnold van Langren, for Jan Huygen van Linschoten
+- Library: [catalogue](https://www.loc.gov/item/2021668690/), [scan](https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:56:7:wdl_17567:240/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: London : John Wolfe, 1596.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: World Digital Library, Qatar National Library
+- Hidden on the sheet: margins cropped
+- Clue 1: The panels show Ascension and Saint Helena, stops on the Portuguese way to India. Saint Helena was found in 1502. [source](https://en.wikipedia.org/wiki/History_of_Saint_Helena)
+- Clue 2: The note says it was printed in London by John Wolfe. Linschoten's book came out in 1596, and in English in 1598. [source](https://en.wikipedia.org/wiki/Jan_Huyghen_van_Linschoten)
+- Checked: 2026-12-31, second check still to do
+
+## 1597: Amsterdam from above, by Pieter Bast
+
+- Maker: Pieter Bast (died 1605)
+- Library: [catalogue](https://www.loc.gov/item/2021668584/), [scan](https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:38:9:wdl_14389:DelaG_161_Amsterdam/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: [place of publication not identified] : [publisher not identified], 1597.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: World Digital Library, National Library of Sweden
+- Hidden on the sheet: Anno 1597, twice; margins cropped
+- Clue 1: Fields still lie where Amsterdam's famous ring of canals runs. Digging began in 1613. [source](https://en.wikipedia.org/wiki/Canals_of_Amsterdam)
+- Clue 2: Merchant ships crowd the harbour. The first Dutch fleet to the East Indies came home in 1597. [source](https://en.wikipedia.org/wiki/First_Dutch_Expedition_to_the_East_Indies)
+- Checked: 2026-12-31, second check still to do
+
+## 1598: Guiana and the golden city, by Jodocus Hondius
+
+- Maker: Jodocus Hondius (died 1612)
+- Library: [catalogue](https://www.loc.gov/item/2021668301/), [scan](https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:00:16:5:wdl_00165:cart170410/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: Amsterdam : [publisher not identified], 1598.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: World Digital Library, National Library of Brazil
+- Hidden on the sheet: 1594. 95 ende 1596; margins cropped
+- Clue 1: A great lake lies in Guiana, with the golden city Manoa beside it. Raleigh searched for it in 1595. [source](https://en.wikipedia.org/wiki/Lake_Parime)
+- Clue 2: The note tells of people with their faces on their chests. Walter Raleigh brought this story back from Guiana. [source](https://en.wikipedia.org/wiki/Headless_men)
+- Checked: 2026-12-31, second check still to do
+
+## 1600: California, New Spain and Florida, by Gabriel Tatton
+
+- Maker: Gabriel Tatton, engraved by Benjamin Wright
+- Library: [catalogue](https://www.loc.gov/item/99446134/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3300:g3300:np000055/full/full/0/default.jpg)
+- Date in the catalogue: [S.l.], 1600.
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: 1600
+- Clue 1: California is a peninsula, as it should be. From the 1620s many maps wrongly drew it as an island. [source](https://en.wikipedia.org/wiki/Island_of_California)
+- Clue 2: The coast north of Florida has no English towns. Jamestown was founded in 1607. [source](https://en.wikipedia.org/wiki/Jamestown,_Virginia)
+- Checked: 2026-12-31, second check still to do
+
 ## 1602: The western half of a Chinese world map, by Matteo Ricci
 
 - Maker: Matteo Ricci, with Chinese scholars and printers (died 1610)
@@ -62,6 +365,92 @@ Generated from the records in `content/maps`. Do not edit by hand. 30 maps.
 - Clue 1: European geography in Chinese characters: the work of the Jesuit Matteo Ricci, who lived in China from 1582 to 1610. [source](https://en.wikipedia.org/wiki/Matteo_Ricci)
 - Clue 2: The sea is named after the Great Ming, the dynasty that ruled China until 1644. [source](https://en.wikipedia.org/wiki/Ming_dynasty)
 - Clue 3: A huge southern continent fills the bottom of the map. James Cook's voyages ended that idea in the 1770s. [source](https://en.wikipedia.org/wiki/Terra_Australis)
+- Checked: 2026-12-31, second check still to do
+
+## 1606: Ireland with west at the top, by Baptista Boazio
+
+- Maker: Baptista Boazio
+- Library: [catalogue](https://www.loc.gov/item/99466746/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5780:g5780:ct000403/full/full/0/default.jpg)
+- Date in the catalogue: [Antwerp : A. Ortelius, 1606]
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: nothing, no year on it
+- Clue 1: Ulster still has no English and Scottish towns. King James began to settle it in 1609. [source](https://en.wikipedia.org/wiki/Plantation_of_Ulster)
+- Clue 2: Ireland is split among the great families. Many of their chiefs fled the country in 1607. [source](https://en.wikipedia.org/wiki/Flight_of_the_Earls)
+- Checked: 2026-12-31, second check still to do
+
+## 1606: Fez and Morocco, by Jodocus Hondius
+
+- Maker: Jodocus Hondius (died 1612)
+- Library: [catalogue](https://www.loc.gov/item/2021668689/), [scan](https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:56:6:wdl_17566:239/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: Amsterdam : Jodocus Hondius, 1606.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: World Digital Library, Qatar National Library
+- Hidden on the sheet: nothing, no year on it
+- Clue 1: The inset shows the Peñón de Vélez. Spain took this rock for good in 1564. [source](https://en.wikipedia.org/wiki/Pe%C3%B1%C3%B3n_de_V%C3%A9lez_de_la_Gomera)
+- Clue 2: Fez and Morocco are two kingdoms. The sons of Ahmad al-Mansur split the country after his death in 1603. [source](https://en.wikipedia.org/wiki/Ahmad_al-Mansur)
+- Clue 3: Jodocus Hondius signed this map. He published Mercator's atlas again in 1606. [source](https://en.wikipedia.org/wiki/Jodocus_Hondius)
+- Checked: 2026-12-31, second check still to do
+
+## 1610: Spain and Portugal, by Jodocus Hondius
+
+- Maker: Jodocus Hondius (died 1612)
+- Library: [catalogue](https://www.loc.gov/item/2021668454/), [scan](https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:07:32:8:wdl_07328:mv_3_adenda15/full/full/0/default.jpg)
+- Date in the catalogue: Amsterdam : [publisher not identified], 1610.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: World Digital Library, National Library of Spain
+- Hidden on the sheet: margins cropped
+- Clue 1: The king's portrait is Philip III, who ruled Spain from 1598 to 1621. [source](https://en.wikipedia.org/wiki/Philip_III_of_Spain)
+- Clue 2: The dog and globe are the shop sign of Jodocus Hondius. He died in 1612. [source](https://en.wikipedia.org/wiki/Jodocus_Hondius)
+- Clue 3: Portugal is shown as part of Spain. One king ruled both from 1580 to 1640. [source](https://en.wikipedia.org/wiki/Iberian_Union)
+- Checked: 2026-12-31, second check still to do
+
+## 1611: The Low Countries as a lion, by Jodocus Hondius
+
+- Maker: Jodocus Hondius (died 1612)
+- Library: [catalogue](https://www.loc.gov/item/97683562/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5990:g5990:ct000073/full/full/0/default.jpg)
+- Date in the catalogue: [S.l.], 1611.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: Anno 1611
+- Clue 1: The Low Countries are drawn as a lion. The first Leo Belgicus appeared in 1583, during the revolt against Spain. [source](https://en.wikipedia.org/wiki/Leo_Belgicus)
+- Clue 2: North Holland is full of lakes. The largest, the Beemster, was pumped dry in 1612. [source](https://en.wikipedia.org/wiki/Beemster)
+- Checked: 2026-12-31, second check still to do
+
+## 1618: The whole world, by Jan Jansson
+
+- Maker: Jan Jansson (died 1664)
+- Library: [catalogue](https://www.loc.gov/item/2017585805/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct007035/full/full/0/default.jpg)
+- Date in the catalogue: Amstelodami : Excudebat Joannes Janssonius, 1618.
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: A° 1618
+- Clue 1: Tierra del Fuego is still part of the southern continent. Le Maire and Schouten sailed south of it in 1616. [source](https://en.wikipedia.org/wiki/Le_Maire_Strait)
+- Clue 2: The text lists all who had sailed around the world. The last is Joris van Spilbergen, home in 1617. [source](https://en.wikipedia.org/wiki/Joris_van_Spilbergen)
+- Checked: 2026-12-31, second check still to do
+
+## 1622: The Pacific, by Hessel Gerritsz
+
+- Maker: Hessel Gerritsz (died 1632)
+- Library: [catalogue](https://www.loc.gov/item/2021668722/), [scan](https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:18:56:4:wdl_18564:T0000001/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: [place of publication not identified] : [publisher not identified], 1622.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: World Digital Library, National Library of France
+- Hidden on the sheet: CIƆ IƆC XXII
+- Clue 1: Ships can pass south of Tierra del Fuego. Le Maire and Schouten found that way in 1616. [source](https://en.wikipedia.org/wiki/Le_Maire_Strait)
+- Clue 2: Only a few pieces of Australia's coast are known. The first Dutch landing was in 1606. [source](https://en.wikipedia.org/wiki/Janszoon_voyage_of_1605%E2%80%9306)
+- Checked: 2026-12-31, second check still to do
+
+## 1639: The whole world, by Claes Jansz. Visscher
+
+- Maker: Claes Jansz. Visscher (died 1652)
+- Library: [catalogue](https://www.loc.gov/item/2017585801/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct007033/full/full/0/default.jpg)
+- Date in the catalogue: Amstelodami : [Claes Jansz. Visscher], anno 1639.
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: Anno 1639; pencilled 1639
+- Clue 1: Hudson Bay is on the map. Henry Hudson sailed into it in 1610. [source](https://en.wikipedia.org/wiki/Hudson_Bay)
+- Clue 2: A huge southern continent fills the south. Cook's second voyage, 1772 to 1775, proved it was not there. [source](https://en.wikipedia.org/wiki/Terra_Australis)
 - Checked: 2026-12-31, second check still to do
 
 ## 1648: Ukraine with south at the top, by Guillaume de Beauplan

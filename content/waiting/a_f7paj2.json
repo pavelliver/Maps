@@ -1,0 +1,87 @@
+{
+  "id": "a_f7paj2",
+  "kind": "antique",
+  "part": "americas",
+  "region": "americas",
+  "title": "Saint Croix in the Caribbean, by Jens Michelsen Beck",
+  "firstYear": 1754,
+  "lastYear": 1754,
+  "difficulty": 2,
+  "maker": {
+    "name": "Jens Michelsen Beck",
+    "died": null,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5012:g5012s:ct000319/full/!7000,7000/0/default.jpg",
+    "sha256": "dc49452d9b4afb17cb4e180d339449bab931ad665a2f3009d9918004c3c4fba4",
+    "width": 7000,
+    "height": 4665,
+    "patches": [
+      {
+        "x": 2784,
+        "y": 3459,
+        "w": 576,
+        "h": 149,
+        "says": "later note: Juny maaned 1767"
+      },
+      {
+        "x": 3699,
+        "y": 4500,
+        "w": 142,
+        "h": 57,
+        "says": "Hafniæ 1754"
+      },
+      {
+        "x": 6292,
+        "y": 4518,
+        "w": 150,
+        "h": 72,
+        "says": "pencilled 1767"
+      },
+      {
+        "x": 4767,
+        "y": 4159,
+        "w": 118,
+        "h": 79,
+        "says": "1907} (1907)"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "oczhnnmicmse",
+    "reveal": "crqdalanfvar"
+  },
+  "clues": [
+    {
+      "text": "The map is dedicated to Moltke, the most powerful man under King Frederick V, who ruled from 1746 to 1766.",
+      "x": 1120,
+      "y": 3779,
+      "source": "https://en.wikipedia.org/wiki/Adam_Gottlob_Moltke"
+    },
+    {
+      "text": "The island is Danish. Denmark bought Saint Croix in 1733.",
+      "x": 5880,
+      "y": 4059,
+      "source": "https://en.wikipedia.org/wiki/Saint_Croix"
+    },
+    {
+      "text": "The whole island is divided into numbered plantations. In 1754 the Danish king took it over from the trading company.",
+      "x": 2100,
+      "y": 2239,
+      "source": "https://en.wikipedia.org/wiki/Danish_West_Indies"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/74696186/",
+    "says": "Haffniæ, 1754."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "a_wypbtr",
+  "kind": "antique",
+  "part": "east-southeast-asia",
+  "region": "east-southeast-asia",
+  "title": "Edo, by Ochikochi Dōin",
+  "firstYear": 1676,
+  "lastYear": 1676,
+  "difficulty": 3,
+  "maker": {
+    "name": "Ochikochi Dōin",
+    "died": null,
+    "from": "Japan"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7964:g7964t:ct011926/full/!7000,7000/0/default.jpg",
+    "sha256": "806d8bcfe131477065e16a4ba368a690f9a768410f10bc77fd1fded8543e165b",
+    "width": 7000,
+    "height": 6554,
+    "patches": [
+      {
+        "x": 345,
+        "y": 5495,
+        "w": 190,
+        "h": 330,
+        "says": "延寶四年 丙辰 (1676)"
+      },
+      {
+        "x": 6672,
+        "y": 445,
+        "w": 185,
+        "h": 440,
+        "says": "later note: 文政拾弐年 (1829)"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "wwusvdypdugz",
+    "reveal": "avtyuzanfbor"
+  },
+  "clues": [
+    {
+      "text": "The castle has no great tower. It burned down in the fire of 1657 and was never rebuilt.",
+      "x": 3780,
+      "y": 3080,
+      "source": "https://en.wikipedia.org/wiki/Edo_Castle"
+    },
+    {
+      "text": "A bridge crosses the Sumida river. Ryōgoku Bridge was built in 1659.",
+      "x": 4270,
+      "y": 4850,
+      "source": "https://en.wikipedia.org/wiki/Ry%C5%8Dgoku_Bridge"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/gm71005200/",
+    "says": "[Tokyo?] : Kyōjiya Kahē, Empō 4 i.e. [1676]"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

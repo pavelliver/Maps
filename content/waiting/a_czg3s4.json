@@ -1,0 +1,60 @@
+{
+  "id": "a_czg3s4",
+  "kind": "antique",
+  "part": "east-southeast-asia",
+  "region": "east-southeast-asia",
+  "title": "Kyoto, published by Hayashi Yoshinaga",
+  "firstYear": 1686,
+  "lastYear": 1686,
+  "difficulty": 3,
+  "maker": {
+    "name": "Hayashi Yoshinaga",
+    "died": null,
+    "from": "Japan"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:43:6:wdl_14436:ezu7/full/!7000,7000/0/default.jpg",
+    "sha256": "bbee8e3c6e5ed8077734421cc4ce0863d6aefb16cdfe6512a269709485a9547c",
+    "width": 5303,
+    "height": 7000,
+    "patches": [
+      {
+        "x": 95,
+        "y": 5235,
+        "w": 110,
+        "h": 420,
+        "says": "貞享三丙寅年 (1686)"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "rvbubxvjezum",
+    "reveal": "onxqvrovlvqh"
+  },
+  "clues": [
+    {
+      "text": "Nijō Castle stands in the west of the city. The shogun finished it in 1626.",
+      "x": 1458,
+      "y": 3045,
+      "source": "https://en.wikipedia.org/wiki/Nij%C5%8D_Castle"
+    },
+    {
+      "text": "The hall of the Great Buddha stands at the foot of the hills. It burned down in 1798.",
+      "x": 3924,
+      "y": 4550,
+      "source": "https://en.wikipedia.org/wiki/H%C5%8Dk%C5%8D-ji_(Kyoto)"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2021668279/",
+    "says": "Kyoto : Hayashi Kichiei, 1686."
+  },
+  "credit": "World Digital Library, National Diet Library",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "a_r5gwgr",
+  "kind": "antique",
+  "part": "east-southeast-asia",
+  "region": "east-southeast-asia",
+  "title": "Beijing and Tianjin in the Boxer uprising, by Ferdinand von Richthofen",
+  "firstYear": 1900,
+  "lastYear": 1900,
+  "difficulty": 1,
+  "maker": {
+    "name": "Ferdinand von Richthofen",
+    "died": 1905,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7824:g7824b:ct001954/full/full/0/default.jpg",
+    "sha256": "b3f8f458208af6720394d232c7bc48513fa8f8fd27f4bee468f3c71449447534",
+    "width": 4710,
+    "height": 6660,
+    "crop": {
+      "x": 47,
+      "y": 33,
+      "w": 4616,
+      "h": 6394
+    },
+    "patches": [
+      {
+        "x": 2535,
+        "y": 742,
+        "w": 140,
+        "h": 70,
+        "says": "1878"
+      },
+      {
+        "x": 3168,
+        "y": 805,
+        "w": 135,
+        "h": 72,
+        "says": "Reimer 1885"
+      },
+      {
+        "x": 4300,
+        "y": 840,
+        "w": 150,
+        "h": 70,
+        "says": "Reimer 1900"
+      },
+      {
+        "x": 1772,
+        "y": 6290,
+        "w": 95,
+        "h": 56,
+        "says": "bis Anfang 1900"
+      },
+      {
+        "x": 3985,
+        "y": 6280,
+        "w": 98,
+        "h": 52,
+        "says": "Reimer 1882"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "fiqlaumzzkdu",
+    "reveal": "xhtrzzttdnly"
+  },
+  "clues": [
+    {
+      "text": "The title names the Boxer uprising. It reached Beijing in June 1900.",
+      "x": 2120,
+      "y": 200,
+      "source": "https://en.wikipedia.org/wiki/Boxer_Rebellion"
+    },
+    {
+      "text": "The Boxers and Chinese troops besieged the foreign embassies here for 55 days, in the summer of 1900.",
+      "x": 2355,
+      "y": 3730,
+      "source": "https://en.wikipedia.org/wiki/Siege_of_the_International_Legations"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2006629788/",
+    "says": "Berlin : Dietrich Reimer, 1900."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

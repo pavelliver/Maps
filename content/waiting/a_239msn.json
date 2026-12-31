@@ -1,0 +1,73 @@
+{
+  "id": "a_239msn",
+  "kind": "antique",
+  "part": "americas",
+  "region": "americas",
+  "title": "The United States of Mexico, by John Disturnell",
+  "firstYear": 1847,
+  "lastYear": 1847,
+  "difficulty": 1,
+  "maker": {
+    "name": "John Disturnell",
+    "died": 1877,
+    "from": "North America"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd4:g4410:g4410:ct000581/full/!7000,7000/0/default.jpg",
+    "sha256": "35d535229babd18a2d3679e441043bbbb49f7e487647bf8bb7a14d6382bb52fa",
+    "width": 7000,
+    "height": 5072,
+    "crop": {
+      "x": 70,
+      "y": 50,
+      "w": 6860,
+      "h": 4925
+    },
+    "patches": [
+      {
+        "x": 5405,
+        "y": 1345,
+        "w": 112,
+        "h": 70,
+        "says": "1847"
+      },
+      {
+        "x": 6712,
+        "y": 4770,
+        "w": 60,
+        "h": 46,
+        "says": "library stamp"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "ifzlnykvqmgu",
+    "reveal": "cxjlkrgjfcyu"
+  },
+  "clues": [
+    {
+      "text": "This is John Disturnell's map. It became part of the peace treaty between Mexico and the United States in 1848.",
+      "x": 5460,
+      "y": 710,
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Guadalupe_Hidalgo"
+    },
+    {
+      "text": "California belongs to Mexico. The United States took it in 1848.",
+      "x": 1050,
+      "y": 1268,
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Guadalupe_Hidalgo"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2012593364/",
+    "says": "Nueva York : Lo publican J. Disturnell, 102 Broadway, 1847."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

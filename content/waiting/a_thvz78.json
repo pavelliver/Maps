@@ -1,0 +1,60 @@
+{
+  "id": "a_thvz78",
+  "kind": "antique",
+  "part": "east-southeast-asia",
+  "region": "east-southeast-asia",
+  "title": "Asia as a jigsaw puzzle, by the shop of John Spilsbury",
+  "firstYear": 1772,
+  "lastYear": 1772,
+  "difficulty": 2,
+  "maker": {
+    "name": "John Spilsbury",
+    "died": 1769,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7401:g7401a:ct011934/full/full/0/default.jpg",
+    "sha256": "ac1dc8006fceb5716f10fd2a274905bb1849cd4c637a8c8b09f932f9c03e5e44",
+    "width": 6366,
+    "height": 5894,
+    "patches": [
+      {
+        "x": 738,
+        "y": 1250,
+        "w": 145,
+        "h": 84,
+        "says": "1772"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "meqmpneocjjq",
+    "reveal": "hjwehymksbuj"
+  },
+  "clues": [
+    {
+      "text": "The map is cut into a jigsaw puzzle. John Spilsbury of London sold the first ones in the 1760s.",
+      "x": 3374,
+      "y": 3242,
+      "source": "https://en.wikipedia.org/wiki/John_Spilsbury_(cartographer)"
+    },
+    {
+      "text": "The east coast of Australia is missing. Cook charted it in 1770.",
+      "x": 5920,
+      "y": 5422,
+      "source": "https://en.wikipedia.org/wiki/James_Cook"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/85696123/",
+    "says": "London : Sold by T. Woodman & H. Mutlow (Late Spilsbury's), 1772."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

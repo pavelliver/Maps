@@ -6930,5 +6930,227 @@
    3533
   ],
   "covers": []
+ },
+ {
+  "item": "2006635530",
+  "part": "east-southeast-asia",
+  "title": "L'Empire de la Chine avec la Tartarie chinoise ; d'après l'atlas chinois",
+  "published": [
+   "A Paris : par M. Bonne ; À Venise : par P. Santini, chez Mr. Remondini, 1779."
+  ],
+  "makers": [
+   "bonne, rigobert",
+   "remondini (firm)",
+   "santini, p."
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7820:g7820:ct004977/full/!7000,7000/0/default.jpg",
+  "sha256": "3705f4ad85f76d5cfe4f7593dc29b7573dd2140dbaf3c7fae12f941945f7b0b8",
+  "crop": [
+   910,
+   196,
+   5158,
+   4512
+  ],
+  "covers": [
+   [
+    5364,
+    4192,
+    149,
+    54,
+    "1779"
+   ]
+  ]
+ },
+ {
+  "item": "2004629010",
+  "part": "americas",
+  "title": "Carte du Mexique et de la Nouvelle Espagne : contenant la partie australe de l'Amérique Septentle",
+  "published": [
+   "À Venise : Par P. Santini, chez M. Remondini, 1779."
+  ],
+  "makers": [
+   "anville, jean baptiste bourguignon d",
+   "santini, p.",
+   "remondini (firm)"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3292:g3292n:ma001009/full/!7000,7000/0/default.jpg",
+  "sha256": "bdd924e790627061e7b60aa5beb0da68e7dc0f2a1cdba5ca8fa363e10b5848dc",
+  "crop": [
+   161,
+   173,
+   6650,
+   5096
+  ],
+  "covers": [
+   [
+    1204,
+    4379,
+    94,
+    70,
+    "1779"
+   ]
+  ]
+ },
+ {
+  "item": "2012586601",
+  "part": "europe",
+  "title": "Plan de la ville de Venise : reduit sur un plan en 20. feuilles publié à Venise",
+  "published": [
+   "[Paris] : [publisher unknown], [1764]"
+  ],
+  "makers": [
+   "bellin, jacques nicolas"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6714:g6714v:ct003568/full/!7000,7000/0/default.jpg",
+  "sha256": "7885f93eaa6ff81a5822acb137671c5aef52a6d6b57ca06e1605be1fe3a788e3",
+  "crop": [
+   686,
+   405,
+   5565,
+   4417
+  ],
+  "covers": []
+ },
+ {
+  "item": "2021668375",
+  "part": "europe",
+  "title": "Belgian Ath, Called Aeth and Ath in French / F. de Witt.",
+  "published": [
+   "Amsterdam, The Netherlands : [publisher not identified], 1694."
+  ],
+  "makers": [
+   "wit, frederik de"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:01:12:3:wdl_01123:cart231692/full/!7000,7000/0/default.jpg",
+  "sha256": "0f35a0fa232c5533e91645f767f1085df1c4ab451ebd227aa1cca1ac144e8496",
+  "crop": [
+   1190,
+   888,
+   4466,
+   3825
+  ],
+  "covers": []
+ },
+ {
+  "item": "2021668671",
+  "part": "europe",
+  "title": "The Province of Ulster Surveyed by Sir William Petty.",
+  "published": [
+   "London : [publisher not identified], 1689."
+  ],
+  "makers": [
+   "berry, william",
+   "petty, william, sir"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:67:7:wdl_15677:am011981/full/full/0/default.jpg",
+  "sha256": "15a185028100a0fa121739c717a6ffbd91dea19e5e7de106c2fb9ad1a06d2055",
+  "crop": [
+   0,
+   27,
+   6761,
+   5235
+  ],
+  "covers": []
+ },
+ {
+  "item": "2017586278",
+  "part": "middle-east",
+  "title": "Carte de l'Arménie, Géorgie et pays voisins",
+  "published": [
+   "[Paris] : [publisher not identified], [1764]"
+  ],
+  "makers": [
+   "bellin, jacques nicolas"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7120:g7120:ct007700/full/full/0/default.jpg",
+  "sha256": "0200bb9b3c9516858564a114c2cd45a6f9b3eebec2f1dcefb4e5604aa9fd7037",
+  "crop": [
+   455,
+   560,
+   4120,
+   2440
+  ],
+  "covers": []
+ },
+ {
+  "item": "2021668590",
+  "part": "middle-east",
+  "title": "Map of Arabia, the Persian Gulf, and the Red Sea; Including Egypt, Nubia, and Abyssinia.",
+  "published": [
+   "[place of publication not identified] : [publisher not identified], 1780."
+  ],
+  "makers": [
+   "bonne, rigobert"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:67:2:wdl_14672:1031/full/full/0/default.jpg",
+  "sha256": "0ffdc8ae119b84a22289c7fc07e3b025123c6b0d0f743928b637f5af624aaa91",
+  "crop": [
+   371,
+   239,
+   4962,
+   3431
+  ],
+  "covers": []
+ },
+ {
+  "item": "2006629386",
+  "part": "east-southeast-asia",
+  "title": "China divided into its great provinces according to the best authorities",
+  "published": [
+   "[Philadelphia : Mathew Carey, 1804]"
+  ],
+  "makers": [
+   "tanner, benjamin",
+   "carey, mathew"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7820:g7820:ct004979/full/full/0/default.jpg",
+  "sha256": "94cb73de86073b3e0f97556debb4b63e90a678b110a9c0a2b3d017cd74157a89",
+  "crop": [
+   456,
+   279,
+   5633,
+   5098
+  ],
+  "covers": []
+ },
+ {
+  "item": "2012593525",
+  "part": "europe",
+  "title": "A new & accurate map of Scotland or North Britain : drawn from surveys and most approved maps and charts & regulated by astronom'l observ's : with several improvm'ts not to be found in any other map extant",
+  "published": [
+   "[London : s.n., 1752]"
+  ],
+  "makers": [
+   "bowen, emanuel"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5770:g5770:ct002166a/full/full/0/default.jpg",
+  "sha256": "aacbd7ffa9f5f65087449b5fc98f3912482aa6581c548f687d3a22cd135a5547",
+  "crop": [
+   502,
+   507,
+   4156,
+   5069
+  ],
+  "covers": []
+ },
+ {
+  "item": "2010593343",
+  "part": "americas",
+  "title": "A map of the island of Hispaniola or St. Domingo",
+  "published": [
+   "[London : Printed for R. Baldwin, 1758]"
+  ],
+  "makers": [
+   "kitchin, thomas"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd4:g4930:g4930:ar185200/full/full/0/default.jpg",
+  "sha256": "c658fdd0512a4d8e3b46d6dc725e6594880ffe4cc469fdd9c82072ffca539ac2",
+  "crop": [
+   78,
+   205,
+   4032,
+   2790
+  ],
+  "covers": []
  }
 ]

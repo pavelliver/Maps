@@ -1,0 +1,67 @@
+{
+  "id": "a_h5fwft",
+  "kind": "antique",
+  "part": "americas",
+  "region": "americas",
+  "title": "New France, by Samuel de Champlain",
+  "firstYear": 1612,
+  "lastYear": 1612,
+  "difficulty": 1,
+  "maker": {
+    "name": "Samuel de Champlain",
+    "died": 1635,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:55:5:wdl_15555:3816241/full/!7000,7000/0/default.jpg",
+    "sha256": "b7bcf49f46ed35acfa85bf275ed761b41f4417fe14c9ee2b0094539f53cc739d",
+    "width": 7000,
+    "height": 4270,
+    "patches": [
+      {
+        "x": 6710,
+        "y": 302,
+        "w": 95,
+        "h": 56,
+        "says": "faict len 1612"
+      },
+      {
+        "x": 3939,
+        "y": 3051,
+        "w": 88,
+        "h": 56,
+        "says": "1612 (1612)"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "adhkvqptqtta",
+    "reveal": "stdrvxbfsjlc"
+  },
+  "clues": [
+    {
+      "text": "Quebec is marked. Champlain founded it in 1608.",
+      "x": 2660,
+      "y": 1196,
+      "source": "https://en.wikipedia.org/wiki/Quebec_City"
+    },
+    {
+      "text": "Samuel de Champlain drew this for his book about New France. It was printed in 1613.",
+      "x": 1400,
+      "y": 2776,
+      "source": "https://en.wikipedia.org/wiki/Samuel_de_Champlain"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2021668652/",
+    "says": "Paris : Jean Berjon, 1612."
+  },
+  "credit": "World Digital Library, National Library and Archives of Quebec",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "a_jfufty",
+  "kind": "antique",
+  "part": "europe",
+  "region": "europe",
+  "title": "Spain and Portugal, by Jodocus Hondius",
+  "firstYear": 1610,
+  "lastYear": 1610,
+  "difficulty": 1,
+  "maker": {
+    "name": "Jodocus Hondius",
+    "died": 1612,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:07:32:8:wdl_07328:mv_3_adenda15/full/full/0/default.jpg",
+    "sha256": "18b8fd65052fe8b2efe94107de373ad6dc82650364aaf5cb080186a6ba47a328",
+    "width": 4913,
+    "height": 3658,
+    "crop": {
+      "x": 39,
+      "y": 91,
+      "w": 4839,
+      "h": 3493
+    },
+    "patches": [],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "auuouqtllzbs",
+    "reveal": "gmmtdnupjrkm"
+  },
+  "clues": [
+    {
+      "text": "The king's portrait is Philip III, who ruled Spain from 1598 to 1621.",
+      "x": 2407,
+      "y": 3365,
+      "source": "https://en.wikipedia.org/wiki/Philip_III_of_Spain"
+    },
+    {
+      "text": "The dog and globe are the shop sign of Jodocus Hondius. He died in 1612.",
+      "x": 540,
+      "y": 3109,
+      "source": "https://en.wikipedia.org/wiki/Jodocus_Hondius"
+    },
+    {
+      "text": "Portugal is shown as part of Spain. One king ruled both from 1580 to 1640.",
+      "x": 786,
+      "y": 1646,
+      "source": "https://en.wikipedia.org/wiki/Iberian_Union"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2021668454/",
+    "says": "Amsterdam : [publisher not identified], 1610."
+  },
+  "credit": "World Digital Library, National Library of Spain",
+  "licence": "public domain",
+  "rights": "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse.",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

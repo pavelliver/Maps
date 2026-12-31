@@ -1,0 +1,58 @@
+{
+  "id": "a_mehzd8",
+  "kind": "antique",
+  "part": "world",
+  "region": "world",
+  "title": "The whole world, by Mathew Carey",
+  "firstYear": 1795,
+  "lastYear": 1795,
+  "difficulty": 2,
+  "maker": {
+    "name": "Mathew Carey",
+    "died": 1839,
+    "from": "North America"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct000160/full/full/0/default.jpg",
+    "sha256": "6c477b9ed94113728ffdd1922cc60a3f47e5bec26adf2a6ea9405ec7fa113196",
+    "width": 6384,
+    "height": 3672,
+    "patches": [],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "qjzlwxrkvjuv",
+    "reveal": "annwdllzeoyv"
+  },
+  "clues": [
+    {
+      "text": "A note says that Mathew Carey of Philadelphia published it. He came to America in 1784.",
+      "x": 3256,
+      "y": 73,
+      "source": "https://en.wikipedia.org/wiki/Mathew_Carey"
+    },
+    {
+      "text": "The tracks of Cook's ships cross the oceans. His third voyage ended in 1780.",
+      "x": 1532,
+      "y": 3084,
+      "source": "https://en.wikipedia.org/wiki/Third_voyage_of_James_Cook"
+    },
+    {
+      "text": "Tasmania is still joined to Australia. Bass and Flinders sailed around it in 1798 and 1799.",
+      "x": 5618,
+      "y": 2754,
+      "source": "https://en.wikipedia.org/wiki/Bass_Strait"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/98687102/",
+    "says": "[S.l., 1795]"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

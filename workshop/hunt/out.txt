@@ -26,7 +26,6 @@ east-southeast-asia|2021668272|Outline map of Japan, Ishikawa Tomonobu|Nearly th
 east-southeast-asia|2006629364|China, Cluver|The catalogue says 1697, a note on the sheet 1704.
 east-southeast-asia|83691553|Chosŏn chido, map of Korea|The scan lies on its side and half of it is a later Japanese text with the date.
 east-southeast-asia|89691027|San cai yi guan tu, Lü Fu|A chart of all knowledge, mostly text; the map is a small part.
-east-southeast-asia|2006629386|China, Mathew Carey|Nothing on it narrows the year; pure luck.
 east-southeast-asia|2006458368|China, Rand McNally|Three later library stamps with years lie in the middle of the map.
 americas|2021668321|Brazil, Gastaldi for Ramusio|Printed in 1556, 1565 and 1606; the edition is not stated.
 americas|2003627080|Brazil, Nicolas Sanson|There are already three maps by the Sanson family.
@@ -76,9 +75,7 @@ middle-east|2021668539|European Turkey, Brué, revised by Levasseur|The catalogu
 middle-east|2013593025|Persia and Arabia, Colton|Nearly the same as Johnson's map of 1864.
 middle-east|2013593036|Asian provinces of the Ottoman Empire, Kiepert|The scan shows six sections with wide gaps.
 middle-east|2003627036|Persian Empire of Darius, Moullart-Sanson|Shows antiquity, and there are already three maps by the Sanson family.
-middle-east|2017586278|Armenia and Georgia, Bellin|Nothing on it narrows the year; pure luck.
 middle-east|2021668730|Arabia and Asian Turkey, Bachiene after Bowen|Nothing on it narrows the year; pure luck.
-middle-east|2021668590|Arabia, Rigobert Bonne|Nothing on it narrows the year; pure luck.
 middle-east|2017586288|Empire of the Great Turk, William Berry|The catalogue says 1680, but the sheet is dedicated to James II, king from 1685.
 middle-east|2021668412|Arabia, Jan Jansson|The plate was reprinted and nothing on it narrows the year.
 middle-east|2013593032|The Euphrates valley, Stanford|The catalogue gives no year.
@@ -120,7 +117,6 @@ east-southeast-asia|gm71005053|World map, Zhuang Tingfu|Too dark to read.
 east-southeast-asia|2011585243|Asia, Homann heirs|There are already three maps by this maker.
 east-southeast-asia|2006636641|Asia, Guillaume Delisle|The sheet says 1700, but the address on it is that of a later printing.
 east-southeast-asia|2006629363|China, Herman Moll|A small map on a page of text.
-east-southeast-asia|2006635530|China, Bonne and Santini|Nothing on it narrows the year; pure luck.
 east-southeast-asia|2006636623|Asia, Laurie and Whittle|There are already three maps by this maker.
 east-southeast-asia|2015588080|Japan and Korea, Admiralty chart|The scan is in odd pieces with a gap.
 east-southeast-asia|2007627805|Amoy tea districts|Nothing on it narrows the year; pure luck.
@@ -157,12 +153,8 @@ europe|76516940|Blaeu's towns of the Netherlands|The scan shows a book cover.
 europe|99446222|Southern Ireland, Nicolas Sanson|There are already three maps by the Sanson family.
 europe|2014588813|Sea chart, Cavallini 1678|Nothing on it narrows the year; pure luck.
 europe|2021668370|Marquisate of Antwerp, Carel Allard|Too dark, and nothing on it narrows the year.
-europe|2021668375|Fortress of Ath, Frederik de Wit|Nothing on it narrows the year; pure luck.
-europe|2021668671|Ulster, William Berry after Petty|Nothing on it narrows the year; pure luck.
 europe|2018587217|Holland and Dutch Brabant, Covens and Mortier|Nothing on it narrows the year; pure luck.
-europe|2012593525|Scotland, Emanuel Bowen|Nothing on it narrows the year; pure luck.
 europe|2021668681|Bay of Vigo, James Basire|Printed in 1759 but shows the battle of 1702, which misleads.
-europe|2012586601|Venice, Bellin|Nothing on it narrows the year; pure luck.
 europe|2018588066|Siege of Mainz|Burnt and stained, and nothing on it narrows the year.
 europe|85695464|England and Wales, puzzle map by John Wallis|Half of the scan shows the wooden box.
 europe|2021668670|Ireland, Johann Baptist Homann|There are already three maps by this maker.
@@ -205,8 +197,6 @@ europe|2026355003|Georgian Military Road|Half profile, half plan; nothing on it 
 east-southeast-asia|gm71002481|The Qing empire, Li Zhaoluo|One part of a larger map, with empty areas.
 east-southeast-asia|gm71002478|The island of Hainan|The catalogue only gives the latest possible year.
 americas|00556406|Frontier of New Spain, José de Urrutia|The scan shows four sheets with gaps.
-americas|2010593343|Hispaniola, Thomas Kitchin|Nothing on it narrows the year; pure luck.
-americas|2004629010|Mexico, d'Anville and Santini|Nothing on it narrows the year; pure luck.
 oceania|2005625316|Molokai, Hawaiian Government Survey|There are already three maps from this survey.
 central-south-asia|2013593027|Central Asia, Colton|The same map as the Colton map of Afghanistan that is already in the game.
 east-southeast-asia|2007627526|Asia, F. L. Güssefeld|There are already three maps by this publisher.
@@ -221,3 +211,5 @@ middle-east|2022590160|Armenia, H. F. B. Lynch and Felix Oswald|The co-author Fe
 americas|2001620477|São Paulo, Alexandre Cococi and L. Fructuoso Costa|The makers' years of death are not known, so the rights in Europe are unclear.
 africa|2016431301|Ethiopia, Kh. B. Papazian|The maker's year of death is not known, so the rights in Europe are unclear.
 americas|2003682784|Railways of Brazil, Ernesto Lassance Cunha and others|The makers' years of death are not known, so the rights in Europe are unclear.
+central-south-asia|2003627033|Afghanistan and Baluchistan, Hunt and Eaton|Without its margins the map is under 4,000 pixels.
+americas|2003627056|Brazil, David H. Burr|Without its margins the map is under 4,000 pixels.

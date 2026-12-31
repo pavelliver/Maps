@@ -1,0 +1,59 @@
+{
+  "id": "a_vq2teu",
+  "kind": "antique",
+  "part": "middle-east",
+  "region": "middle-east",
+  "title": "Armenia and Georgia, by Jacques-Nicolas Bellin",
+  "firstYear": 1764,
+  "lastYear": 1764,
+  "difficulty": 3,
+  "maker": {
+    "name": "Jacques-Nicolas Bellin",
+    "died": 1772,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7120:g7120:ct007700/full/full/0/default.jpg",
+    "sha256": "0200bb9b3c9516858564a114c2cd45a6f9b3eebec2f1dcefb4e5604aa9fd7037",
+    "width": 5164,
+    "height": 3774,
+    "crop": {
+      "x": 455,
+      "y": 560,
+      "w": 4120,
+      "h": 2440
+    },
+    "patches": [],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye",
+    "series": "Bellin, Petit atlas maritime"
+  },
+  "files": {
+    "map": "wyxxncbzodmb",
+    "reveal": "tqvmlhvqprld"
+  },
+  "clues": [
+    {
+      "text": "Georgia belongs to Persia. In 1783 its king turned to Russia for protection.",
+      "x": 2840,
+      "y": 1208,
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Georgievsk"
+    },
+    {
+      "text": "Baku and the coast of the Caspian Sea are part of Persia's lands. Russia took them in 1813.",
+      "x": 4286,
+      "y": 1585,
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Gulistan"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2017586278/",
+    "says": "[Paris] : [publisher not identified], [1764]"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

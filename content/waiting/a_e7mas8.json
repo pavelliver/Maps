@@ -1,0 +1,66 @@
+{
+  "id": "a_e7mas8",
+  "kind": "antique",
+  "part": "world",
+  "region": "world",
+  "title": "World map of trade, by Pierre Duval",
+  "firstYear": 1677,
+  "lastYear": 1677,
+  "difficulty": 2,
+  "maker": {
+    "name": "Pierre Duval",
+    "died": 1683,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct007060/full/full/0/default.jpg",
+    "sha256": "8f37316915798f41bd7604c056a8f398060d509d5337a2bcf89d9080a88d11a4",
+    "width": 6701,
+    "height": 5241,
+    "patches": [
+      {
+        "x": 3985,
+        "y": 532,
+        "w": 185,
+        "h": 66,
+        "says": "1677"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "srhtvcbqtsyj",
+    "reveal": "fbismsagcdxp"
+  },
+  "clues": [
+    {
+      "text": "California is drawn as an island. Father Kino showed around 1700 that it is not, and expeditions of 1774 to 1776 settled it.",
+      "x": 1407,
+      "y": 1939,
+      "source": "https://en.wikipedia.org/wiki/Island_of_California"
+    },
+    {
+      "text": "Ship routes and trade goods cover the seas. France founded its East India Company in 1664.",
+      "x": 1340,
+      "y": 419,
+      "source": "https://en.wikipedia.org/wiki/French_East_India_Company"
+    },
+    {
+      "text": "Australia is called New Holland, a name from Tasman's voyages of the 1640s.",
+      "x": 6031,
+      "y": 3145,
+      "source": "https://en.wikipedia.org/wiki/New_Holland_(Australia)"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2017585711/",
+    "says": "A Paris : Chez l'autheur, en l'isle du palais, sur le quay de l'Orlage, au coin de la rue de Harlay, avec privilege du roy pour vingt ans, 1677."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

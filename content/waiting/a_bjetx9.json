@@ -1,0 +1,66 @@
+{
+  "id": "a_bjetx9",
+  "kind": "antique",
+  "part": "americas",
+  "region": "americas",
+  "title": "The United States and British America, by Samuel Dunn",
+  "firstYear": 1783,
+  "lastYear": 1783,
+  "difficulty": 1,
+  "maker": {
+    "name": "Samuel Dunn",
+    "died": 1794,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3300:g3300:ar013000/full/full/0/default.jpg",
+    "sha256": "fa40beef19eda849e7582377a30b421f78b5feede7d00f45836004b3392c74f5",
+    "width": 4211,
+    "height": 6130,
+    "crop": {
+      "x": 126,
+      "y": 398,
+      "w": 3664,
+      "h": 5670
+    },
+    "patches": [
+      {
+        "x": 850,
+        "y": 5839,
+        "w": 133,
+        "h": 79,
+        "says": "1926] (1926)"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "kmvaqsgzebbq",
+    "reveal": "xhramjrqpnxv"
+  },
+  "clues": [
+    {
+      "text": "The list counts thirteen states. Vermont became the fourteenth in 1791.",
+      "x": 632,
+      "y": 920,
+      "source": "https://en.wikipedia.org/wiki/Vermont"
+    },
+    {
+      "text": "The United States appear as a country. Britain recognised them in 1783.",
+      "x": 3074,
+      "y": 5210,
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Paris_(1783)"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/74693119/",
+    "says": "London, Printed for R. Sayer & J. Bennett, Map & sea chartsellers, 1783."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

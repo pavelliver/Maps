@@ -1,0 +1,73 @@
+{
+  "id": "a_mwcym6",
+  "kind": "antique",
+  "part": "central-south-asia",
+  "region": "central-south-asia",
+  "title": "Tomsk in Siberia, by S. A. Syrtsov",
+  "firstYear": 1898,
+  "lastYear": 1898,
+  "difficulty": 3,
+  "maker": {
+    "name": "S. A. Syrtsov",
+    "died": null,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7064:g7064t:mf000022/full/!7000,7000/0/default.jpg",
+    "sha256": "4d8a45b7ccdd7716f9de41e4960738cbfbe24f0733ec2cf23923cf103aaec1c4",
+    "width": 5179,
+    "height": 7000,
+    "crop": {
+      "x": 78,
+      "y": 105,
+      "w": 5024,
+      "h": 6720
+    },
+    "patches": [
+      {
+        "x": 3986,
+        "y": 1015,
+        "w": 255,
+        "h": 88,
+        "says": "1898 г."
+      },
+      {
+        "x": 4608,
+        "y": 6627,
+        "w": 157,
+        "h": 132,
+        "says": "1909) (1909)"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "usquvocsvgfc",
+    "reveal": "htmjukcitwja"
+  },
+  "clues": [
+    {
+      "text": "The title names the new railway branch to the town. The great line through Siberia had passed Tomsk by in the 1890s.",
+      "x": 4040,
+      "y": 595,
+      "source": "https://en.wikipedia.org/wiki/Tomsk"
+    },
+    {
+      "text": "No railway crosses Siberia. Work on the Trans-Siberian line began in 1891.",
+      "x": 3263,
+      "y": 2590,
+      "source": "https://en.wikipedia.org/wiki/Trans-Siberian_Railway"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/77696392/",
+    "says": "Tomsk, Rossīi︠a︡, Izd. Tipo-litografīi M.N. Kononova i I.F. Skulimovskago. 1898."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

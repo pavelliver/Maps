@@ -1,0 +1,58 @@
+{
+  "id": "a_2wds9w",
+  "kind": "antique",
+  "part": "middle-east",
+  "region": "middle-east",
+  "title": "Arabia after Ptolemy, by Willibald Pirckheimer",
+  "firstYear": 1525,
+  "lastYear": 1525,
+  "difficulty": 3,
+  "maker": {
+    "name": "Willibald Pirckheimer, after Ptolemy",
+    "died": 1530,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:58:3:wdl_17583:164/full/!7000,7000/0/default.jpg",
+    "sha256": "62b390edbb721471a31bc7d21afbcd19f5236d72b0e6c911591d6aa375752890",
+    "width": 7000,
+    "height": 4439,
+    "crop": {
+      "x": 154,
+      "y": 133,
+      "w": 6720,
+      "h": 4173
+    },
+    "patches": [],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "jmknryyaqotm",
+    "reveal": "zkutxcauoyvg"
+  },
+  "clues": [
+    {
+      "text": "This is the Arabia of Ptolemy, who wrote around the year 150. Printed editions with maps began in 1477.",
+      "x": 2100,
+      "y": 2220,
+      "source": "https://en.wikipedia.org/wiki/Geography_(Ptolemy)"
+    },
+    {
+      "text": "This print belongs to the translation by Willibald Pirckheimer, published in 1525.",
+      "x": 4200,
+      "y": 1154,
+      "source": "https://en.wikipedia.org/wiki/Willibald_Pirckheimer"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2021668706/",
+    "says": "Strasbourg : Johann Grüninger, 1525."
+  },
+  "credit": "World Digital Library, Qatar National Library",
+  "licence": "public domain",
+  "rights": "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse.",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

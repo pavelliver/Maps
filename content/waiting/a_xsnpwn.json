@@ -1,0 +1,60 @@
+{
+  "id": "a_xsnpwn",
+  "kind": "antique",
+  "part": "americas",
+  "region": "americas",
+  "title": "The United States with eagle and vines, by J. H. Colton",
+  "firstYear": 1849,
+  "lastYear": 1849,
+  "difficulty": 1,
+  "maker": {
+    "name": "Joseph Hutchins Colton",
+    "died": 1893,
+    "from": "North America"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3700:g3700:ct001851/full/!7000,7000/0/default.jpg",
+    "sha256": "593878c783c6083241daff7a724acb05f1b5c7ed4df9c9ec977226ff3d63f0e1",
+    "width": 7000,
+    "height": 5292,
+    "patches": [
+      {
+        "x": 5612,
+        "y": 3040,
+        "w": 130,
+        "h": 78,
+        "says": "1849"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "ezscfqdljjkm",
+    "reveal": "tiakeiryjwbf"
+  },
+  "clues": [
+    {
+      "text": "California reaches far into the desert. It became a state with today's border in 1850.",
+      "x": 1190,
+      "y": 1482,
+      "source": "https://en.wikipedia.org/wiki/Compromise_of_1850"
+    },
+    {
+      "text": "The southern border is the one from the peace with Mexico in 1848.",
+      "x": 1750,
+      "y": 2381,
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Guadalupe_Hidalgo"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2007626897/",
+    "says": "New York : J.H. Colton, 1849."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

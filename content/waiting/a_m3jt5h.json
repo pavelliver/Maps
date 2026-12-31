@@ -1,0 +1,58 @@
+{
+  "id": "a_m3jt5h",
+  "kind": "antique",
+  "part": "europe",
+  "region": "europe",
+  "title": "The fortress of Ath, by Frederik de Wit",
+  "firstYear": 1694,
+  "lastYear": 1694,
+  "difficulty": 3,
+  "maker": {
+    "name": "Frederik de Wit",
+    "died": 1706,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:01:12:3:wdl_01123:cart231692/full/!7000,7000/0/default.jpg",
+    "sha256": "0f35a0fa232c5533e91645f767f1085df1c4ab451ebd227aa1cca1ac144e8496",
+    "width": 7000,
+    "height": 6343,
+    "crop": {
+      "x": 1190,
+      "y": 888,
+      "w": 4466,
+      "h": 3825
+    },
+    "patches": [],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "aopdtdghwbjf",
+    "reveal": "jisnaclhevpy"
+  },
+  "clues": [
+    {
+      "text": "The town is ringed by star-shaped walls. Vauban built them for Louis XIV after France took Ath in 1667.",
+      "x": 3430,
+      "y": 1776,
+      "source": "https://en.wikipedia.org/wiki/Ath"
+    },
+    {
+      "text": "The Dutch text calls the town Aeth. French troops besieged it again in 1697.",
+      "x": 1610,
+      "y": 4504,
+      "source": "https://en.wikipedia.org/wiki/Siege_of_Ath_(1697)"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2021668375/",
+    "says": "Amsterdam, The Netherlands : [publisher not identified], 1694."
+  },
+  "credit": "World Digital Library, National Library of Brazil",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

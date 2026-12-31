@@ -1,0 +1,58 @@
+{
+  "id": "a_2j2v8u",
+  "kind": "antique",
+  "part": "world",
+  "region": "world",
+  "title": "The whole world, by Frederik de Wit",
+  "firstYear": 1660,
+  "lastYear": 1660,
+  "difficulty": 1,
+  "maker": {
+    "name": "Frederik de Wit",
+    "died": 1706,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct001472/full/full/0/default.jpg",
+    "sha256": "3a341922d2f554c027f1ece602ac94846c926ac0f8323722bd5a5fdfb3a4c522",
+    "width": 6848,
+    "height": 5356,
+    "patches": [],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "mzjlsqsywphy",
+    "reveal": "wazueqehyciz"
+  },
+  "clues": [
+    {
+      "text": "California is drawn as an island. Father Kino showed around 1700 that it is not, and expeditions of 1774 to 1776 settled it.",
+      "x": 1712,
+      "y": 2303,
+      "source": "https://en.wikipedia.org/wiki/Island_of_California"
+    },
+    {
+      "text": "Part of New Zealand's or Tasmania's coast is drawn. Tasman saw both in 1642.",
+      "x": 1027,
+      "y": 3428,
+      "source": "https://en.wikipedia.org/wiki/Abel_Tasman"
+    },
+    {
+      "text": "Australia is called New Holland, a name from Tasman's voyages of the 1640s.",
+      "x": 6026,
+      "y": 3321,
+      "source": "https://en.wikipedia.org/wiki/New_Holland_(Australia)"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2006627253/",
+    "says": "Amsterdam : Frederick de Wit in de Calverstraet in de Witte Paskaert, 1660."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

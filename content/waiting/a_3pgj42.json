@@ -1,0 +1,66 @@
+{
+  "id": "a_3pgj42",
+  "kind": "antique",
+  "part": "americas",
+  "region": "americas",
+  "title": "South America for the South Sea Company, by Herman Moll",
+  "firstYear": 1711,
+  "lastYear": 1711,
+  "difficulty": 1,
+  "maker": {
+    "name": "Herman Moll",
+    "died": 1732,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5200:g5200:ct003987/full/!7000,7000/0/default.jpg",
+    "sha256": "81bac80f419f5dee8aba9d932923d54588df2427284e188a12c0809f395f6eb9",
+    "width": 5298,
+    "height": 7000,
+    "crop": {
+      "x": 26,
+      "y": 21,
+      "w": 5219,
+      "h": 6720
+    },
+    "patches": [
+      {
+        "x": 2589,
+        "y": 6483,
+        "w": 105,
+        "h": 66,
+        "says": "1707, (1707)"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "lovwrecfipcp",
+    "reveal": "fedkowzsyvxs"
+  },
+  "clues": [
+    {
+      "text": "The title names the South Sea Company. It was founded in 1711 and its shares crashed in 1720.",
+      "x": 3709,
+      "y": 2870,
+      "source": "https://en.wikipedia.org/wiki/South_Sea_Company"
+    },
+    {
+      "text": "The map is dedicated to Robert, Earl of Oxford. He received this title in 1711.",
+      "x": 2649,
+      "y": 420,
+      "source": "https://en.wikipedia.org/wiki/Robert_Harley,_1st_Earl_of_Oxford_and_Earl_Mortimer"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/gm71005443/",
+    "says": "[London] Sold by H. Moll [1711]"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

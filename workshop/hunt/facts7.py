@@ -44,7 +44,6 @@ F={
 'trek':('Boer farmers moved over the Orange River and far beyond. The Great Trek began around 1836.','Great Trek',['183[56]']),
 'retreat42':('The map shows the passes between Kabul and India. A British army was destroyed there in January 1842.','1842 retreat from Kabul',['1842']),
 'sduk':('The title names the Society for the Diffusion of Useful Knowledge. It worked from 1826 to 1846.','Society for the Diffusion of Useful Knowledge',['1826','184[68]']),
-'jerusalem60':('Jerusalem lies entirely inside its old walls. The first houses outside were built in 1860.','Mishkenot Sha\'ananim',['1860|1859']),
 'klaproth':('The map honours the memory of Klaproth, who died in 1835.','Julius Klaproth',['1835']),
 'alaska67':('The names in Alaska are Russian. Russia sold the land to the United States in 1867.','Alaska Purchase',['1867']),
 'amur58b':('Russia does not own the mouth of the Amur yet. It took it in 1858.','Treaty of Aigun',['1858']),

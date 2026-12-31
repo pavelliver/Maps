@@ -10,7 +10,7 @@
 2021668638|1566|The world with south at the top, by Nicolas Desliens|Nicolas Desliens||Europe|2|20,30 dieppe|85,72 cartier
 2021668431|1567|Hungary, by Matthias Zündt|Matthias Zündt|1572|Europe|2|44,42 buda|86,77 mohacs
 2021668700|1570|The Turkish Empire, by Abraham Ortelius|Abraham Ortelius|1598|Europe|2|88,35 sophy|38,51 egypt17
-2021668585|1571|Cologne, by Arnold Mercator|Arnold Mercator|1587|Europe|2|62,62 crane|15,42 colwall
+2021668585|1571|Cologne, by Arnold Mercator|Arnold Mercator|1587|Europe|2|62,62 crane|19,88 arnold
 2021668418|1572|The northern lands with sea monsters, after Olaus Magnus|Antonio Lafreri, after Olaus Magnus|1577|Europe|2|12,48 carta|8,86 lafreri
 2021668695|1575|Algiers, by Georg Braun and Frans Hogenberg|Frans Hogenberg and Georg Braun|1622|Europe|2|68,62 penon|13,86 civitates
 2021668707|1578|Arabia after Ptolemy, by Gerard Mercator|Gerard Mercator, after Ptolemy|1594|Europe|3|40,45 ptol|79,87 merc78

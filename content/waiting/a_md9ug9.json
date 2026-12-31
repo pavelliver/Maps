@@ -1,0 +1,74 @@
+{
+  "id": "a_md9ug9",
+  "kind": "antique",
+  "part": "east-southeast-asia",
+  "region": "east-southeast-asia",
+  "title": "Korea, by the Japanese navy",
+  "firstYear": 1873,
+  "lastYear": 1873,
+  "difficulty": 3,
+  "maker": {
+    "name": "Hydrographic office of the Japanese navy",
+    "died": null,
+    "from": "Japan"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7900:g7900:ct001312/full/full/0/default.jpg",
+    "sha256": "4da27a6a684107776a05725a9d3dc20b6ea4d900171e659f08159b2e3ec5b21c",
+    "width": 6768,
+    "height": 4835,
+    "patches": [
+      {
+        "x": 59,
+        "y": 681,
+        "w": 81,
+        "h": 549,
+        "says": "pencilled 19-?-1860+"
+      },
+      {
+        "x": 1201,
+        "y": 726,
+        "w": 56,
+        "h": 237,
+        "says": "明治六年十月 (1873)"
+      },
+      {
+        "x": 302,
+        "y": 3937,
+        "w": 61,
+        "h": 121,
+        "says": "library stamp 1904"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "wxpnlaianxva",
+    "reveal": "wikmilyyohto"
+  },
+  "clues": [
+    {
+      "text": "The line in the margin names the navy of Japan. The country got a ministry of the navy in 1872.",
+      "x": 81,
+      "y": 2804,
+      "source": "https://en.wikipedia.org/wiki/Ministry_of_the_Navy_(Japan)"
+    },
+    {
+      "text": "Hardly any European had seen Korea from inside. It opened its first ports to Japan in 1876.",
+      "x": 3046,
+      "y": 3143,
+      "source": "https://en.wikipedia.org/wiki/Japan%E2%80%93Korea_Treaty_of_1876"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2006626498/",
+    "says": "[Tokyo] : Dai Nihon Kaigun Suirorryō, Meiji 6 [1873]"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

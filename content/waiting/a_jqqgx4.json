@@ -1,0 +1,66 @@
+{
+  "id": "a_jqqgx4",
+  "kind": "antique",
+  "part": "world",
+  "region": "world",
+  "title": "The whole world, by Thomas Kitchin and John Evans",
+  "firstYear": 1799,
+  "lastYear": 1799,
+  "difficulty": 2,
+  "maker": {
+    "name": "Thomas Kitchin, printed by John Evans",
+    "died": 1784,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct001219/full/!7000,7000/0/default.jpg",
+    "sha256": "b7d2ad560b2e85b26926b018a9a891aacea62aa9d6b25c6641498e39fef2b942",
+    "width": 7000,
+    "height": 3910,
+    "patches": [
+      {
+        "x": 3580,
+        "y": 1035,
+        "w": 105,
+        "h": 66,
+        "says": "Augt. 1 1799"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "jenckvlzqfxu",
+    "reveal": "wrrktywvbmzl"
+  },
+  "clues": [
+    {
+      "text": "The title praises the discoveries of Cook, Bougainville and others in the southern seas. Cook's last ships came home in 1780.",
+      "x": 3535,
+      "y": 821,
+      "source": "https://en.wikipedia.org/wiki/Third_voyage_of_James_Cook"
+    },
+    {
+      "text": "New South Wales is on the map, but the town of Sydney is not. It was founded in 1788.",
+      "x": 6090,
+      "y": 2542,
+      "source": "https://en.wikipedia.org/wiki/Sydney"
+    },
+    {
+      "text": "Tasmania is still joined to Australia. Bass and Flinders sailed around it in 1798 and 1799.",
+      "x": 6160,
+      "y": 3011,
+      "source": "https://en.wikipedia.org/wiki/Bass_Strait"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2003630537/",
+    "says": "London : I. Evans, 1799."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

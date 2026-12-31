@@ -8,8 +8,8 @@ import { Choose } from './Choose.tsx';
 import { Code } from './Code.tsx';
 import picture from './home.webp';
 
-interface Props { back: string | null; onBack: () => void; onAlone: (limit: 0 | 60) => void; onOpen: () => void; onJoin: (code: string) => void }
-export function Home({ back, onBack, onAlone, onOpen, onJoin }: Props) {
+interface Props { note?: string; back: string | null; onBack: () => void; onAlone: (limit: 0 | 60) => void; onOpen: () => void; onJoin: (code: string) => void }
+export function Home({ note, back, onBack, onAlone, onOpen, onJoin }: Props) {
   const [limit, setLimit] = useState(get('aloneLimit')), [busy, setBusy] = useState(false), best = get('best');
   const go = (f: () => void) => () => { if (busy) return; setBusy(true); wakeSound(); sound.sent(); f(); setTimeout(() => setBusy(false), 4000); };
   return (
@@ -27,6 +27,7 @@ export function Home({ back, onBack, onAlone, onOpen, onJoin }: Props) {
       </div>
       {best ? <section className="record" aria-label={T.best}><h2>{T.best}</h2><Points total={best.total} points={best.points} /></section>
         : <section className="how"><h2>{T.how}</h2><Ruler first={1648} last={1659} guesses={[{ name: T.you, year: 1700, you: true }]} /><p>{T.example} <b>{T.exampleExact}</b></p></section>}
+      {note && <p className="note">{note}</p>}
     </main>
   );
 }

@@ -294,3 +294,14 @@ The guide has no entry on countdowns; that part is my own design.
 | Only games alone count for the best total | In a room the others matter |
 
 **Proof.** `tests/browser/games.ts` plays whole games in real browser windows against the real server: alone (with a reload in round 4 and an unfinished game that goes on after closing the page) and in rooms of 2, 5 and 8, with one phone on a very slow line, a reload in round 3, a lost connection in round 5 and a host who leaves in round 7. All phones end with the same standings. The whole game can be played with the keyboard only; axe finds no problems on any screen, light or dark.
+
+## A page to play together before the server is online (31 December 2026)
+
+| Choice | Why |
+|---|---|
+| Rooms run on the players' own phones, over the live room of a claude.ai page | Playable today, without a hosting account. The real server stays the plan for the release |
+| One phone runs the rules; if it leaves, the next player's phone goes on from the last state after 3 seconds | Nobody can end the evening for the others by leaving |
+| The page holds the answers | Unavoidable without a server. Fine among friends, not for the release |
+| Only maps that have passed every check: 62 | The library's own rights statement has been read for these; for the others its website is not answering at the moment |
+
+**Proof.** `tests/browser/table.ts` plays it with a stand-in for claude.ai's room: alone, and with 2, 5 and 8 phones, with a reload, a slow phone and a leading phone that leaves in round 6. All end with the same standings. Not tested: several real people on claude.ai.

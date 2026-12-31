@@ -1,0 +1,74 @@
+{
+  "id": "a_58t4x7",
+  "kind": "antique",
+  "part": "central-south-asia",
+  "region": "central-south-asia",
+  "title": "The Arctic and the North Pacific, by the Russian navy",
+  "firstYear": 1844,
+  "lastYear": 1844,
+  "difficulty": 2,
+  "maker": {
+    "name": "Hydrographic department of the Russian navy",
+    "died": null,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd9:g9780:g9780:mf000026/full/!7000,7000/0/default.jpg",
+    "sha256": "ce55471e3534ca1aa7ac783a89d369dd934cc4de8031d0bccac569b1314b5932",
+    "width": 7000,
+    "height": 4840,
+    "patches": [
+      {
+        "x": 3436,
+        "y": 949,
+        "w": 114,
+        "h": 62,
+        "says": "1844"
+      },
+      {
+        "x": 6015,
+        "y": 4457,
+        "w": 91,
+        "h": 60,
+        "says": "1963 (1963)"
+      },
+      {
+        "x": 6033,
+        "y": 3076,
+        "w": 58,
+        "h": 60,
+        "says": "1835 (1835)"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "tzufynqujold",
+    "reveal": "hxyjublakkds"
+  },
+  "clues": [
+    {
+      "text": "The names in Alaska are Russian. Russia sold the land to the United States in 1867.",
+      "x": 4900,
+      "y": 2275,
+      "source": "https://en.wikipedia.org/wiki/Alaska_Purchase"
+    },
+    {
+      "text": "Russia does not own the mouth of the Amur yet. It took it in 1858.",
+      "x": 1260,
+      "y": 3630,
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Aigun"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/99447835/",
+    "says": "[St. Petersburg?] : GDMM, 1844."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

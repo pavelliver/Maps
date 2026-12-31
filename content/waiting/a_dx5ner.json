@@ -1,0 +1,67 @@
+{
+  "id": "a_dx5ner",
+  "kind": "antique",
+  "part": "americas",
+  "region": "americas",
+  "title": "North America, by John Spilsbury",
+  "firstYear": 1761,
+  "lastYear": 1761,
+  "difficulty": 2,
+  "maker": {
+    "name": "John Spilsbury",
+    "died": 1769,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3300:g3300:ar008900/full/full/0/default.jpg",
+    "sha256": "8497c6cd3e2edccb3cd056d8c0e257434378d1f18325ba03e66db7f5b146791e",
+    "width": 4517,
+    "height": 3330,
+    "patches": [
+      {
+        "x": 3815,
+        "y": 2973,
+        "w": 149,
+        "h": 82,
+        "says": "1761"
+      },
+      {
+        "x": 4248,
+        "y": 2153,
+        "w": 161,
+        "h": 108,
+        "says": "pencilled 1761"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "debmxxerqwgv",
+    "reveal": "dblgabkhmssz"
+  },
+  "clues": [
+    {
+      "text": "Canada is still called New France. Britain conquered it in 1759 and 1760.",
+      "x": 1355,
+      "y": 799,
+      "source": "https://en.wikipedia.org/wiki/Conquest_of_New_France"
+    },
+    {
+      "text": "Louisiana is French and reaches far up the Mississippi. France gave it up in 1762 and 1763.",
+      "x": 452,
+      "y": 2198,
+      "source": "https://en.wikipedia.org/wiki/Louisiana_(New_France)"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/75693504/",
+    "says": "[London] 1761."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "a_v6gdm7",
+  "kind": "antique",
+  "part": "east-southeast-asia",
+  "region": "east-southeast-asia",
+  "title": "China, by Rigobert Bonne and Paolo Santini",
+  "firstYear": 1779,
+  "lastYear": 1779,
+  "difficulty": 3,
+  "maker": {
+    "name": "Rigobert Bonne, printed by Paolo Santini",
+    "died": 1795,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7820:g7820:ct004977/full/!7000,7000/0/default.jpg",
+    "sha256": "3705f4ad85f76d5cfe4f7593dc29b7573dd2140dbaf3c7fae12f941945f7b0b8",
+    "width": 6999,
+    "height": 4904,
+    "crop": {
+      "x": 910,
+      "y": 196,
+      "w": 5158,
+      "h": 4512
+    },
+    "patches": [
+      {
+        "x": 5443,
+        "y": 4173,
+        "w": 71,
+        "h": 36,
+        "says": "1779"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "fbgswkyqiacm",
+    "reveal": "exdnuevaxqfw"
+  },
+  "clues": [
+    {
+      "text": "Rigobert Bonne made this map. He took over from Bellin as the navy's mapmaker in 1773.",
+      "x": 5739,
+      "y": 3997,
+      "source": "https://en.wikipedia.org/wiki/Rigobert_Bonne"
+    },
+    {
+      "text": "The sea north of Japan is full of guesses: Jeso and Company Land. La Pérouse sorted it out in 1787.",
+      "x": 5739,
+      "y": 883,
+      "source": "https://en.wikipedia.org/wiki/La_P%C3%A9rouse_Strait"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2006635530/",
+    "says": "A Paris : par M. Bonne ; À Venise : par P. Santini, chez Mr. Remondini, 1779."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

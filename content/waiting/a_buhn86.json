@@ -1,0 +1,67 @@
+{
+  "id": "a_buhn86",
+  "kind": "antique",
+  "part": "east-southeast-asia",
+  "region": "east-southeast-asia",
+  "title": "China, Korea and Japan, by August Petermann",
+  "firstYear": 1872,
+  "lastYear": 1872,
+  "difficulty": 2,
+  "maker": {
+    "name": "August Petermann",
+    "died": 1878,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7820:g7820:ct005237/full/!7000,7000/0/default.jpg",
+    "sha256": "3f65b9fb8a076b72c10838bbcaef046aa21e2a5653923d03014f09de24d4eb53",
+    "width": 7000,
+    "height": 5613,
+    "crop": {
+      "x": 560,
+      "y": 354,
+      "w": 5845,
+      "h": 4799
+    },
+    "patches": [
+      {
+        "x": 4416,
+        "y": 3951,
+        "w": 147,
+        "h": 76,
+        "says": "library stamp 1905"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye",
+    "series": "Stielers Hand-Atlas"
+  },
+  "files": {
+    "map": "hjtlevihbqse",
+    "reveal": "uruttxrtgqui"
+  },
+  "clues": [
+    {
+      "text": "The Yellow River flows into the sea north of Shandong. It moved there between 1851 and 1855.",
+      "x": 2170,
+      "y": 1656,
+      "source": "https://en.wikipedia.org/wiki/Yellow_River"
+    },
+    {
+      "text": "Taiwan has the same colour as China. Japan took it in 1895.",
+      "x": 2345,
+      "y": 4603,
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Shimonoseki"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2006629397/",
+    "says": "Gotha [Germany] : Justus Perthes, 1872."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

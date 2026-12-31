@@ -1,0 +1,67 @@
+{
+  "id": "a_g7hq54",
+  "kind": "antique",
+  "part": "americas",
+  "region": "americas",
+  "title": "British North America, after Rigobert Bonne",
+  "firstYear": 1777,
+  "lastYear": 1777,
+  "difficulty": 2,
+  "maker": {
+    "name": "Rigobert Bonne, printed by Schreiber in Leipzig",
+    "died": 1794,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3300:g3300:ct007478/full/!7000,7000/0/default.jpg",
+    "sha256": "709dc9fee957d02e4079ad8ccc89685cfb67b7feb944a56e824dc75f869ab605",
+    "width": 5663,
+    "height": 7000,
+    "patches": [
+      {
+        "x": 1288,
+        "y": 1018,
+        "w": 120,
+        "h": 80,
+        "says": "Paris 1773"
+      },
+      {
+        "x": 1355,
+        "y": 1138,
+        "w": 135,
+        "h": 80,
+        "says": "Leipzig 1777"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "kecmbehlencv",
+    "reveal": "gbrpfsnlbyde"
+  },
+  "clues": [
+    {
+      "text": "The Thirteen Colonies are still British. They declared independence in 1776.",
+      "x": 2832,
+      "y": 4760,
+      "source": "https://en.wikipedia.org/wiki/Thirteen_Colonies"
+    },
+    {
+      "text": "The title speaks of the possessions of the English in America. The colonies declared independence in 1776.",
+      "x": 963,
+      "y": 840,
+      "source": "https://en.wikipedia.org/wiki/Thirteen_Colonies"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2004631556/",
+    "says": "Leipzig : J.C. Müller, Buch und Kunsthaendler, 1777."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

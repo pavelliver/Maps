@@ -1,0 +1,52 @@
+{
+  "id": "a_u5qyjs",
+  "kind": "antique",
+  "part": "world",
+  "region": "world",
+  "title": "The world with south at the top, by Nicolas Desliens",
+  "firstYear": 1566,
+  "lastYear": 1566,
+  "difficulty": 2,
+  "maker": {
+    "name": "Nicolas Desliens",
+    "died": null,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:49:0:wdl_15490:T0000001/full/!7000,7000/0/default.jpg",
+    "sha256": "4db9fc0bbcd6deb9c7535c4cece069218e421a79cb11f2d9b10cae5651bb2dfa",
+    "width": 7000,
+    "height": 4173,
+    "patches": [],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "pozxsbgjskeu",
+    "reveal": "xtcgythdnnbm"
+  },
+  "clues": [
+    {
+      "text": "A large land stretches south of Java. It is typical of the maps made at Dieppe between the 1540s and 1560s.",
+      "x": 1400,
+      "y": 1252,
+      "source": "https://en.wikipedia.org/wiki/Dieppe_maps"
+    },
+    {
+      "text": "Canada's great river is there, with French names. Jacques Cartier explored it from 1534.",
+      "x": 5950,
+      "y": 3005,
+      "source": "https://en.wikipedia.org/wiki/Jacques_Cartier"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2021668638/",
+    "says": "[place of publication not identified] : [publisher not identified], 1566."
+  },
+  "credit": "World Digital Library, National Library of France",
+  "licence": "public domain",
+  "rights": "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse.",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

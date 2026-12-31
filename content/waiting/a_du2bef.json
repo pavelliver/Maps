@@ -1,0 +1,66 @@
+{
+  "id": "a_du2bef",
+  "kind": "antique",
+  "part": "world",
+  "region": "world",
+  "title": "The whole world, by Jean Boisseau",
+  "firstYear": 1646,
+  "lastYear": 1646,
+  "difficulty": 2,
+  "maker": {
+    "name": "Jean Boisseau",
+    "died": null,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct007032/full/!7000,7000/0/default.jpg",
+    "sha256": "fadf1db029d7e3d0fb544fa4d99179502632c7042a33e7f82cd25a8927bbd34c",
+    "width": 7000,
+    "height": 5195,
+    "crop": {
+      "x": 140,
+      "y": 260,
+      "w": 6650,
+      "h": 4598
+    },
+    "patches": [
+      {
+        "x": 5035,
+        "y": 3934,
+        "w": 171,
+        "h": 56,
+        "says": "1646"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "upubnnffuzqx",
+    "reveal": "fslwknzpnaph"
+  },
+  "clues": [
+    {
+      "text": "Hudson Bay is on the map. Henry Hudson sailed into it in 1610.",
+      "x": 2240,
+      "y": 1507,
+      "source": "https://en.wikipedia.org/wiki/Hudson_Bay"
+    },
+    {
+      "text": "Tasmania and New Zealand are missing. Tasman reached both in 1642.",
+      "x": 5810,
+      "y": 3325,
+      "source": "https://en.wikipedia.org/wiki/Abel_Tasman"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2017585800/",
+    "says": "A Paris : Chez Iean Boisseau en Liste du pallais sur le qay qui regarde la megisserie a la Fontaine de Iouuence, 1646."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

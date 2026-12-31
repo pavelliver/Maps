@@ -28,7 +28,6 @@ F={
 'sar02':('The South African Republic is independent. Britain defeated it in the war of 1899 to 1902.','South African Republic',['1902']),
 'gswa84':('The land in the west is German. Germany took it in 1884.','German South West Africa',['1884']),
 'tjrail':('A train runs into the city. The railway reached Tianjin in 1888.','Tianjin railway station',['188[68]']),
-'tjwall':('A square wall surrounds the old city. It was pulled down in 1901 after the Boxer Rebellion.','Tianjin',['190\\d']),
 'formjp':('A note says that Formosa belongs to Japan. China gave up the island in 1895.','Treaty of Shimonoseki',['1895']),
 'hankow06':('No railway joins Beijing and the Yangtze. It was finished in 1906.','Beijing–Hankou railway',['190[56]']),
 'boxer':('The title names the Boxer uprising. It reached Beijing in June 1900.','Boxer Rebellion',['1900']),

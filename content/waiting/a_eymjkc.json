@@ -1,0 +1,73 @@
+{
+  "id": "a_eymjkc",
+  "kind": "antique",
+  "part": "americas",
+  "region": "americas",
+  "title": "Railways of Argentina, by the Buenos Aires and Pacific Railway",
+  "firstYear": 1911,
+  "lastYear": 1911,
+  "difficulty": 2,
+  "maker": {
+    "name": "Buenos Aires and Pacific Railway Company",
+    "died": null,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:31:3:wdl_11313:oas0205X/full/!7000,7000/0/default.jpg",
+    "sha256": "905abcf96e7bfb0284bcce914fec16da9b57a5b1c02b92f87122567b3f4299d4",
+    "width": 4972,
+    "height": 7000,
+    "crop": {
+      "x": 174,
+      "y": 175,
+      "w": 4599,
+      "h": 6650
+    },
+    "patches": [
+      {
+        "x": 3715,
+        "y": 1105,
+        "w": 310,
+        "h": 108,
+        "says": "1910-11"
+      },
+      {
+        "x": 3790,
+        "y": 180,
+        "w": 310,
+        "h": 150,
+        "says": "library stamp"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "qtdmfqgnqdaa",
+    "reveal": "azyakczwbtqv"
+  },
+  "clues": [
+    {
+      "text": "A red line crosses the Andes to Chile. Trains ran through from 1910 on.",
+      "x": 1094,
+      "y": 3920,
+      "source": "https://en.wikipedia.org/wiki/Transandine_Railway"
+    },
+    {
+      "text": "The title names the Buenos Aires and Pacific Railway, a British company. Argentina bought its railways in 1948.",
+      "x": 3878,
+      "y": 770,
+      "source": "https://en.wikipedia.org/wiki/Buenos_Aires_and_Pacific_Railway"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2021668477/",
+    "says": "London : Waterlow and Sons, 1911."
+  },
+  "credit": "World Digital Library, Columbus Memorial Library, Organization of American States",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

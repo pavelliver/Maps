@@ -1,0 +1,58 @@
+{
+  "id": "a_42835x",
+  "kind": "antique",
+  "part": "americas",
+  "region": "americas",
+  "title": "North America with the beaver colony, by Herman Moll",
+  "firstYear": 1715,
+  "lastYear": 1715,
+  "difficulty": 1,
+  "maker": {
+    "name": "Herman Moll",
+    "died": 1732,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3300:g3300:np000058/full/!7000,7000/0/default.jpg",
+    "sha256": "54a5f9d4c142433cb4480531c3464a739c30e478765d10dddd1e96798a27af00",
+    "width": 7000,
+    "height": 4362,
+    "patches": [],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "wvtvavhwlupf",
+    "reveal": "kxubjxapnrkh"
+  },
+  "clues": [
+    {
+      "text": "The map is dedicated to Lord Somers, who died in 1716.",
+      "x": 980,
+      "y": 1003,
+      "source": "https://en.wikipedia.org/wiki/John_Somers,_1st_Baron_Somers"
+    },
+    {
+      "text": "California is drawn as an island. Father Kino showed around 1700 that it is not, and expeditions of 1774 to 1776 settled it.",
+      "x": 2450,
+      "y": 2617,
+      "source": "https://en.wikipedia.org/wiki/Island_of_California"
+    },
+    {
+      "text": "Georgia is missing south of Carolina. The colony was founded in 1732.",
+      "x": 4340,
+      "y": 2923,
+      "source": "https://en.wikipedia.org/wiki/Province_of_Georgia"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/99446137/",
+    "says": "[S.l.], 1715."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

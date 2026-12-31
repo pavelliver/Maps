@@ -1,0 +1,64 @@
+{
+  "id": "a_vqc6eq",
+  "kind": "antique",
+  "part": "central-south-asia",
+  "region": "central-south-asia",
+  "title": "Asiatic Russia, by Alexey Ilyin",
+  "firstYear": 1868,
+  "lastYear": 1868,
+  "difficulty": 2,
+  "maker": {
+    "name": "Alexey Ilyin",
+    "died": 1889,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7115:g7115:mf000025/full/!7000,7000/0/default.jpg",
+    "sha256": "98088fd1bfba4b10915c251f5b97659abf9a5397220daefe0b475ab6155fd3e8",
+    "width": 7000,
+    "height": 4348,
+    "crop": {
+      "x": 231,
+      "y": 130,
+      "w": 6510,
+      "h": 4044
+    },
+    "patches": [],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "qvbfzluireds",
+    "reveal": "sfgfkwhwokuz"
+  },
+  "clues": [
+    {
+      "text": "The Pacific coast down to Vladivostok is Russian. China gave it up in 1860.",
+      "x": 5600,
+      "y": 3044,
+      "source": "https://en.wikipedia.org/wiki/Convention_of_Peking"
+    },
+    {
+      "text": "Tashkent and the land around it are Russian. The governorate of Turkestan was set up in 1867.",
+      "x": 1680,
+      "y": 3478,
+      "source": "https://en.wikipedia.org/wiki/Russian_Turkestan"
+    },
+    {
+      "text": "No railway crosses Siberia. Work on the Trans-Siberian line began in 1891.",
+      "x": 3850,
+      "y": 2609,
+      "source": "https://en.wikipedia.org/wiki/Trans-Siberian_Railway"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/99447786/",
+    "says": "[St. Petersburg? : s.n., 1868]"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

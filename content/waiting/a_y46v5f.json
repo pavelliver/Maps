@@ -1,0 +1,66 @@
+{
+  "id": "a_y46v5f",
+  "kind": "antique",
+  "part": "world",
+  "region": "world",
+  "title": "The whole world, by Claude-Auguste Berey after Delisle",
+  "firstYear": 1700,
+  "lastYear": 1700,
+  "difficulty": 2,
+  "maker": {
+    "name": "Claude-Auguste Berey, after Guillaume Delisle",
+    "died": 1730,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct009349/full/!7000,7000/0/default.jpg",
+    "sha256": "a231e9717679214e24dd903cd6d203f8ddff56b039de96aefa36f050a6ede258",
+    "width": 7000,
+    "height": 5152,
+    "crop": {
+      "x": 120,
+      "y": 262,
+      "w": 6760,
+      "h": 4415
+    },
+    "patches": [
+      {
+        "x": 3444,
+        "y": 4420,
+        "w": 154,
+        "h": 70,
+        "says": "1700"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "udwvwrxqhjpp",
+    "reveal": "zptqigkfpzhv"
+  },
+  "clues": [
+    {
+      "text": "The map is dedicated to the Duke of Chartres. He became Duke of Orléans in 1701.",
+      "x": 3500,
+      "y": 1236,
+      "source": "https://en.wikipedia.org/wiki/Philippe_II,_Duke_of_Orl%C3%A9ans"
+    },
+    {
+      "text": "Australia is called New Holland, a name from Tasman's voyages of the 1640s.",
+      "x": 6090,
+      "y": 3091,
+      "source": "https://en.wikipedia.org/wiki/New_Holland_(Australia)"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2017585680/",
+    "says": "A Paris : Chez l'auteur, rue des Canettes, pres de St. Sulpice, 1700."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

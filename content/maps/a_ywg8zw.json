@@ -1,0 +1,58 @@
+{
+  "id": "a_ywg8zw",
+  "kind": "antique",
+  "part": "world",
+  "region": "world",
+  "title": "The whole world, by Lorenz Fries",
+  "firstYear": 1541,
+  "lastYear": 1541,
+  "difficulty": 3,
+  "maker": {
+    "name": "Lorenz Fries, after Martin Waldseemüller",
+    "died": 1532,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct007012/full/full/0/default.jpg",
+    "sha256": "3280361341885c01487e4bb4af212de9942fe6ece8dd238935a7a7edf9e533e1",
+    "width": 6472,
+    "height": 4680,
+    "crop": {
+      "x": 421,
+      "y": 257,
+      "w": 5501,
+      "h": 3533
+    },
+    "patches": [],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "dakdeqcwchqg",
+    "reveal": "kcxkwmhgdheu"
+  },
+  "clues": [
+    {
+      "text": "Africa can be sailed around. Bartolomeu Dias rounded the Cape in 1488.",
+      "x": 2136,
+      "y": 3463,
+      "source": "https://en.wikipedia.org/wiki/Bartolomeu_Dias"
+    },
+    {
+      "text": "South America is only a strip of coast. Cabral reached Brazil in 1500.",
+      "x": 518,
+      "y": 3510,
+      "source": "https://en.wikipedia.org/wiki/Pedro_%C3%81lvares_Cabral"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2017585806/",
+    "says": "[Vienne] : [Gaspard Trechsel], [1541]"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

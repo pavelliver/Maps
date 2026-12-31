@@ -43,7 +43,6 @@ F={
 'moscowfire':('The marches of Napoleon\'s army are drawn day by day. He entered Moscow in 1812.','French occupation of Moscow',['1812']),
 }
 F.update({
-'beringtrack2':('The far north-west of America is drawn from reports only. Bering reached the coast in 1741, Cook charted it in 1778.','Third voyage of James Cook',['1778']),
 'colonies2':('The title speaks of the possessions of the English in America. The colonies declared independence in 1776.','Thirteen Colonies',['1776']),
 'union2':('The tables below list the kings of England, Scotland and Ireland. The three became one kingdom in 1801.','Acts of Union 1800',['1801']),
 'nover':('Vermont is not marked. It became a state in 1791.','Vermont',['1791']),

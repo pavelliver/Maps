@@ -1,0 +1,73 @@
+{
+  "id": "a_z67r9p",
+  "kind": "antique",
+  "part": "world",
+  "region": "world",
+  "title": "The whole world, by Guillaume Delisle",
+  "firstYear": 1720,
+  "lastYear": 1720,
+  "difficulty": 2,
+  "maker": {
+    "name": "Guillaume Delisle",
+    "died": 1726,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct001352/full/!7000,7000/0/default.jpg",
+    "sha256": "eceb330b0ed83154651ee39ba1972d8445bb8d897321a52652b66de04a089e44",
+    "width": 7000,
+    "height": 4720,
+    "patches": [
+      {
+        "x": 3435,
+        "y": 4392,
+        "w": 118,
+        "h": 56,
+        "says": "15 Avril 1720"
+      },
+      {
+        "x": 6540,
+        "y": 4215,
+        "w": 190,
+        "h": 66,
+        "says": "pencilled 1720"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "fccijtmsppnu",
+    "reveal": "ieigkpingyop"
+  },
+  "clues": [
+    {
+      "text": "Delisle calls himself first geographer to the king. He got this title in 1718.",
+      "x": 6020,
+      "y": 519,
+      "source": "https://en.wikipedia.org/wiki/Guillaume_Delisle"
+    },
+    {
+      "text": "California is no longer an island. Father Kino's journeys around 1700 showed that it is joined to the land.",
+      "x": 1750,
+      "y": 2030,
+      "source": "https://en.wikipedia.org/wiki/Eusebio_Kino"
+    },
+    {
+      "text": "Nothing is known of Alaska. Bering reached it in 1741.",
+      "x": 1330,
+      "y": 1605,
+      "source": "https://en.wikipedia.org/wiki/Vitus_Bering"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2005627023/",
+    "says": "Paris : Chez Guillaume Delisle, premier geographe du roy, de l'Academie royale des sciences, sur le quay de l'horloge, avec privilege, 1720."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

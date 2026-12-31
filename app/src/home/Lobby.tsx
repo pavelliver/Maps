@@ -7,8 +7,8 @@ import { T } from '../text.ts';
 import { Choose } from './Choose.tsx';
 import { Leave } from './Leave.tsx';
 
-export function Lobby({ view, online, say, onLeave }: { view: View; online: boolean; say: (s: Say) => void; onLeave: () => void }) {
-  const me = view.players.find((p) => p.id === view.you)!, host = view.players.find((p) => p.host) ?? me, here = view.players.filter((p) => p.here).length, link = `${location.origin}/${view.code}`, [copied, setCopied] = useState(false);
+export function Lobby({ link, view, online, say, onLeave }: { link: string; view: View; online: boolean; say: (s: Say) => void; onLeave: () => void }) {
+  const me = view.players.find((p) => p.id === view.you)!, host = view.players.find((p) => p.host) ?? me, here = view.players.filter((p) => p.here).length, [copied, setCopied] = useState(false);
   const count = useRef(view.players.length); useEffect(() => { if (view.players.length > count.current) sound.pin(0, view.players.length); count.current = view.players.length; }, [view.players.length]);
   const share = async () => {
     wakeSound();

@@ -1,0 +1,66 @@
+{
+  "id": "a_fdskm5",
+  "kind": "antique",
+  "part": "europe",
+  "region": "europe",
+  "title": "Moscow, by Ivan Michurin",
+  "firstYear": 1745,
+  "lastYear": 1745,
+  "difficulty": 3,
+  "maker": {
+    "name": "Ivan Michurin",
+    "died": 1763,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7064:g7064m:hl000004/full/full/0/default.jpg",
+    "sha256": "fe6fe72254f5c253d360a99f3346db987638e45ddbf992adb9486239c987bc08",
+    "width": 6689,
+    "height": 6451,
+    "crop": {
+      "x": 67,
+      "y": 65,
+      "w": 6555,
+      "h": 6322
+    },
+    "patches": [
+      {
+        "x": 612,
+        "y": 1364,
+        "w": 160,
+        "h": 72,
+        "says": "1739"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "iodtwadhxkec",
+    "reveal": "ecjvrqbplgbv"
+  },
+  "clues": [
+    {
+      "text": "The White City still has its wall. It was taken down later in the 1700s to make room for boulevards.",
+      "x": 2475,
+      "y": 2967,
+      "source": "https://en.wikipedia.org/wiki/Boulevard_Ring"
+    },
+    {
+      "text": "An earth rampart surrounds the city. After the fire of 1812 it was levelled for the Garden Ring.",
+      "x": 1940,
+      "y": 2645,
+      "source": "https://en.wikipedia.org/wiki/Garden_Ring"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/77695545/",
+    "says": "Petropoli, 1745."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

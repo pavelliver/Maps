@@ -1,0 +1,87 @@
+{
+  "id": "a_uucsxy",
+  "kind": "antique",
+  "part": "europe",
+  "region": "europe",
+  "title": "Paris, by the Institut géographique de Paris",
+  "firstYear": 1878,
+  "lastYear": 1878,
+  "difficulty": 1,
+  "maker": {
+    "name": "Institut géographique de Paris, drawn by Édouard Dumas-Vorzet",
+    "died": null,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5834:g5834p:ct003569/full/!7000,7000/0/default.jpg",
+    "sha256": "8f721ab2d206bdc6788d48e84025a80f5e7c92821b4841c02411e5f5b4369090",
+    "width": 7000,
+    "height": 5071,
+    "patches": [
+      {
+        "x": 2183,
+        "y": 618,
+        "w": 231,
+        "h": 97,
+        "says": "1878"
+      },
+      {
+        "x": 6663,
+        "y": 4734,
+        "w": 189,
+        "h": 62,
+        "says": "library stamp 1916"
+      },
+      {
+        "x": 1580,
+        "y": 188,
+        "w": 65,
+        "h": 46,
+        "says": "1870 (1870)"
+      },
+      {
+        "x": 1584,
+        "y": 190,
+        "w": 130,
+        "h": 46,
+        "says": "1870 - 1871"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "bqeliklnraur",
+    "reveal": "gsfszjlnlxwe"
+  },
+  "clues": [
+    {
+      "text": "The words Exposition Universelle stand on the Champ de Mars. Paris held these world fairs here in 1867 and 1878.",
+      "x": 2170,
+      "y": 2586,
+      "source": "https://en.wikipedia.org/wiki/Champ_de_Mars,_Paris"
+    },
+    {
+      "text": "There is no Eiffel Tower on the Champ de Mars. It was finished in 1889.",
+      "x": 2345,
+      "y": 2789,
+      "source": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+    },
+    {
+      "text": "Paris has twenty districts, among them Montmartre. It has had them since 1860.",
+      "x": 4060,
+      "y": 710,
+      "source": "https://en.wikipedia.org/wiki/Arrondissements_of_Paris"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2012586603/",
+    "says": "[Paris] : Institut Geographique de Paris, [1878]"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

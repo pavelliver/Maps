@@ -2,7 +2,7 @@ import { useSyncExternalStore } from 'react';
 import type { Hear, Say, Trouble, View } from '../../../rules/protocol.ts';
 
 /** What the screens see of the game, wherever it runs. */
-export interface Status { view: View | null; trouble: Trouble | 'elsewhere' | null; online: boolean; /** When the view arrived, on this phone's own clock. */ at: number }
+export interface Status { view: View | null; trouble: Trouble | 'elsewhere' | 'signed-out' | null; online: boolean; /** When the view arrived, on this phone's own clock. */ at: number }
 export interface Link { say(s: Say): void; status(): Status; watch(f: () => void): () => void; close(): void }
 export const useLink = (l: Link): Status => useSyncExternalStore((f) => l.watch(f), () => l.status());
 

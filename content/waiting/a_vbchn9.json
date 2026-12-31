@@ -1,0 +1,66 @@
+{
+  "id": "a_vbchn9",
+  "kind": "antique",
+  "part": "americas",
+  "region": "americas",
+  "title": "A map for emigrants to America, by Gotthelf Zimmermann",
+  "firstYear": 1853,
+  "lastYear": 1853,
+  "difficulty": 1,
+  "maker": {
+    "name": "Gotthelf Zimmermann",
+    "died": null,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3701:g3701e:ct000244/full/!7000,7000/0/default.jpg",
+    "sha256": "f2824de357823b5931f97227ccbadd4b3bcd92161a48603ced42b6637f365cc8",
+    "width": 7000,
+    "height": 5251,
+    "patches": [
+      {
+        "x": 5764,
+        "y": 5114,
+        "w": 136,
+        "h": 76,
+        "says": "1853"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "nvsfoiakzpqq",
+    "reveal": "groemffhdvfx"
+  },
+  "clues": [
+    {
+      "text": "The title offers advice to craftsmen and farmers who want to emigrate. After the failed revolution of 1848, very many Germans left.",
+      "x": 5740,
+      "y": 4043,
+      "source": "https://en.wikipedia.org/wiki/Forty-eighters"
+    },
+    {
+      "text": "The red railways end near the Mississippi. The first line to the Pacific was finished in 1869.",
+      "x": 1050,
+      "y": 2888,
+      "source": "https://en.wikipedia.org/wiki/First_transcontinental_railroad"
+    },
+    {
+      "text": "Minnesota is marked. It became a territory in 1849.",
+      "x": 700,
+      "y": 1943,
+      "source": "https://en.wikipedia.org/wiki/Minnesota_Territory"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/98687132/",
+    "says": "Stuttgart : J.B. Metzler'schen Buchh., 1853."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

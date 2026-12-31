@@ -17,7 +17,6 @@ F={
 'bessarab56':('Russia reaches the mouth of the Danube. It lost this strip in 1856.','Treaty of Paris (1856)',['1856']),
 'railmos':('A railway joins Saint Petersburg and Moscow. It opened in 1851.','Saint Petersburg–Moscow railway',['1851']),
 'lombven59':('Lombardy and Venice belong to Austria. Austria lost Lombardy in 1859.','Second Italian War of Independence',['1859']),
-'voivod':('The Serbian Voivodeship and the Banat form a land of their own. It lasted from 1849 to 1860.','Voivodeship of Serbia and Banat of Temeschwar',['1849','1860']),
 'shimoda55':('Sakhalin and the Kuril Islands are drawn as part of Japan. Japan and Russia agreed on a border here for the first time in 1855.','Treaty of Shimoda',['1855']),
 'hokkaido69':('The title calls the northern island Ezo. It was renamed Hokkaido in 1869.','Hokkaido',['1869']),
 'semmering':('The railway from Vienna already crosses the Alps. The Semmering line opened in 1854.','Semmering railway',['1854']),

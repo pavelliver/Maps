@@ -1,0 +1,73 @@
+{
+  "id": "a_6qf6em",
+  "kind": "antique",
+  "part": "americas",
+  "region": "americas",
+  "title": "A pin map of the war with Spain",
+  "firstYear": 1898,
+  "lastYear": 1898,
+  "difficulty": 1,
+  "maker": {
+    "name": "War Map Publishing Company",
+    "died": null,
+    "from": "North America"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3701:g3701s:ct000302/full/full/0/default.jpg",
+    "sha256": "aa0de25744caaeab36af8ad4994bb8c5c5cb16bfd7b67083fe0bc221eb01f3c4",
+    "width": 6588,
+    "height": 4479,
+    "crop": {
+      "x": 198,
+      "y": 421,
+      "w": 6127,
+      "h": 3856
+    },
+    "patches": [
+      {
+        "x": 6162,
+        "y": 4177,
+        "w": 148,
+        "h": 96,
+        "says": "Copyrighted 1898"
+      },
+      {
+        "x": 2053,
+        "y": 478,
+        "w": 112,
+        "h": 66,
+        "says": "1901—5,000.) (1901)"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "kaqbmadivpcy",
+    "reveal": "ujuxuabkwsvh"
+  },
+  "clues": [
+    {
+      "text": "The title speaks of our war with Spain and a free Cuba. The war lasted from April to August 1898.",
+      "x": 4414,
+      "y": 717,
+      "source": "https://en.wikipedia.org/wiki/Spanish%E2%80%93American_War"
+    },
+    {
+      "text": "Some of the Spanish ships are crossed out. The American fleet sank them off Manila on 1 May 1898.",
+      "x": 3689,
+      "y": 2732,
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Manila_Bay"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/98687203/",
+    "says": "[S.l.], 1898."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

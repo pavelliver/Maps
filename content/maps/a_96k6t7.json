@@ -1,0 +1,60 @@
+{
+  "id": "a_96k6t7",
+  "kind": "antique",
+  "part": "europe",
+  "region": "europe",
+  "title": "Cologne, by Arnold Mercator",
+  "firstYear": 1571,
+  "lastYear": 1571,
+  "difficulty": 2,
+  "maker": {
+    "name": "Arnold Mercator",
+    "died": 1587,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:39:0:wdl_14390:koln_1571_DelaG_151_Cologne/full/!7000,7000/0/default.jpg",
+    "sha256": "571769523218735bb646ed91b272224aa67d6b154a8ff9a2daf988a34660038e",
+    "width": 7000,
+    "height": 4607,
+    "patches": [
+      {
+        "x": 3655,
+        "y": 148,
+        "w": 680,
+        "h": 108,
+        "says": "M.D.LXXI"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "ffuoambkagds",
+    "reveal": "dlqxztfvuuzh"
+  },
+  "clues": [
+    {
+      "text": "A crane stands on the unfinished cathedral tower. Building stopped in the 1500s and began again in 1842.",
+      "x": 4340,
+      "y": 2856,
+      "source": "https://en.wikipedia.org/wiki/Cologne_Cathedral"
+    },
+    {
+      "text": "Arnold Mercator drew this plan. He was the son of the famous Gerard Mercator and died in 1587.",
+      "x": 1330,
+      "y": 4054,
+      "source": "https://en.wikipedia.org/wiki/Arnold_Mercator"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2021668585/",
+    "says": "[place of publication not identified] : [publisher not identified], 1571."
+  },
+  "credit": "World Digital Library, National Library of Sweden",
+  "licence": "public domain",
+  "rights": "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse.",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "a_een7fr",
+  "kind": "antique",
+  "part": "europe",
+  "region": "europe",
+  "title": "The seat of war in northern France",
+  "firstYear": 1793,
+  "lastYear": 1793,
+  "difficulty": 2,
+  "maker": {
+    "name": "Printed in the Strand, London",
+    "died": null,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5830:g5830:fi000242/full/!7000,7000/0/default.jpg",
+    "sha256": "655dda26382ac4dbb5413abda3af6b7b7db0c2cdd674310ca0fd12a1b64df6a9",
+    "width": 7000,
+    "height": 5285,
+    "patches": [
+      {
+        "x": 665,
+        "y": 1498,
+        "w": 300,
+        "h": 84,
+        "says": "1793"
+      },
+      {
+        "x": 890,
+        "y": 1590,
+        "w": 150,
+        "h": 76,
+        "says": "July 10 1793"
+      },
+      {
+        "x": 6455,
+        "y": 4968,
+        "w": 240,
+        "h": 80,
+        "says": "library stamp 1916"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "kqvpelucuvkk",
+    "reveal": "sknsvljbscbf"
+  },
+  "clues": [
+    {
+      "text": "The title speaks of the present seat of war in northern France. Austria and Prussia fought France there from 1792.",
+      "x": 665,
+      "y": 1163,
+      "source": "https://en.wikipedia.org/wiki/War_of_the_First_Coalition"
+    },
+    {
+      "text": "France is divided into departments. They replaced the old provinces in 1790.",
+      "x": 3150,
+      "y": 2431,
+      "source": "https://en.wikipedia.org/wiki/Departments_of_France"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2018588069/",
+    "says": "[London] : Published as the act directs by J. Cary, engraver, Strand, July 10 1793."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

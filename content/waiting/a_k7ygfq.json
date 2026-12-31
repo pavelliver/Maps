@@ -1,0 +1,58 @@
+{
+  "id": "a_k7ygfq",
+  "kind": "antique",
+  "part": "europe",
+  "region": "europe",
+  "title": "Europe, by Samuel Augustus Mitchell",
+  "firstYear": 1849,
+  "lastYear": 1849,
+  "difficulty": 2,
+  "maker": {
+    "name": "Samuel Augustus Mitchell",
+    "died": 1868,
+    "from": "North America"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5700:g5700:ct002447/full/full/0/default.jpg",
+    "sha256": "6be698b2704ba5591b9c8595a787871d95b9b6069100e39b98e21a290732a008",
+    "width": 5313,
+    "height": 4202,
+    "crop": {
+      "x": 330,
+      "y": 250,
+      "w": 4510,
+      "h": 3580
+    },
+    "patches": [],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "ndvpipjtvsip",
+    "reveal": "beozzgytkama"
+  },
+  "clues": [
+    {
+      "text": "The list counts the states of the German Confederation. It lasted from 1815 to 1866.",
+      "x": 691,
+      "y": 924,
+      "source": "https://en.wikipedia.org/wiki/German_Confederation"
+    },
+    {
+      "text": "Italy is split into many states. It became one kingdom in 1861.",
+      "x": 2146,
+      "y": 2941,
+      "source": "https://en.wikipedia.org/wiki/Kingdom_of_Italy"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2012590218/",
+    "says": "[Philadelphia : S. Augustus Mitchell, 1849]"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

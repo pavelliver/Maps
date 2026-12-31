@@ -1,0 +1,66 @@
+{
+  "id": "a_8nsrta",
+  "kind": "antique",
+  "part": "east-southeast-asia",
+  "region": "east-southeast-asia",
+  "title": "Manchuria, by the Russian finance ministry",
+  "firstYear": 1901,
+  "lastYear": 1901,
+  "difficulty": 2,
+  "maker": {
+    "name": "Leonid Borodovsky",
+    "died": 1927,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7822:g7822m:ct011346/full/!7000,7000/0/default.jpg",
+    "sha256": "dded41785564084d73caa0c495f46825a1c9ad9a54aab56308c2eab1a8e4d891",
+    "width": 7000,
+    "height": 5719,
+    "crop": {
+      "x": 175,
+      "y": 143,
+      "w": 6650,
+      "h": 5462
+    },
+    "patches": [
+      {
+        "x": 5930,
+        "y": 1236,
+        "w": 235,
+        "h": 94,
+        "says": "1901"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "glyhlsojtdji",
+    "reveal": "viqlrvdpfzfa"
+  },
+  "clues": [
+    {
+      "text": "The railway through Manchuria belongs to Russia. It was built from 1897 to 1903.",
+      "x": 3290,
+      "y": 2831,
+      "source": "https://en.wikipedia.org/wiki/Chinese_Eastern_Railway"
+    },
+    {
+      "text": "Port Arthur and the land around it are Russian. Russia leased them in 1898 and lost them in 1905.",
+      "x": 1995,
+      "y": 4747,
+      "source": "https://en.wikipedia.org/wiki/Russian_Dalian"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2019585142/",
+    "says": "[Saint Petersburg, Russia] : Izdanīe Kant︠s︡eli︠a︡īi Ministra finansov, 1901; [Saint Petersburg] : Kartograficheskoe zavedenīe A. Ilʹina v S. Peterburgi︠e︡, [1901]"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

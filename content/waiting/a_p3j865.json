@@ -1,0 +1,66 @@
+{
+  "id": "a_p3j865",
+  "kind": "antique",
+  "part": "europe",
+  "region": "europe",
+  "title": "Paris and its surroundings, by Roussel",
+  "firstYear": 1731,
+  "lastYear": 1731,
+  "difficulty": 3,
+  "maker": {
+    "name": "Roussel",
+    "died": null,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5834:g5834p:ct003822/full/!7000,7000/0/default.jpg",
+    "sha256": "8f76397c71b2efc57bbd1b57243cc59e83cd7911565f0f25a84009349fd879ff",
+    "width": 7000,
+    "height": 5063,
+    "crop": {
+      "x": 70,
+      "y": 51,
+      "w": 6860,
+      "h": 4860
+    },
+    "patches": [
+      {
+        "x": 3580,
+        "y": 4812,
+        "w": 85,
+        "h": 52,
+        "says": "Ingenieur Ord. 1730"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "uogwcdnxkdsr",
+    "reveal": "yjqpixjqhmsw"
+  },
+  "clues": [
+    {
+      "text": "West of the Invalides there are only fields. The military school was founded there in 1751.",
+      "x": 2730,
+      "y": 2683,
+      "source": "https://en.wikipedia.org/wiki/%C3%89cole_militaire"
+    },
+    {
+      "text": "Montmartre is a village on its own. Paris took it in during 1860.",
+      "x": 3710,
+      "y": 1316,
+      "source": "https://en.wikipedia.org/wiki/Montmartre"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2013593203/",
+    "says": "[Paris] : Roussel, 1731.; Se vend a Paris : Chez la Ve. Iaillot, joignant les Gds. Augustins, [1731]"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "a_sbg79c",
+  "kind": "antique",
+  "part": "americas",
+  "region": "americas",
+  "title": "The United States, by John Wallis",
+  "firstYear": 1783,
+  "lastYear": 1783,
+  "difficulty": 1,
+  "maker": {
+    "name": "John Wallis",
+    "died": 1818,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3700:g3700:ct000080/full/!7000,7000/0/default.jpg",
+    "sha256": "850de3d01f39e0eebcd98aae9e2f56cd6a2209650d4a3b9d8236df3e14acf865",
+    "width": 7000,
+    "height": 5994,
+    "crop": {
+      "x": 245,
+      "y": 180,
+      "w": 6580,
+      "h": 5485
+    },
+    "patches": [
+      {
+        "x": 5675,
+        "y": 4735,
+        "w": 275,
+        "h": 85,
+        "says": "Peace of 1783"
+      },
+      {
+        "x": 6005,
+        "y": 4828,
+        "w": 165,
+        "h": 74,
+        "says": "April 3d 1783"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "lhxjqntofnfq",
+    "reveal": "cbkvkvansrgs"
+  },
+  "clues": [
+    {
+      "text": "The American flag flies over the title. Congress adopted it in 1777.",
+      "x": 5985,
+      "y": 3806,
+      "source": "https://en.wikipedia.org/wiki/Flag_of_the_United_States"
+    },
+    {
+      "text": "The United States appear as a country. Britain recognised them in 1783.",
+      "x": 5740,
+      "y": 4316,
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Paris_(1783)"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/gm71005486/",
+    "says": "London, 1783."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

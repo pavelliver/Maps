@@ -1,0 +1,60 @@
+{
+  "id": "a_tkbsds",
+  "kind": "antique",
+  "part": "oceania",
+  "region": "oceania",
+  "title": "The Russian discoveries, printed for Robert Sayer",
+  "firstYear": 1775,
+  "lastYear": 1775,
+  "difficulty": 2,
+  "maker": {
+    "name": "Robert Sayer, after the Saint Petersburg academy",
+    "died": 1794,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7321:g7321s:mf000006/full/!7000,7000/0/default.jpg",
+    "sha256": "f4a3379efe267c51006226aef71c87c43553a56ceeaf7fb0a9722fa655887517",
+    "width": 7000,
+    "height": 5338,
+    "patches": [
+      {
+        "x": 3708,
+        "y": 1402,
+        "w": 152,
+        "h": 78,
+        "says": "March 2d, 1775"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "khliywteminx",
+    "reveal": "okeumhlckmcr"
+  },
+  "clues": [
+    {
+      "text": "The tracks of Bering and Chirikov cross the sea. They reached Alaska in 1741.",
+      "x": 3990,
+      "y": 4217,
+      "source": "https://en.wikipedia.org/wiki/Vitus_Bering"
+    },
+    {
+      "text": "The coast of Alaska is mostly guesswork. Cook charted it in 1778.",
+      "x": 4550,
+      "y": 2989,
+      "source": "https://en.wikipedia.org/wiki/Third_voyage_of_James_Cook"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/99446212/",
+    "says": "[S.l.], 1775."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "a_3y3qb2",
+  "kind": "antique",
+  "part": "europe",
+  "region": "europe",
+  "title": "Ireland with west at the top, by Baptista Boazio",
+  "firstYear": 1606,
+  "lastYear": 1606,
+  "difficulty": 2,
+  "maker": {
+    "name": "Baptista Boazio",
+    "died": null,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5780:g5780:ct000403/full/full/0/default.jpg",
+    "sha256": "21b1feb1f0b3eaa9e6a68873a2dfe8a940e20a2bd6993480a4e6d2e052c20094",
+    "width": 6847,
+    "height": 5135,
+    "patches": [],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "uywoxlpvhkwm",
+    "reveal": "qtilwtkobcxc"
+  },
+  "clues": [
+    {
+      "text": "Ulster still has no English and Scottish towns. King James began to settle it in 1609.",
+      "x": 5683,
+      "y": 2054,
+      "source": "https://en.wikipedia.org/wiki/Plantation_of_Ulster"
+    },
+    {
+      "text": "Ireland is split among the great families. Many of their chiefs fled the country in 1607.",
+      "x": 5135,
+      "y": 2311,
+      "source": "https://en.wikipedia.org/wiki/Flight_of_the_Earls"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/99466746/",
+    "says": "[Antwerp : A. Ortelius, 1606]"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

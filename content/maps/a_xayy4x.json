@@ -1,0 +1,67 @@
+{
+  "id": "a_xayy4x",
+  "kind": "antique",
+  "part": "world",
+  "region": "world",
+  "title": "The world in two hearts, by Gerard Mercator",
+  "firstYear": 1538,
+  "lastYear": 1538,
+  "difficulty": 2,
+  "maker": {
+    "name": "Gerard Mercator",
+    "died": 1594,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:06:76:6:wdl_06766:am000289/full/full/0/default.jpg",
+    "sha256": "1c28e7ddb4fa45fa94559d53d8d2bcab102cf5d1468571f857d12104548c4811",
+    "width": 6476,
+    "height": 4750,
+    "patches": [
+      {
+        "x": 3250,
+        "y": 990,
+        "w": 150,
+        "h": 80,
+        "says": "1538"
+      },
+      {
+        "x": 565,
+        "y": 2862,
+        "w": 110,
+        "h": 56,
+        "says": "capta anno 1530"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "nuynhgorutre",
+    "reveal": "ryycpzbylelb"
+  },
+  "clues": [
+    {
+      "text": "The name America stands on both the northern and the southern part. Mercator was the first to do this, in 1538.",
+      "x": 5505,
+      "y": 3705,
+      "source": "https://en.wikipedia.org/wiki/Naming_of_the_Americas"
+    },
+    {
+      "text": "A huge southern continent fills the south. Cook's second voyage, 1772 to 1775, proved it was not there.",
+      "x": 5051,
+      "y": 2138,
+      "source": "https://en.wikipedia.org/wiki/Terra_Australis"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2021668435/",
+    "says": "[place of publication not identified] : [publisher not identified], 1538."
+  },
+  "credit": "World Digital Library, University of Wisconsin-Milwaukee Libraries",
+  "licence": "public domain",
+  "rights": "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse.",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

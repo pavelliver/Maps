@@ -1,0 +1,58 @@
+{
+  "id": "a_s8wtu4",
+  "kind": "antique",
+  "part": "americas",
+  "region": "americas",
+  "title": "New Netherland and New England, by Jan Jansson",
+  "firstYear": 1657,
+  "lastYear": 1657,
+  "difficulty": 1,
+  "maker": {
+    "name": "Jan Jansson",
+    "died": 1664,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd371:g3715:g3715:ct003937r/full/full/0/default.jpg",
+    "sha256": "af7841a2b95efcddc6c98cb94ba88646fffcb403f1100da829cc39645351dd8f",
+    "width": 6494,
+    "height": 5379,
+    "crop": {
+      "x": 162,
+      "y": 108,
+      "w": 6104,
+      "h": 5110
+    },
+    "patches": [],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "mvplxlyvayuu",
+    "reveal": "fqgiiknmnjzm"
+  },
+  "clues": [
+    {
+      "text": "New Amsterdam lies at the mouth of the Hudson. It became New York in 1664.",
+      "x": 2663,
+      "y": 3227,
+      "source": "https://en.wikipedia.org/wiki/New_Amsterdam"
+    },
+    {
+      "text": "New England has many small towns. The first, Plymouth, dates from 1620.",
+      "x": 4870,
+      "y": 2474,
+      "source": "https://en.wikipedia.org/wiki/Plymouth_Colony"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/96686642/",
+    "says": "[Amsterdam : J. Jansson, 1657]"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

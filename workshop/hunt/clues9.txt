@@ -1,6 +1,6 @@
 2013590282|1904|The Anglo-Egyptian Sudan, by the War Office|British War Office||Europe|2|53,76 lado|32,83 kongofs
 2004629236|1904|Korea and Manchuria, by the War Department in Washington|United States War Department||North America|2|85,60 portar04|49,63 korea10
-2021668487|1904|Cuba, by Rand McNally|Rand McNally and Company||North America|2|61,56 camag03|14,62 cubaco
+2021668487|1904|Cuba, by Rand McNally|Rand McNally and Company||North America|2|13,77 cubaind|14,62 cubaco
 2007627460|1906|Austria-Hungary, by Rand McNally|Rand McNally and Company||North America|2|45,74 bosnia08|87,86 austrohu
 99446110|1909|Africa by treaty, by the British Foreign Office|Drawn by R. W. Brant for the British Foreign Office||Europe|2|17,90 belgc08|46,78 gercol
 2021668612|1909|Turkestan, by David Aïtoff|David Aïtoff|1933|Europe|2|32,48 aral06|18,57 khiva20
@@ -18,7 +18,7 @@
 2007628701|1918|Shanghai, by the North-China Daily News|North-China Daily News and Herald||China|2|31,74 frcon14|51,74 shwall12
 2016432165|1918|Ships sunk by German submarines, by Carl Flemming|Carl Flemming publishers||Europe|1|42,41 uboat17|77.7,38 brest18
 80695244|1920|The border between Turkey and Armenia, by Woodrow Wilson|United States Geological Survey, for President Woodrow Wilson||North America|1|50,96 wilson20|48,86 sevres
-2009580102|1920|Cairo, by the Survey of Egypt|Survey of Egypt||Africa|3|27.7,43.8 qasrnil|24.4,31.2 bulaq12
+2009580102|1920|Cairo, by the Survey of Egypt|Survey of Egypt||Africa|3|27.7,43.8 qasrnil|26,46.2 gezbridge
 2017586294|1922|Soviet Russia, by the United States Army|United States Army||North America|1|68,79 ussr22|16.5,46.5 riga21
 2021668616|1922|Northern Arabia, by the War Office|British War Office and Royal Geographical Society||Europe|3|32.5,88 hejaz08|52,57 uqair22
 2010593205|1927|Turkey, the mother country|Kitaphane-yi Sudi, Istanbul||Ottoman world|1|50,11 ataturk|20,88 script28

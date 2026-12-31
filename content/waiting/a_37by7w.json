@@ -1,0 +1,67 @@
+{
+  "id": "a_37by7w",
+  "kind": "antique",
+  "part": "europe",
+  "region": "europe",
+  "title": "Genoa, by Celestino Luigi Foppiani",
+  "firstYear": 1853,
+  "lastYear": 1853,
+  "difficulty": 2,
+  "maker": {
+    "name": "Celestino Luigi Foppiani",
+    "died": null,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6714:g6714g:fi000214/full/!7000,7000/0/default.jpg",
+    "sha256": "3dac62ab90cb1b77932fb43f90c8c0784ba6bd675575350d074ae69e0621ea67",
+    "width": 6378,
+    "height": 7000,
+    "patches": [
+      {
+        "x": 4551,
+        "y": 1700,
+        "w": 176,
+        "h": 97,
+        "says": "1853"
+      },
+      {
+        "x": 4406,
+        "y": 6617,
+        "w": 278,
+        "h": 167,
+        "says": "library stamp 1916"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "vpkvwdahdfen",
+    "reveal": "mgehdptlclhr"
+  },
+  "clues": [
+    {
+      "text": "The railway comes in from the north-west. The line from Turin to Genoa was finished in 1853.",
+      "x": 2870,
+      "y": 4340,
+      "source": "https://en.wikipedia.org/wiki/Turin%E2%80%93Genoa_railway"
+    },
+    {
+      "text": "Genoa belongs to the Kingdom of Sardinia. That lasted from 1815 until Italy was united in 1861.",
+      "x": 4592,
+      "y": 630,
+      "source": "https://en.wikipedia.org/wiki/Kingdom_of_Sardinia_(1720%E2%80%931861)"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2018588007/",
+    "says": "Torino : Presso l'editore G.B. Maggi, in via di Po, 1853.; Gonova : Lit. Armanino, Strada Garibaldi, no. 204, [1853]"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

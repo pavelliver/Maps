@@ -1,0 +1,66 @@
+{
+  "id": "a_w43hj5",
+  "kind": "antique",
+  "part": "europe",
+  "region": "europe",
+  "title": "The peoples of Europe, by the War Office",
+  "firstYear": 1916,
+  "lastYear": 1916,
+  "difficulty": 2,
+  "maker": {
+    "name": "British War Office",
+    "died": null,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6031:g6031e:ct012126/full/!7000,7000/0/default.jpg",
+    "sha256": "46dcb349e42053b88c0382c9c1ab71866f99a1a5be523134102723f432f3121f",
+    "width": 5474,
+    "height": 7000,
+    "crop": {
+      "x": 900,
+      "y": 480,
+      "w": 3900,
+      "h": 5900
+    },
+    "patches": [
+      {
+        "x": 4670,
+        "y": 6282,
+        "w": 86,
+        "h": 48,
+        "says": "1916. (1916)"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "psciztvdglrm",
+    "reveal": "kuhzbyfwdjkn"
+  },
+  "clues": [
+    {
+      "text": "Serbia reaches far south into Macedonia. It got this land in 1913.",
+      "x": 3367,
+      "y": 4585,
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Bucharest_(1913)"
+    },
+    {
+      "text": "Poland is not a state, only a colour for a people. It became one again in 1918.",
+      "x": 3175,
+      "y": 2450,
+      "source": "https://en.wikipedia.org/wiki/Second_Polish_Republic"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2016585175/",
+    "says": "[London] : War Office, [1916]"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

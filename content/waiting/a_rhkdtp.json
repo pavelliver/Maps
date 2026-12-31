@@ -1,0 +1,58 @@
+{
+  "id": "a_rhkdtp",
+  "kind": "antique",
+  "part": "europe",
+  "region": "europe",
+  "title": "Ulster, by William Berry after William Petty",
+  "firstYear": 1689,
+  "lastYear": 1689,
+  "difficulty": 2,
+  "maker": {
+    "name": "William Berry, after William Petty",
+    "died": 1718,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:67:7:wdl_15677:am011981/full/full/0/default.jpg",
+    "sha256": "15a185028100a0fa121739c717a6ffbd91dea19e5e7de106c2fb9ad1a06d2055",
+    "width": 6829,
+    "height": 5397,
+    "crop": {
+      "x": 0,
+      "y": 27,
+      "w": 6761,
+      "h": 5235
+    },
+    "patches": [],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "syitdsczjfqg",
+    "reveal": "zkdhopdieyvl"
+  },
+  "clues": [
+    {
+      "text": "The county is called Londonderry. It got this name in 1613, when London merchants settled here.",
+      "x": 3346,
+      "y": 1889,
+      "source": "https://en.wikipedia.org/wiki/County_Londonderry"
+    },
+    {
+      "text": "The town of Londonderry is marked. It held out against King James for 105 days in 1689.",
+      "x": 2800,
+      "y": 1565,
+      "source": "https://en.wikipedia.org/wiki/Siege_of_Derry"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2021668671/",
+    "says": "London : [publisher not identified], 1689."
+  },
+  "credit": "World Digital Library, University of Wisconsin-Milwaukee Libraries",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

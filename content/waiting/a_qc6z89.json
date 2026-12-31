@@ -1,0 +1,60 @@
+{
+  "id": "a_qc6z89",
+  "kind": "antique",
+  "part": "middle-east",
+  "region": "middle-east",
+  "title": "Arabia, from Meyer's atlas",
+  "firstYear": 1845,
+  "lastYear": 1845,
+  "difficulty": 2,
+  "maker": {
+    "name": "Carl Christian Franz Radefeld",
+    "died": 1874,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:12:89:4:wdl_12894:ocn632616711/full/!7000,7000/0/default.jpg",
+    "sha256": "976147d9879d676b4599db016902513234a2c5b7ca88f2982ff3296fdcb993bf",
+    "width": 7000,
+    "height": 5488,
+    "patches": [
+      {
+        "x": 5360,
+        "y": 4015,
+        "w": 350,
+        "h": 130,
+        "says": "1845"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "kffxqvdpepxh",
+    "reveal": "indlbexlswoa"
+  },
+  "clues": [
+    {
+      "text": "Aden lies at the tip of the peninsula. Britain took it in 1839.",
+      "x": 3360,
+      "y": 4336,
+      "source": "https://en.wikipedia.org/wiki/Aden"
+    },
+    {
+      "text": "No canal joins the Mediterranean and the Red Sea. The Suez Canal opened in 1869.",
+      "x": 1610,
+      "y": 1098,
+      "source": "https://en.wikipedia.org/wiki/Suez_Canal"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2021668552/",
+    "says": "Hildburghausen : Bibliographisches Institut Leipzig, 1845."
+  },
+  "credit": "World Digital Library, Qatar National Library",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

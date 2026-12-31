@@ -1,0 +1,58 @@
+{
+  "id": "a_4ms878",
+  "kind": "antique",
+  "part": "middle-east",
+  "region": "middle-east",
+  "title": "The theatre of war between Turks and Russians, by Auguste-Henri Dufour",
+  "firstYear": 1855,
+  "lastYear": 1855,
+  "difficulty": 1,
+  "maker": {
+    "name": "Auguste-Henri Dufour",
+    "died": 1865,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:82:0:wdl_11820:KKR-26/full/full/0/default.jpg",
+    "sha256": "734b01a7be7700285889ec5f4c8760ac55daf0a02c06844e0360c671373676e9",
+    "width": 3706,
+    "height": 5034,
+    "crop": {
+      "x": 222,
+      "y": 277,
+      "w": 3298,
+      "h": 4078
+    },
+    "patches": [],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "ikcytaajhdsx",
+    "reveal": "lnbnxcqfraqs"
+  },
+  "clues": [
+    {
+      "text": "The title speaks of the war between the Turks and the Russians. The Crimean War lasted from 1853 to 1856.",
+      "x": 2965,
+      "y": 4078,
+      "source": "https://en.wikipedia.org/wiki/Crimean_War"
+    },
+    {
+      "text": "Greece ends south of Thessaly. It got Thessaly in 1881.",
+      "x": 1927,
+      "y": 3020,
+      "source": "https://en.wikipedia.org/wiki/Convention_of_Constantinople_(1881)"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2021668540/",
+    "says": "Paris : Gustava Barba, 1855."
+  },
+  "credit": "World Digital Library, National and University Library \"St Kliment Ohridski\" -- Skopje",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "a_x6kmmf",
+  "kind": "antique",
+  "part": "americas",
+  "region": "americas",
+  "title": "The United States and Mexico, by Doolittle and Munson",
+  "firstYear": 1847,
+  "lastYear": 1847,
+  "difficulty": 1,
+  "maker": {
+    "name": "Doolittle and Munson",
+    "died": null,
+    "from": "North America"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3700:g3700:ct002162/full/!7000,7000/0/default.jpg",
+    "sha256": "e33112b5f88f3374d5c85a9a8b80ab50ef06380eb9b87f36116c455908386fe6",
+    "width": 7000,
+    "height": 5739,
+    "patches": [
+      {
+        "x": 1200,
+        "y": 5139,
+        "w": 135,
+        "h": 79,
+        "says": "1847"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "ifpxypdozvzd",
+    "reveal": "idjxjpskppdb"
+  },
+  "clues": [
+    {
+      "text": "California belongs to Mexico. The United States took it in 1848.",
+      "x": 1540,
+      "y": 2583,
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Guadalupe_Hidalgo"
+    },
+    {
+      "text": "Oregon ends at today's border with Canada. It was agreed in 1846.",
+      "x": 1680,
+      "y": 746,
+      "source": "https://en.wikipedia.org/wiki/Oregon_Treaty"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/98685386/",
+    "says": "Cincinnati, Ohio : Monk & Sherer, 1847."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

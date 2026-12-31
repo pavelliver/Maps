@@ -6,12 +6,12 @@ import { sound, wakeSound } from '../sound.ts';
 import { get, put } from '../store.ts';
 import { T } from '../text.ts';
 import { Burst } from '../round/Burst.tsx';
-import { MapView, type MapHandle } from '../ui/MapView.tsx';
+import { MapView, type MapHandle, type Source } from '../ui/MapView.tsx';
 import { Points } from './Points.tsx';
 import './result.css';
 
 const small = (p: Picture) => `/m/${p.key}_files/9/0_0.webp`;
-export function Result({ view, online, say, onHome, thumb = small, source = (p) => `/m/${p.key}.dzi` }: { view: View; online: boolean; say: (s: Say) => void; onHome: () => void; thumb?: (p: Picture) => string; source?: (p: Picture) => string }) {
+export function Result({ view, online, say, onHome, thumb = small, source = (p) => `/m/${p.key}.dzi` }: { view: View; online: boolean; say: (s: Say) => void; onHome: () => void; thumb?: (p: Picture) => string; source?: (p: Picture) => Source }) {
   const game = view.game!, me = view.players.find((p) => p.id === view.you)!, host = view.players.find((p) => p.host) ?? me, mine = game.map((g) => g.guesses.find((x) => x.id === view.you)!), points = mine.map((g) => g.points);
   const [before] = useState(() => get('best')), fresh = view.alone && (!before || me.total < before.total), won = !view.alone && me.place === 1, shared = view.players.filter((p) => p.place === me.place).length > 1;
   const [open, setOpen] = useState<number | null>(null), head = useRef<HTMLHeadingElement>(null);
@@ -39,7 +39,7 @@ export function Result({ view, online, say, onHome, thumb = small, source = (p) 
   );
 }
 /** One map of the finished game, with its clues. */
-function Again({ g, source, onClose }: { g: Answer & { map: Picture }; source: string; onClose: () => void }) {
+function Again({ g, source, onClose }: { g: Answer & { map: Picture }; source: Source; onClose: () => void }) {
   const box = useRef<HTMLDialogElement>(null), map = useRef<MapHandle>(null);
   useEffect(() => { const d = box.current!; d.showModal(); return () => d.close(); }, []);
   const [marks] = useState(() => g.clues.map((c, i) => ({ x: c.x, y: c.y, label: String(i + 1) })));

@@ -1,0 +1,67 @@
+{
+  "id": "a_jhkjtb",
+  "kind": "antique",
+  "part": "africa",
+  "region": "africa",
+  "title": "Africa, by Johann Christoph Matthias Reinecke",
+  "firstYear": 1804,
+  "lastYear": 1804,
+  "difficulty": 2,
+  "maker": {
+    "name": "Johann Christoph Matthias Reinecke",
+    "died": 1818,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8200:g8200:ct002740/full/!7000,7000/0/default.jpg",
+    "sha256": "fa1a9392e9278cb4a54e0d96955882be09d3426bf3738930f2eae507b91f4aca",
+    "width": 7000,
+    "height": 5850,
+    "patches": [
+      {
+        "x": 2200,
+        "y": 5106,
+        "w": 296,
+        "h": 90,
+        "says": "September 1804"
+      },
+      {
+        "x": 2056,
+        "y": 5304,
+        "w": 194,
+        "h": 88,
+        "says": "1804"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "hjnchknwqvmv",
+    "reveal": "kuowwrtdtdpm"
+  },
+  "clues": [
+    {
+      "text": "A long mountain chain crosses West Africa: the Mountains of Kong. They first appeared on a map in 1798 and do not exist.",
+      "x": 2100,
+      "y": 2223,
+      "source": "https://en.wikipedia.org/wiki/Mountains_of_Kong"
+    },
+    {
+      "text": "The mouth of the Niger is not known. The Lander brothers found it in 1830.",
+      "x": 2800,
+      "y": 2691,
+      "source": "https://en.wikipedia.org/wiki/Niger_River"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2010587000/",
+    "says": "Weimar : Geograph. Instituts, 1804."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}
