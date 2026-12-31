@@ -1,0 +1,11 @@
+.result { max-width: 720px; } .result header { position: relative; display: grid; gap: 12px; text-align: center; background: var(--paper); color: var(--ink); border-radius: 26px; padding: 22px 16px 18px; } .result header h1 { font-size: 1.7rem; } .result .points > b { font-size: 4.6rem; } .result .burst { left: 50%; top: 100px; } .result .burst i { animation-delay: 0.2s; }
+.fresh { background: var(--right); color: var(--on-right); padding: 4px 12px 5px; border-radius: 10px; }
+.result .standings li { color: var(--ink); background: var(--paper); min-height: 52px; } .result .standings .me { box-shadow: inset 0 0 0 3px var(--act); }
+.then { display: grid; gap: 4px; } .ten { display: grid; gap: 12px; } .ten ol { display: grid; gap: 8px; }
+.ten button { display: grid; grid-template-columns: 92px 1fr auto; gap: 14px; align-items: center; width: 100%; padding: 8px 14px 8px 8px; text-align: left; border-radius: 18px; background: var(--paper); color: var(--ink); }
+.thumb { display: block; width: 92px; height: 74px; border-radius: 12px; overflow: hidden; background: var(--row); } .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.what { display: grid; gap: 2px; line-height: 1.3; font-size: 0.95rem; } .when { color: var(--right); font-size: 1.15rem; } .what small { color: var(--soft); font-size: 0.88rem; }
+.got { font: 700 1.3rem/1 var(--font); font-variant-numeric: tabular-nums; } .got.win { background: var(--right); color: var(--on-right); border-radius: 10px; padding: 7px 9px; }
+.look { width: 100vw; height: 100svh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: var(--ground); color: var(--ink); } .look[open] { display: grid; grid-template-rows: minmax(0, 1fr) auto; } .look::backdrop { background: var(--ground); }
+.look .plate { border: 0; border-radius: 0; } .look .story { background: var(--paper); padding: 14px 16px max(18px, env(safe-area-inset-bottom)); max-height: 48svh; overflow-y: auto; } .look .head { display: flex; justify-content: space-between; align-items: center; } .look .head b { color: var(--right); font-size: 1.7rem; }
+@media (min-width: 900px) { .look[open] { grid-template: 1fr / minmax(0, 1fr) 420px; } .look .story { max-height: none; align-content: start; padding: 24px; } }

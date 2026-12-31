@@ -6,15 +6,16 @@ import { T } from '../text.ts';
 import { isYear, Keys, Typed } from '../ui/Keys.tsx';
 import { MapView, type MapHandle, type Mark, type Source } from '../ui/MapView.tsx';
 import { REVEAL, Ruler, pinOrder } from '../ui/Ruler.tsx';
+import { Leave } from '../home/Leave.tsx';
 import { Burst } from './Burst.tsx';
 import { Timer, useSeconds } from './Timer.tsx';
 import './round.css';
 
-interface Props { view: View; at: number; online: boolean; say: (s: Say) => void; source: (p: Picture) => Source }
+interface Props { view: View; at: number; online: boolean; say: (s: Say) => void; source: (p: Picture) => Source; onLeave?: () => void }
 const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 export const initials = (n: string) => [...n].slice(0, 2).join('');
 
-export function Round({ view, at, online, say, source }: Props) {
+export function Round({ view, at, online, say, source, onLeave }: Props) {
   const round = view.round!, a = view.answer, done = !!a, me = view.players.find((p) => p.id === view.you)!, host = view.players.find((p) => p.host)!, alone = view.players.length === 1;
   const [typed, setTyped] = useState(''), [full, setFull] = useState(false), map = useRef<MapHandle>(null), hears = useSound();
   const ends = useMemo(() => (round.left === null ? null : at + round.left), [round.n, view.phase, round.left === null]);
@@ -68,6 +69,7 @@ export function Round({ view, at, online, say, source }: Props) {
             <h2>{a.title}</h2>
             <ol className="clues">{a.clues.map((c, i) => <li key={i}><button type="button" aria-label={`${T.clue(i + 1)}: ${c.text}`} aria-pressed={shown === i} onClick={() => { if (shown === i) { map.current?.whole(); setShown(null); } else { map.current?.goTo({ x: c.x, y: c.y, label: '' }); setShown(i); } sound.key(); }}><i>{i + 1}</i><span>{c.text}</span></button></li>)}</ol>
             <p className="library"><a href={a.library} target="_blank" rel="noreferrer">{a.credit}</a></p>
+            {onLeave && <Leave onLeave={onLeave} />}
           </div>
         </div>
       )}

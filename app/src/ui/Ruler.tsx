@@ -29,7 +29,9 @@ export function Ruler({ first, last, guesses, play }: Props) {
   // Pins that would touch are stacked upwards.
   const lanes: number[] = [], order = [...near].sort((a, b) => a.at - b.at || Number(!!b.you) - Number(!!a.you));
   const placed = order.map((g) => { const at = x(g.at + 0.5); let lane = lanes.findIndex((e) => at - e > 40); if (lane < 0) lane = lanes.length; lanes[lane] = at; return { ...g, x: at, lane }; });
-  const rise = lanes.length * 40, base = rise + 44, H = base + 56;
+  // A tall stack of pins gets smaller ones, so that the scale stays on the screen.
+  const lift = Math.min(40, Math.max(23, 190 / lanes.length)), size = Math.min(30, lift - 2), small = size < 28;
+  const rise = lanes.length * lift, base = rise + 40, H = base + 56;
   const byFar = pinOrder(placed, first, last), wait = (g: (typeof placed)[number]) => REVEAL.pin(byFar.indexOf(g), byFar.length);
   const a = x(first), b = Math.max(x(last + 1), a + 6), mid = Math.min(w - 60, Math.max(60, (a + b) / 2));
   const say = `${formatWindow(first, last)} was right. ${near.map((g) => `${g.you ? 'You' : g.name}: ${formatYear(g.year)}, ${g.off ? `${g.off} ${g.off === 1 ? 'year' : 'years'} off` : 'exactly right'}`).join('. ')}.`;
@@ -49,12 +51,12 @@ export function Ruler({ first, last, guesses, play }: Props) {
           </g>
           <g className="say" style={{ animationDelay: `${REVEAL.window + 150}ms` }}><text className="windowText" x={mid} y={H - 1} textAnchor="middle">{formatWindow(first, last)}</text></g>
           {[...placed].sort((p, q) => Number(!!p.you) - Number(!!q.you) || q.lane - p.lane).map((g) => {
-            const top = rise - g.lane * 40 - 18, far = g.at !== g.year, dir = g.year < first ? -1 : 1;
+            const top = rise - g.lane * lift - 18, far = g.at !== g.year, dir = g.year < first ? -1 : 1;
             return (
               <g key={g.name} className={`pin ${g.you ? 'you' : 'them'}`} style={{ animationDelay: `${wait(g)}ms` }}>
                 <path className="stem" d={`M${g.x} ${top + 14}V${base}`} />
-                {g.you ? <circle cx={g.x} cy={top} r={17} /> : <rect x={g.x - 15} y={top - 14} width={30} height={28} fill={g.tint ?? 'var(--straw)'} />}
-                <text className="name" x={g.x} y={top + 5} textAnchor="middle">{g.you ? T.you : [...g.name].slice(0, 2).join('')}</text>
+                {g.you ? <circle cx={g.x} cy={top} r={Math.max(13, size / 2 + 2)} /> : <rect x={g.x - 15} y={top - (size - 2) / 2} width={30} height={size - 2} rx={small ? 4 : 6} fill={g.tint ?? 'var(--straw)'} />}
+                <text className="name" x={g.x} y={top + (small ? 4 : 5)} style={small ? { fontSize: 11 } : undefined} textAnchor="middle">{g.you ? T.you : [...g.name].slice(0, 2).join('')}</text>
                 {far && <path className="edge" strokeWidth={2} d={`M${g.x + dir * 20} ${top - 5}l${dir * 6} 5l${-dir * 6} 5`} />}
               </g>
             );

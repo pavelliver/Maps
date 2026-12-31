@@ -78,7 +78,7 @@
 .library a { display: inline-block; padding: 12px 0; }
 /* The result stays secret until the pins have landed. */
 .reveal .go, .reveal .others { animation: rise 240ms ease-out 2.85s both; }
-.standings, .story { animation: rise 300ms ease-out 2.95s both; }
+.reveal .standings, .reveal .story { animation: rise 300ms ease-out 2.95s both; }
 /* A tap brings everything to its final state. */
 .now .reveal *, .now .reveal { animation-duration: 1ms !important; animation-delay: 0ms !important; }
 .now .burst i { animation-duration: 900ms !important; }

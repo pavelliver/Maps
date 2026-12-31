@@ -26,7 +26,12 @@ test('a whole game for three', () => {
     say(1, { t: 'next', round: n }, now); assert.equal(r.phase, 'reveal', 'only the host goes on'); say(0, { t: 'next', round: n }, now); say(0, { t: 'next', round: n }, now);
   }
   const v = view(r, ids[2], now, atlas); assert.equal(v.phase, 'end'); assert.deepEqual(v.players.map((p) => [p.total, p.place]), [[-200, 1], [70, 2], [1000, 3]]); assert.equal(v.game!.length, 10);
-  say(0, { t: 'again' }, now); assert.equal(r.phase, 'round'); assert.deepEqual(r.players.map((p) => p.total), [0, 0, 0]);
+  say(1, { t: 'again' }, now); assert.equal(r.phase, 'end'); say(0, { t: 'again' }, now); assert.equal(r.phase, 'lobby'); assert.deepEqual(r.players.map((p) => p.total), [0, 0, 0]);
+  const first = [...r.maps]; assert.ok('id' in hello(r, { t: 'hello', name: 'Dan', secret: secret('Dan') }, 'p7'), 'others may join for the rematch'); say(0, { t: 'start' }, now); assert.equal(r.phase, 'round'); assert.ok(!r.maps.some((k) => first.includes(k)), 'a rematch brings new maps');
+});
+test('a room needs two players; alone, the next game starts at once', () => {
+  const { r, say } = setup(['Ana']); say(0, { t: 'start' }); assert.equal(r.phase, 'lobby');
+  const a = setup(['Ana'], true); a.say(0, { t: 'start' }); assert.equal(a.r.phase, 'round'); a.r.phase = 'end'; a.say(0, { t: 'again' }); assert.equal(a.r.phase, 'round');
 });
 test('a tie goes to more exact answers, otherwise the place is shared', () => {
   const { r, ids } = setup(['Ana', 'Ben', 'Cleo']); r.players[0].total = r.players[1].total = r.players[2].total = 5; r.players[1].exact = 1;

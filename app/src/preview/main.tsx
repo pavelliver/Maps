@@ -18,7 +18,7 @@ function Preview({ maps }: { maps: GameMap[] }) {
     <main className="gate">
       <h1>{view.phase === 'end' ? `You came ${['first', 'second', 'third', 'fourth'][me.place - 1]}` : 'Year of the Map'}</h1>
       {view.phase === 'end' ? <p className="sum">{writePoints(me.total)}</p> : <p>See an old map. Type the year it was made. Every year off is a point, and the lowest total wins.</p>}
-      <button type="button" className="btn main" onClick={() => { wakeSound(); sound.sent(); link.say({ t: view.phase === 'end' ? 'again' : 'start' }); }}>{view.phase === 'end' ? 'Play again' : 'Play'}</button>
+      <button type="button" className="btn main" onClick={() => { wakeSound(); sound.sent(); if (view.phase === 'end') link.say({ t: 'again' }); link.say({ t: 'start' }); }}>{view.phase === 'end' ? 'Play again' : 'Play'}</button>
       <p className="fine">Preview with sound. Ana, Ben and Cleo are played by the computer.</p>
     </main>
   );

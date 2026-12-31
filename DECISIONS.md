@@ -279,3 +279,18 @@ The guide has no entry on countdowns; that part is my own design.
 | The map takes 59 to 61% of the height on phones, 70% on a tablet held upright | The brief asks for at least 55% |
 
 **Measured** in Chromium: two rounds each on 360 x 740, 390 x 844, 820 x 1180, 1440 x 900, a 1024 x 600 laptop and a phone on its side, no console errors. With the processor slowed down four times: playable after 0.7 s on simulated 4G, first map sharp after 0.4 s, 60 frames per second while dragging. No accessibility problems found by axe in the light and dark versions. Not yet tested: real phones, Safari, Firefox.
+
+## Tasks 5 and 6. A whole game alone and together (31 December 2026)
+
+| Choice | Why |
+|---|---|
+| "Play alone" starts at once; the clock switch stands beside it | One tap to the first map |
+| The example of the scoring stands on the home screen until there is a best game; then the ten blocks of that game take its place | Newcomers need the rule, others want their record |
+| The picture on the home screen is a relief map of India from 1922 that was rejected for the game | It gives no answer away |
+| A room lives at a short address, such as `/ABCD`; a reload returns to the same seat | The link, the QR code and the browser's reload all lead to the same place |
+| A rematch goes back to the waiting room | Others can join between games |
+| A room needs two players to start | Alone there is a better way in |
+| Whoever leaves is asked once more, in the same spot | No accidental exit in the middle of a game |
+| Only games alone count for the best total | In a room the others matter |
+
+**Proof.** `tests/browser/games.ts` plays whole games in real browser windows against the real server: alone (with a reload in round 4 and an unfinished game that goes on after closing the page) and in rooms of 2, 5 and 8, with one phone on a very slow line, a reload in round 3, a lost connection in round 5 and a host who leaves in round 7. All phones end with the same standings. The whole game can be played with the keyboard only; axe finds no problems on any screen, light or dark.

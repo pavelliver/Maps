@@ -47,8 +47,9 @@ export function apply(r: Room, id: string, say: Say, now: number, atlas: Atlas, 
   const host = r.host === id, round = r.rounds.at(-1);
   switch (say.t) {
     case 'limit': if (host && r.phase === 'lobby' && LIMITS.includes(say.limit)) r.limit = say.limit; break;
-    case 'start': if (host && r.phase === 'lobby') begin(r, now, atlas, random); break;
-    case 'again': if (host && r.phase === 'end') begin(r, now, atlas, random); break;
+    case 'start': if (host && r.phase === 'lobby' && (r.alone || r.players.filter((x) => x.here).length > 1)) begin(r, now, atlas, random); break;
+    // A rematch goes through the waiting room, so that others can still join. Alone it starts at once.
+    case 'again': if (host && r.phase === 'end') { if (r.alone) begin(r, now, atlas, random); else { r.phase = 'lobby'; r.rounds = []; for (const x of r.players) { x.total = 0; x.exact = 0; } } } break;
     case 'guess':
       if (r.phase !== 'round' || !round || say.round !== r.rounds.length || id in round.guesses || !Number.isInteger(say.year)) break;
       if (say.year < -499 || say.year > new Date(now).getUTCFullYear() || (round.endsAt !== null && now > round.endsAt + LATE)) break;

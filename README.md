@@ -15,6 +15,7 @@ Needs Node 22.18 or newer.
 | `npm run sources` | writes `SOURCES.md` from the records |
 | `npm test` | rules, map selection, records and scans |
 | `npm run test:server` | whole games against the real server, and the search for leaked answers |
+| `node tests/browser/games.ts` | whole games in browser windows, alone and with 2, 5 and 8 phones (needs Playwright) |
 | `npm run typecheck` | checks the types |
 
 The build stops with a list of problems if a map lacks a catalogue date, a rights statement, clues with sources, or an allowed licence.

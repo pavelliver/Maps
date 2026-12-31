@@ -8,8 +8,8 @@ import type { Hear, Say, View } from '../../rules/protocol.ts';
 export async function startServer(): Promise<{ url: string; stop: () => void }> {
   if (!existsSync('dist/site/index.html')) { mkdirSync('dist/site', { recursive: true }); writeFileSync('dist/site/index.html', '<!doctype html><title>test</title>'); }
   if (!existsSync('dist/site/m')) cpSync('out/maps', 'dist/site/m', { recursive: true, filter: (f) => !f.endsWith('.done') });
-  const port = await new Promise<number>((ok) => { const s = createServer().listen(0, () => { const p = (s.address() as { port: number }).port; s.close(() => ok(p)); }); });
-  const p: ChildProcess = spawn('node_modules/.bin/wrangler', ['dev', '--local', '--port', String(port), '--ip', '127.0.0.1', '--persist-to', `.cache/server-${port}`, '--log-level', 'error', '--show-interactive-dev-session=false'], { stdio: ['ignore', 'pipe', 'pipe'], env: { ...process.env, WRANGLER_SEND_METRICS: 'false', CI: '1' }, detached: true });
+  const free = () => new Promise<number>((ok) => { const s = createServer().listen(0, () => { const p = (s.address() as { port: number }).port; s.close(() => ok(p)); }); }), port = await free(), inspect = await free();
+  const p: ChildProcess = spawn('node_modules/.bin/wrangler', ['dev', '--local', '--port', String(port), '--ip', '127.0.0.1', '--inspector-port', String(inspect), '--persist-to', `.cache/server-${port}`, '--log-level', 'error', '--show-interactive-dev-session=false'], { stdio: ['ignore', 'pipe', 'pipe'], env: { ...process.env, WRANGLER_SEND_METRICS: 'false', CI: '1' }, detached: true });
   let log = ''; p.stdout!.on('data', (d) => (log += d)); p.stderr!.on('data', (d) => (log += d));
   const url = `http://127.0.0.1:${port}`, until = Date.now() + 40_000;
   for (;;) { try { if ((await fetch(url)).ok) break; } catch { /* not yet */ } if (Date.now() > until || p.exitCode !== null) throw new Error(`the server did not start: ${log.slice(-800)}`); await new Promise((r) => setTimeout(r, 150)); }
