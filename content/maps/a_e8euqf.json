@@ -1,0 +1,64 @@
+{
+  "id": "a_e8euqf",
+  "kind": "antique",
+  "part": "central-south-asia",
+  "region": "central-asia",
+  "title": "Afghanistan between the British and Russian empires, by G.W. & C.B. Colton",
+  "firstYear": 1885,
+  "lastYear": 1885,
+  "difficulty": 1,
+  "maker": {
+    "name": "G.W. & C.B. Colton & Co.",
+    "died": null,
+    "from": "North America"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7210:g7210:ct001160/full/!9000,9000/0/default.jpg",
+    "sha256": "66e2a0703affdbba5479f92b1bea13082037be3c4dd9138aae0f55c9b61c42fe",
+    "width": 9000,
+    "height": 5986,
+    "crop": {
+      "x": 180,
+      "y": 260,
+      "w": 8650,
+      "h": 5328
+    },
+    "patches": [],
+    "searched": "Whole sheet by text recognition before and after covering; title, imprint, margins, notes and stamps by eye"
+  },
+  "files": {
+    "map": "mfjudtzyqjqf",
+    "reveal": "tsfidcggbmwa"
+  },
+  "clues": [
+    {
+      "text": "The district of Penjdeh is marked as disputed. Russian and Afghan troops fought there in 1885.",
+      "x": 4853,
+      "y": 2668,
+      "source": "https://en.wikipedia.org/wiki/Panjdeh_incident"
+    },
+    {
+      "text": "Merv lies on the Russian side. Russia occupied it in 1884.",
+      "x": 4790,
+      "y": 2420,
+      "source": "https://en.wikipedia.org/wiki/Merv"
+    },
+    {
+      "text": "Cyprus is outlined in British red. Britain took over its administration in 1878.",
+      "x": 940,
+      "y": 2230,
+      "source": "https://en.wikipedia.org/wiki/Cyprus_Convention"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2004629038/",
+    "says": "New York : G.W. & C.B. Colton & Co., 1885."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

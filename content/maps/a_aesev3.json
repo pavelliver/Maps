@@ -1,0 +1,81 @@
+{
+  "id": "a_aesev3",
+  "kind": "antique",
+  "part": "east-southeast-asia",
+  "region": "japan",
+  "title": "Japan, by Nagakubo Sekisui",
+  "firstYear": 1779,
+  "lastYear": 1780,
+  "difficulty": 3,
+  "maker": {
+    "name": "Nagakubo Sekisui",
+    "died": 1801,
+    "from": "Japan"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7961:g7961p:ct005506/full/!9000,9000/0/default.jpg",
+    "sha256": "a1314714ea5e8bb878e5678e59769dcd4e45d88014d257bc36eeef71ccb0748a",
+    "width": 9000,
+    "height": 5566,
+    "patches": [
+      {
+        "x": 238,
+        "y": 4752,
+        "w": 56,
+        "h": 262,
+        "says": "安永八年己亥春 (An'ei 8, 1779)"
+      },
+      {
+        "x": 7682,
+        "y": 3492,
+        "w": 72,
+        "h": 325,
+        "says": "安永乙未三月 (preface, An'ei 4, 1775)"
+      },
+      {
+        "x": 8660,
+        "y": 5240,
+        "w": 85,
+        "h": 56,
+        "says": "pencilled 1779"
+      },
+      {
+        "x": 8716,
+        "y": 354,
+        "w": 84,
+        "h": 32,
+        "says": "library stamp 1909"
+      }
+    ],
+    "searched": "Whole sheet by text recognition before and after covering; title, imprint, margins, notes and stamps by eye"
+  },
+  "files": {
+    "map": "cfdcbxxxiuug",
+    "reveal": "spaecjftzsbf"
+  },
+  "clues": [
+    {
+      "text": "Numbered lines of latitude cross the country. This is the earliest printed map of Japan that has them.",
+      "x": 6950,
+      "y": 1020,
+      "source": "https://ica-proc.copernicus.org/articles/2/135/2019/"
+    },
+    {
+      "text": "A reader added notes in Dutch. From 1641 to 1858 the Dutch were the only Europeans with a trading post in Japan.",
+      "x": 6500,
+      "y": 4940,
+      "source": "https://en.wikipedia.org/wiki/Dejima"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/77694708/",
+    "says": "Naniwa : Asano Yahē, Anʼei 8 i.e. [1779] The printed date is 1779; the mapmaker's papers put the publication in the following year (https://ica-proc.copernicus.org/articles/2/135/2019/), so both years count."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

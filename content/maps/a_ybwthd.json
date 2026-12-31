@@ -1,0 +1,66 @@
+{
+  "id": "a_ybwthd",
+  "kind": "antique",
+  "part": "europe",
+  "region": "ukraine",
+  "title": "Ukraine with south at the top, by Guillaume de Beauplan",
+  "firstYear": 1648,
+  "lastYear": 1648,
+  "difficulty": 3,
+  "maker": {
+    "name": "Guillaume Le Vasseur de Beauplan",
+    "died": null,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7100:g7100:ct000383/full/full/0/default.jpg",
+    "sha256": "b12a0f6db83509cc40e7e76e007c739e7b684d07d5b80dda24881b2546fe5105",
+    "width": 6688,
+    "height": 5202,
+    "crop": {
+      "x": 0,
+      "y": 0,
+      "w": 6688,
+      "h": 5085
+    },
+    "patches": [
+      {
+        "x": 922,
+        "y": 4906,
+        "w": 104,
+        "h": 40,
+        "says": "Gedani 1648"
+      }
+    ],
+    "searched": "Whole sheet by text recognition before and after covering; title, imprint, margins, notes and stamps by eye"
+  },
+  "files": {
+    "map": "wzjufwnqxaqx",
+    "reveal": "uepzdibjtbvj"
+  },
+  "clues": [
+    {
+      "text": "The fort of Kudak guards the Dnieper. It was built in 1635.",
+      "x": 1680,
+      "y": 1605,
+      "source": "https://en.wikipedia.org/wiki/Kodak_Fortress"
+    },
+    {
+      "text": "The Polish eagle crowns the title: Kyiv still belongs to Poland. The Cossacks turned to Moscow in 1654.",
+      "x": 5440,
+      "y": 4060,
+      "source": "https://en.wikipedia.org/wiki/Pereiaslav_Agreement"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/80692351/",
+    "says": "[Gedanum] : Beauplan, [1648]"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "Absent any such restrictions, these materials are free to use and reuse.",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

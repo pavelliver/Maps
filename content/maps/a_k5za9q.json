@@ -1,0 +1,66 @@
+{
+  "id": "a_k5za9q",
+  "kind": "antique",
+  "part": "africa",
+  "region": "africa",
+  "title": "Africa in Ottoman Turkish, printed by the newspaper Hawadith",
+  "firstYear": 1848,
+  "lastYear": 1849,
+  "difficulty": 2,
+  "maker": {
+    "name": "Press of the newspaper Hawadith",
+    "died": null,
+    "from": "Ottoman world"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8200:g8200:ct012153/full/full/0/default.jpg",
+    "sha256": "5fb48ffd730d78e3ec3e982e2d1aa5136fc7c7c56f210a39305d7b17ddec17f0",
+    "width": 8828,
+    "height": 7180,
+    "crop": {
+      "x": 480,
+      "y": 520,
+      "w": 7690,
+      "h": 6120
+    },
+    "patches": [
+      {
+        "x": 7060,
+        "y": 1925,
+        "w": 190,
+        "h": 78,
+        "says": "١٢٦٥ (year 1265 of the Islamic calendar)"
+      }
+    ],
+    "searched": "Whole sheet by text recognition before and after covering; title, imprint, margins, notes and stamps by eye"
+  },
+  "files": {
+    "map": "usuekmkjzzmm",
+    "reveal": "qwxwfxbazgqh"
+  },
+  "clues": [
+    {
+      "text": "Algeria has its own border and colour. France invaded it in 1830.",
+      "x": 3180,
+      "y": 1130,
+      "source": "https://en.wikipedia.org/wiki/French_conquest_of_Algeria"
+    },
+    {
+      "text": "The middle of Africa is marked as unknown land. Europeans reached Lake Tanganyika in 1858.",
+      "x": 4800,
+      "y": 3650,
+      "source": "https://en.wikipedia.org/wiki/John_Hanning_Speke"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2008624880/",
+    "says": "[Bayrūt, Lebanon?] : Maṭbaʻat Jarīdat al-Ḥawādith, 1265 [i.e. 1848 or 1849]"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

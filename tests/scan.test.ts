@@ -5,7 +5,7 @@ import { join } from 'node:path';
 import { test } from 'node:test';
 import sharp from 'sharp';
 import type { MapRecord } from '../workshop/lib/records.ts';
-import { cutScan } from '../workshop/lib/scan.ts';
+import { coveredScan, cutScan } from '../workshop/lib/scan.ts';
 import { fetchSources } from '../workshop/lib/sources.ts';
 
 test('a printed year is covered in every zoom level, kept apart for the reveal, and no metadata is written', async () => {
@@ -27,4 +27,19 @@ test('a printed year is covered in every zoom level, kept apart for the reveal, 
   assert.ok(t.channels[0].mean > 215, 'the black block still shows');
   const under = await sharp(join(dir, 'out', 'qwerty-0.webp')).stats();
   assert.ok(under.channels[0].mean < 60, 'the reveal does not show the original');
+});
+
+test('outside the covers the picture stays exactly as it was', async () => {
+  const dir = mkdtempSync(join(tmpdir(), 'scan-')), input = join(dir, 'in.png'), w = 4100, h = 300;
+  const px = Buffer.alloc(w * h * 3); for (let i = 0; i < px.length; i++) px[i] = (i * 7 + (i >> 9)) % 256;
+  await sharp(px, { raw: { width: w, height: h, channels: 3 } }).png().toFile(input);
+  const patch = { x: 1000, y: 100, w: 200, h: 60, says: 'x' }, m = { id: 'a_test2', files: {}, scan: { patches: [patch] } } as unknown as MapRecord;
+  const { data } = await coveredScan(m, input);
+  assert.equal(data.length, px.length);
+  let changed = 0, wrong = 0;
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    const i = (y * w + x) * 3, same = data[i] === px[i] && data[i + 1] === px[i + 1] && data[i + 2] === px[i + 2], under = x >= 1000 && x < 1200 && y >= 100 && y < 160;
+    if (under && !same) changed++; if (!under && !same) wrong++;
+  }
+  assert.equal(wrong, 0); assert.ok(changed > 11_500);
 });

@@ -211,4 +211,29 @@ The playable round shown after Task 4 runs without the room server, so its page 
 | Sharp enough | Seven of seven scans checked are 5,999 to 19,819 pixels wide or high |
 | Before 1500 there are almost no real maps | The quotas ask for 267 maps before 1500. Pages of old history atlases could stand in, but mostly show Europe, carry printed years in many places, and the one checked on Commons is only 960 pixels wide |
 
-**Open:** what happens to the 267 places before 1500. The quotas are rewritten once that is answered.
+**Open:** whether pages from old history atlases are added for the time before 1500. You have been asked; until you answer, the game uses real old maps from 1500 to 1930 only, which are needed in both cases. `quotas.json` spreads the 1,000 maps over five spans from 1500 to 1930 and is provisional.
+
+## Task 2. The first 30 maps and the look (31 December 2026)
+
+| Choice | Why |
+|---|---|
+| A map enters only if the library gives its date without a question mark, or a short range | Blaeu's Africa ("1657?") and Arrowsmith's Pacific ("1798?") were left out for this reason |
+| The sheet itself can overrule the catalogue | Gerritsz's Russia is catalogued as 1614 but names a later printer. Reasons for every rejected map are in `content/rejected.json` |
+| Two years count where the evidence allows two | Nagakubo's Japan is dated 1779, but the maker's papers put its publication in the next year. The Kaiser map is catalogued under 1917 and printed in January 1918 |
+| **Every year that dates the sheet, and any year up to ten years before it, is covered or cropped off** | Your instruction: if the date appears, crop it or hide it. 55 covers on 24 maps, 14 maps cropped. Found in Roman, Chinese, Japanese, Arabic and Armenian figures, in tiny copyright lines, on library stamps and in librarians' pencil |
+| Older years in explorers' notes stay | "Marquette and Jolliet 1673" on a map of 1688 is a fair clue |
+| Clues are tied to a spot and to a page that was read | 72 clues. Each spot was looked at in close-up |
+| Scans are reduced to 7,000 pixels and WebP quality 50 | Lettering stays sharp. 4 MB per map, so about 4 GB for 1,000 maps; the free storage holds 10 GB |
+| The six map tints now mark the players | They were meant for drawn states. Vermilion and Verdigris keep their single meaning |
+| No BCE switch for now | All maps date from 1500 to 1930. The rules still handle BCE |
+
+**How printed years are found.** Text recognition over the whole sheet, then the title, imprint, margins, notes and stamps by eye, then covering, then a second recognition at double size, then every cover by eye. The last look caught five covers that still showed a digit.
+
+**A mistake worth remembering.** The first build produced garbled pictures and passed its tests, because the test only measured brightness. There is now a test that compares every pixel outside the covers with the original.
+
+**Known limits**
+- The second, independent check of dates and clues belongs to Task 7 and has not been done for these 30.
+- Most clues rest on Wikipedia pages. For the clue text that is enough; the answer itself always comes from the library.
+- 21 of the 30 makers are European. The goal for later batches is a larger share from Asia, Africa and the Ottoman and Persian world.
+- All 30 scans come from one library. Others follow, so that the mix does not depend on a single collection.
+- The scans are fetched from the library's image service. If it ever delivers a different file, the build stops and the map has to be looked at again.

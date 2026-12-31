@@ -8,11 +8,27 @@
   "scripts": {
     "maps": "node workshop/build.ts",
     "test": "node --test \"tests/**/*.test.ts\"",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "sheet": "node workshop/sheet.ts dist/sheet-data && vite build && cp -r dist/sheet-data/. dist/sheet/ && mv dist/sheet/sheet.html dist/sheet/index.html",
+    "sources": "node workshop/sources-md.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
+    "@types/openseadragon": "^5.0.2",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
     "sharp": "^0.35.6",
-    "typescript": "^7.1.2"
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  },
+  "dependencies": {
+    "@fontsource/barlow": "^6.0.2",
+    "@fontsource/barlow-condensed": "^6.0.2",
+    "@fontsource/spectral": "^6.0.2",
+    "openseadragon": "^6.1.1",
+    "qrcode-generator": "^2.0.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   }
 }

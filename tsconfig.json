@@ -1,8 +1,31 @@
 {
   "compilerOptions": {
-    "target": "ES2024", "module": "NodeNext", "moduleResolution": "NodeNext", "lib": ["ES2024", "DOM"],
-    "strict": true, "noUncheckedIndexedAccess": false, "noUnusedLocals": true, "noEmit": true,
-    "allowImportingTsExtensions": true, "erasableSyntaxOnly": true, "resolveJsonModule": true, "skipLibCheck": true, "types": ["node"]
+    "target": "ES2024",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "lib": [
+      "ES2024",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "strict": true,
+    "noUncheckedIndexedAccess": false,
+    "noUnusedLocals": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "erasableSyntaxOnly": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "types": [
+      "node",
+      "vite/client"
+    ],
+    "jsx": "react-jsx"
   },
-  "include": ["rules", "workshop", "tests"]
+  "include": [
+    "rules",
+    "workshop",
+    "tests",
+    "app/src"
+  ]
 }

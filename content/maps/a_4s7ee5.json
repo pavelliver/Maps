@@ -1,0 +1,87 @@
+{
+  "id": "a_4s7ee5",
+  "kind": "antique",
+  "part": "world",
+  "region": "world",
+  "title": "The western half of a Chinese world map, by Matteo Ricci",
+  "firstYear": 1602,
+  "lastYear": 1602,
+  "difficulty": 3,
+  "maker": {
+    "name": "Matteo Ricci, with Chinese scholars and printers",
+    "died": 1610,
+    "from": "China"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ex000006Za/full/!9000,9000/0/default.jpg",
+    "sha256": "6024b355d5f411637362749c76101ff8b7a10f96f12478d122e2a85caf9c006c",
+    "width": 9000,
+    "height": 8150,
+    "patches": [
+      {
+        "x": 872,
+        "y": 5455,
+        "w": 92,
+        "h": 428,
+        "says": "萬曆壬寅孟秋日 (Wanli, ren-yin: 1602)"
+      },
+      {
+        "x": 7950,
+        "y": 5198,
+        "w": 56,
+        "h": 215,
+        "says": "萬曆壬寅孟秋 (1602, signature of the preface)"
+      },
+      {
+        "x": 8548,
+        "y": 5686,
+        "w": 50,
+        "h": 68,
+        "says": "辛丑 (1601)"
+      },
+      {
+        "x": 8586,
+        "y": 6260,
+        "w": 52,
+        "h": 64,
+        "says": "庚子 (1600)"
+      }
+    ],
+    "searched": "Whole sheet by text recognition before and after covering; title, imprint, margins, notes and stamps by eye"
+  },
+  "files": {
+    "map": "tapfgmmkaujg",
+    "reveal": "gbbwmijgyuub"
+  },
+  "clues": [
+    {
+      "text": "European geography in Chinese characters: the work of the Jesuit Matteo Ricci, who lived in China from 1582 to 1610.",
+      "x": 4770,
+      "y": 1590,
+      "source": "https://en.wikipedia.org/wiki/Matteo_Ricci"
+    },
+    {
+      "text": "The sea is named after the Great Ming, the dynasty that ruled China until 1644.",
+      "x": 7530,
+      "y": 2990,
+      "source": "https://en.wikipedia.org/wiki/Ming_dynasty"
+    },
+    {
+      "text": "A huge southern continent fills the bottom of the map. James Cook's voyages ended that idea in the 1770s.",
+      "x": 3900,
+      "y": 7300,
+      "source": "https://en.wikipedia.org/wiki/Terra_Australis"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2010585650/",
+    "says": "[Beijing, China : Matteo Ricci], 1602."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

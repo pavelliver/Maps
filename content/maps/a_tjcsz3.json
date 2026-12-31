@@ -1,0 +1,72 @@
+{
+  "id": "a_tjcsz3",
+  "kind": "antique",
+  "part": "world",
+  "region": "world",
+  "title": "What Germany was said to want, a map by the National Security League",
+  "firstYear": 1917,
+  "lastYear": 1918,
+  "difficulty": 1,
+  "maker": {
+    "name": "National Security League",
+    "died": null,
+    "from": "North America"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3201:g3201s:ct001936/full/full/0/default.jpg",
+    "sha256": "ae8a6445b9c8ff17fb620f87515058275d2e3832fd7f1e511b32985c2f774e9d",
+    "width": 6439,
+    "height": 5696,
+    "crop": {
+      "x": 240,
+      "y": 490,
+      "w": 5992,
+      "h": 3665
+    },
+    "patches": [
+      {
+        "x": 5000,
+        "y": 3928,
+        "w": 295,
+        "h": 62,
+        "says": "library stamp 1929"
+      }
+    ],
+    "searched": "Whole sheet by text recognition before and after covering; title, imprint, margins, notes and stamps by eye"
+  },
+  "files": {
+    "map": "ufzzqwagackq",
+    "reveal": "tvqrgpbiveah"
+  },
+  "clues": [
+    {
+      "text": "The Russian capital is called Petrograd, its name from 1914 to 1924.",
+      "x": 3200,
+      "y": 1378,
+      "source": "https://en.wikipedia.org/wiki/Saint_Petersburg"
+    },
+    {
+      "text": "South Africa is a union, formed in 1910.",
+      "x": 3080,
+      "y": 3700,
+      "source": "https://en.wikipedia.org/wiki/Union_of_South_Africa"
+    },
+    {
+      "text": "An American appeal against Germany in the middle of a war. The United States joined the First World War in April 1917.",
+      "x": 5050,
+      "y": 1030,
+      "source": "https://en.wikipedia.org/wiki/American_entry_into_World_War_I"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2013593059/",
+    "says": "[Madison, Wisconsin] : Supplement to the Madison Democrat, Sunday, January 20, 1918. Catalogued under 1917; the sheet itself is dated January 1918, so both years count."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

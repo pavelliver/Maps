@@ -1,0 +1,58 @@
+{
+  "id": "a_55xabd",
+  "kind": "antique",
+  "part": "east-southeast-asia",
+  "region": "mainland-southeast-asia",
+  "title": "Siam, Tonkin, Pegu and Ava, by Jacques-Nicolas Bellin",
+  "firstYear": 1764,
+  "lastYear": 1764,
+  "difficulty": 3,
+  "maker": {
+    "name": "Jacques-Nicolas Bellin",
+    "died": 1772,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8025:g8025:ct002397/full/full/0/default.jpg",
+    "sha256": "734e2dca8800eb2f07e9e4a525297adfec7de1047e2d7cdefcbeb7cb4bcb8c76",
+    "width": 7114,
+    "height": 5002,
+    "crop": {
+      "x": 1400,
+      "y": 215,
+      "w": 4270,
+      "h": 4310
+    },
+    "patches": [],
+    "searched": "Whole sheet by text recognition before and after covering; title, imprint, margins, notes and stamps by eye"
+  },
+  "files": {
+    "map": "hmtravsbjywk",
+    "reveal": "treyysbbdywi"
+  },
+  "clues": [
+    {
+      "text": "Siam names both the kingdom and its capital, Ayutthaya. The Burmese destroyed that city in 1767.",
+      "x": 3480,
+      "y": 2240,
+      "source": "https://en.wikipedia.org/wiki/Ayutthaya_Kingdom"
+    },
+    {
+      "text": "Pegu is a kingdom. It revived in 1740 and was conquered in 1757; the news had not reached the mapmaker.",
+      "x": 2640,
+      "y": 1500,
+      "source": "https://en.wikipedia.org/wiki/Restored_Hanthawaddy_Kingdom"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2008621653/",
+    "says": "[Paris : Bellin, 1764]"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "Absent any such restrictions, these materials are free to use and reuse.",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

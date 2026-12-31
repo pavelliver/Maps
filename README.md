@@ -8,13 +8,14 @@ Needs Node 22.18 or newer.
 | Command | What it does |
 |---|---|
 | `npm ci` | installs the tools |
-| `npm run maps` | downloads the sources (about 60 MB, checksums verified), builds every finished map, checks every record, writes `out/report.md` |
-| `npm run maps -- --samples` | also draws one trial map per region into `out/samples.png` |
+| `npm run maps` | fetches the scans, covers printed years, cuts zoom levels, checks every record, writes `out/report.md` |
+| `npm run sheet` | builds the contact sheet with a playable round into `dist/sheet` |
+| `npm run sources` | writes `SOURCES.md` from the records |
 | `npm test` | runs all tests |
 | `npm run typecheck` | checks the types |
 
-The build stops with a list of problems if a map lacks evidence, sources, clues or an allowed licence, or shows a known place under the wrong state.
+The build stops with a list of problems if a map lacks a catalogue date, a rights statement, clues with sources, or an allowed licence.
 
-- `content/` holds everything decided by hand: regions, quotas, map records, events, repairs, known places.
-- `workshop/` turns sources into maps. `rules/` is shared with the game.
+- `content/` holds everything decided by hand: map records, quotas, rejected maps. It contains the answers.
+- `workshop/` turns scans into maps. `rules/` holds years and points. `app/` is what players see.
 - `.cache/` and `out/` can be deleted at any time; they are rebuilt.

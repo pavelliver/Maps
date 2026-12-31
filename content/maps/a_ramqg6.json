@@ -1,0 +1,64 @@
+{
+  "id": "a_ramqg6",
+  "kind": "antique",
+  "part": "middle-east",
+  "region": "middle-east",
+  "title": "Turkey, Arabia and Persia, by John Senex after Guillaume Delisle",
+  "firstYear": 1721,
+  "lastYear": 1721,
+  "difficulty": 3,
+  "maker": {
+    "name": "John Senex, after Guillaume Delisle",
+    "died": 1740,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7420:g7420:ct000169/full/full/0/default.jpg",
+    "sha256": "feb7e5a1759ffa1f06cb28c6c04281c39af57c2a48a168e4cf5ad02b8416fc00",
+    "width": 7024,
+    "height": 5920,
+    "crop": {
+      "x": 130,
+      "y": 120,
+      "w": 6770,
+      "h": 5550
+    },
+    "patches": [],
+    "searched": "Whole sheet by text recognition before and after covering; title, imprint, margins, notes and stamps by eye"
+  },
+  "files": {
+    "map": "srjcxqnmtwsu",
+    "reveal": "qzesmjsgwrgr"
+  },
+  "clues": [
+    {
+      "text": "The Caspian Sea still has a guessed outline. The first survey reached Western maps in 1721.",
+      "x": 5000,
+      "y": 1350,
+      "source": "https://eurasia.omeka.fas.harvard.edu/items/show/319"
+    },
+    {
+      "text": "Russia is called Muscovy. It became the Russian Empire in 1721.",
+      "x": 3850,
+      "y": 470,
+      "source": "https://en.wikipedia.org/wiki/Russian_Empire"
+    },
+    {
+      "text": "Persia stretches from the Caucasus to Kandahar. The Safavid capital fell to the Afghans in 1722.",
+      "x": 5450,
+      "y": 2480,
+      "source": "https://en.wikipedia.org/wiki/Safavid_Iran"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/98687118/",
+    "says": "[London : D. Browne, 1721]"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "Absent any such restrictions, these materials are free to use and reuse.",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

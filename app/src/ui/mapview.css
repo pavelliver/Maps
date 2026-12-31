@@ -1,0 +1,6 @@
+.mapview, .mapview .scan { position: absolute; inset: 0; }
+.mapview .scan { touch-action: none; }
+.zoom { position: absolute; right: 8px; bottom: 8px; display: flex; gap: 6px; }
+.zoom button { width: 44px; height: 44px; background: var(--paper); box-shadow: inset 0 0 0 1.5px var(--ink); display: grid; place-items: center; }
+.zoom svg { width: 20px; height: 20px; stroke: currentColor; stroke-width: 2; fill: none; }
+.mark { width: 30px; height: 30px; border-radius: 50%; background: var(--paper); color: var(--ink); border: 2px solid var(--ink); font: 600 17px/26px var(--condensed); text-align: center; pointer-events: none; }

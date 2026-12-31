@@ -1,0 +1,121 @@
+{
+  "id": "a_9qe2fe",
+  "kind": "antique",
+  "part": "americas",
+  "region": "united-states",
+  "title": "The United States with its newly acquired territory",
+  "firstYear": 1901,
+  "lastYear": 1901,
+  "difficulty": 1,
+  "maker": {
+    "name": "National Publishing Company, Boston",
+    "died": null,
+    "from": "North America"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3700:g3700:ct001444/full/!9000,9000/0/default.jpg",
+    "sha256": "a0394b5d24fc8b60916ad1cf0eb6d64829f779fcacb2e36689ca5628019cf24d",
+    "width": 9000,
+    "height": 5988,
+    "crop": {
+      "x": 150,
+      "y": 90,
+      "w": 8685,
+      "h": 5798
+    },
+    "patches": [
+      {
+        "x": 390,
+        "y": 152,
+        "w": 90,
+        "h": 38,
+        "says": "pencilled 1901"
+      },
+      {
+        "x": 7150,
+        "y": 114,
+        "w": 85,
+        "h": 38,
+        "says": "pencilled 1901"
+      },
+      {
+        "x": 8008,
+        "y": 5724,
+        "w": 66,
+        "h": 30,
+        "says": "Copyright, 1901"
+      },
+      {
+        "x": 7768,
+        "y": 4007,
+        "w": 42,
+        "h": 24,
+        "says": "in 1900"
+      },
+      {
+        "x": 8398,
+        "y": 2609,
+        "w": 28,
+        "h": 15,
+        "says": "census 1900"
+      },
+      {
+        "x": 8678,
+        "y": 2609,
+        "w": 28,
+        "h": 15,
+        "says": "census 1900"
+      },
+      {
+        "x": 3392,
+        "y": 5597,
+        "w": 40,
+        "h": 16,
+        "says": "treaty of 1899"
+      },
+      {
+        "x": 7845,
+        "y": 4705,
+        "w": 284,
+        "h": 52,
+        "says": "1790 to 1900 on the chart"
+      }
+    ],
+    "searched": "Whole sheet by text recognition before and after covering; title, imprint, margins, notes and stamps by eye"
+  },
+  "files": {
+    "map": "zzaujairaiun",
+    "reveal": "imjcqyrhbuss"
+  },
+  "clues": [
+    {
+      "text": "Guam and the Philippines have become American. Spain gave them up in 1898.",
+      "x": 1200,
+      "y": 4100,
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Paris_(1898)"
+    },
+    {
+      "text": "Indian Territory is still separate from Oklahoma. Both became one state in 1907.",
+      "x": 4470,
+      "y": 3520,
+      "source": "https://en.wikipedia.org/wiki/Indian_Territory"
+    },
+    {
+      "text": "Tutuila in Samoa flies the American flag, raised there in 1900.",
+      "x": 3500,
+      "y": 5470,
+      "source": "https://en.wikipedia.org/wiki/Tutuila"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/97691038/",
+    "says": "Boston, Mass. : Published by the National Publishing Company, [1901]; ©1901"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

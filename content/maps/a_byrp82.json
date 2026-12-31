@@ -1,0 +1,61 @@
+{
+  "id": "a_byrp82",
+  "kind": "antique",
+  "part": "middle-east",
+  "region": "ottoman-empire",
+  "title": "The Ottoman Empire, by Nicolas Sanson",
+  "firstYear": 1654,
+  "lastYear": 1654,
+  "difficulty": 3,
+  "maker": {
+    "name": "Nicolas Sanson",
+    "died": 1667,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7430:g7430:ct004264/full/full/0/default.jpg",
+    "sha256": "e80755a62a271b1ec8d5aa5e446ec8eb7ca8ffb71bbf6c0d943e396993929fd4",
+    "width": 7174,
+    "height": 5219,
+    "patches": [
+      {
+        "x": 6210,
+        "y": 1290,
+        "w": 135,
+        "h": 56,
+        "says": "1654"
+      }
+    ],
+    "searched": "Whole sheet by text recognition before and after covering; title, imprint, margins, notes and stamps by eye",
+    "series": "Sanson"
+  },
+  "files": {
+    "map": "upmszdyjfrzx",
+    "reveal": "bsazbtqvatcb"
+  },
+  "clues": [
+    {
+      "text": "Crete is outlined in the colour of Venice, not of the Ottomans. They completed its conquest in 1669.",
+      "x": 2250,
+      "y": 2230,
+      "source": "https://en.wikipedia.org/wiki/Siege_of_Candia"
+    },
+    {
+      "text": "Buda lies inside the Ottoman border. The Ottomans lost it in 1686.",
+      "x": 1470,
+      "y": 730,
+      "source": "https://en.wikipedia.org/wiki/Siege_of_Buda_(1686)"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2017586287/",
+    "says": "A Paris : Chez l'Autheur, 1654."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

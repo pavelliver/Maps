@@ -1,0 +1,86 @@
+{
+  "id": "a_gyhy4c",
+  "kind": "antique",
+  "part": "east-southeast-asia",
+  "region": "philippines",
+  "title": "The Philippine Islands, by Caspar W. Hodgson",
+  "firstYear": 1908,
+  "lastYear": 1908,
+  "difficulty": 2,
+  "maker": {
+    "name": "Caspar W. Hodgson",
+    "died": null,
+    "from": "North America"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8060:g8060:ct003965/full/!9000,9000/0/default.jpg",
+    "sha256": "22360b5f88b574ee970fe061f85c088b3328492fcaa8d3b0b2f41a32987f37f3",
+    "width": 6539,
+    "height": 9000,
+    "crop": {
+      "x": 60,
+      "y": 60,
+      "w": 6420,
+      "h": 8810
+    },
+    "patches": [
+      {
+        "x": 5280,
+        "y": 1734,
+        "w": 94,
+        "h": 38,
+        "says": "1908"
+      },
+      {
+        "x": 5232,
+        "y": 1789,
+        "w": 52,
+        "h": 28,
+        "says": "Copyright, 1908"
+      },
+      {
+        "x": 6066,
+        "y": 4424,
+        "w": 74,
+        "h": 52,
+        "says": "pencilled 1908"
+      }
+    ],
+    "searched": "Whole sheet by text recognition before and after covering; title, imprint, margins, notes and stamps by eye"
+  },
+  "files": {
+    "map": "fsqscqygvsqq",
+    "reveal": "uucbeujqwjss"
+  },
+  "clues": [
+    {
+      "text": "Butuan is a subprovince. It was created in 1907 as part of the new province of Agusan.",
+      "x": 5650,
+      "y": 6480,
+      "source": "https://en.wikipedia.org/wiki/Agusan_(province)"
+    },
+    {
+      "text": "The long western island is called Palawan, a name its province received in 1905.",
+      "x": 900,
+      "y": 6150,
+      "source": "https://en.wikipedia.org/wiki/Palawan"
+    },
+    {
+      "text": "The sea border is labelled Paris Treaty Line, after the treaty of 1898.",
+      "x": 440,
+      "y": 5810,
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Paris_(1898)"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2013590196/",
+    "says": "Yonkers-on-Hudson, New York : World Book Company, publishers, 1908.; Baltimore, MD. : A. Hoen & Co., Lith.; ©1908"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+  "checked": {
+    "date": "2026-12-31",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

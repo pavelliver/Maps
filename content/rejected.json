@@ -1,0 +1,6 @@
+[
+  { "part": "europe", "what": "Tabula Russiae, Hessel Gerritsz", "link": "https://www.loc.gov/item/2018693876/", "why": "The cartouche says 1614, but the lower edge names Willem Blaeu as printer, which points to a later printing. The edition is unclear." },
+  { "part": "world", "what": "The blood-red world, 1914", "link": "https://www.loc.gov/item/2013593060/", "why": "The map fills only half of the scan and is under 4,000 pixels wide." },
+  { "part": "oceania", "what": "Carte générale de la Nouvelle Hollande, Freycinet", "link": "https://www.loc.gov/item/98687106/", "why": "Drawn in 1808 but, according to the State Library of New South Wales, published later. The year is open to dispute." },
+  { "part": "central-south-asia", "what": "India and adjacent countries, Survey of India", "link": "https://www.loc.gov/item/2014588799/", "why": "A relief map of 1915 reprinted in 1922. Nothing on it allows the year to be reasoned out." }
+]
