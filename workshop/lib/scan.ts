@@ -40,7 +40,7 @@ async function cover(p: Patch): Promise<{ input: Buffer; left: number; top: numb
  * Cuts a scan into zoom levels. The tiles show the covered dates only; what lies under the covers goes into
  * separate files that the server names after the round. Nothing of the original's metadata is written.
  */
-export async function cutScan(m: MapRecord, path: string, out: string): Promise<{ source: { width: number; height: number }; bytes: number }> {
+export async function cutScan(m: MapRecord, path: string, out: string): Promise<{ source: { width: number; height: number }; size: { w: number; h: number }; bytes: number }> {
   const { data: covered, raw, bare, inside, source } = await coveredScan(m, path);
   mkdirSync(out, { recursive: true });
   const at = `${out}/${m.files.map}`;
@@ -51,7 +51,8 @@ export async function cutScan(m: MapRecord, path: string, out: string): Promise<
   await sharp(covered, { ...raw, limitInputPixels: false }).resize({ width: 900, height: 900, fit: 'inside' }).webp({ quality: 60 }).toFile(`${at}.webp`);
   await Promise.all(inside.map((p, i) => sharp(bare, { ...raw, limitInputPixels: false }).extract({ left: p.x, top: p.y, width: p.w, height: p.h }).webp({ quality: 86 }).toFile(`${out}/${m.files.reveal}-${i}.webp`)));
   const bytes = readdirSync(`${at}_files`, { recursive: true, withFileTypes: true }).filter((f) => f.isFile()).reduce((n, f) => n + statSync(`${f.parentPath}/${f.name}`).size, 0);
-  return { source, bytes };
+  const k = Math.min(1, MAX_LONG_SIDE / Math.max(raw.raw.width, raw.raw.height));
+  return { source, size: { w: Math.round(raw.raw.width * k), h: Math.round(raw.raw.height * k) }, bytes };
 }
 
 /** The scan turned upright, cropped and with its dates covered; `bare` is the same without covers. */

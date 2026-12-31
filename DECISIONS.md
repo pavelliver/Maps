@@ -250,3 +250,5 @@ The playable round shown after Task 4 runs without the room server, so its page 
 | All text pairs reach a contrast of at least 4.6 to 1 in all three | Checked by calculation |
 
 The guide has no entry on countdowns; that part is my own design.
+
+**Your choice (31 December 2026): Quiz show, and old maps only.** Night and Poster are deleted. The question is always "When was this map made?", the years run from about 1500 to 1930, and the quotas in `quotas.json` are now final. The BCE switch is dropped from the screen; the rules still handle BCE.

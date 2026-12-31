@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "year-of-the-map",
+  "main": "server/worker.ts",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "dist/site", "binding": "ASSETS", "run_worker_first": ["/api/*", "/m/*"], "not_found_handling": "single-page-application" },
+  "durable_objects": { "bindings": [{ "name": "ROOM", "class_name": "Room" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Room"] }]
+  // For the release (Task 10): an R2 bucket named MAPS that holds out/maps. Without it the maps come from dist/site/m.
+}

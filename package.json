@@ -7,26 +7,27 @@
   },
   "scripts": {
     "maps": "node workshop/build.ts",
-    "test": "node --test \"tests/**/*.test.ts\"",
-    "typecheck": "tsc --noEmit",
+    "test": "node --test \"tests/*.test.ts\"",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p server/tsconfig.json",
     "sheet": "node workshop/sheet.ts dist/sheet-data && vite build && cp -r dist/sheet-data/. dist/sheet/ && cp app/public-preview/atlas.webp dist/sheet/img/ && mv dist/sheet/sheet.html dist/sheet/index.html",
-    "sources": "node workshop/sources-md.ts"
+    "sources": "node workshop/sources-md.ts",
+    "test:server": "node --test \"tests/server/*.test.ts\""
   },
   "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261229.1",
     "@types/node": "^26.6.12",
     "@types/openseadragon": "^5.0.2",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
+    "@types/ws": "^8.18.2",
     "@vitejs/plugin-react": "^6.4.0",
     "sharp": "^0.35.6",
     "typescript": "^7.1.2",
-    "vite": "^8.4.6"
+    "vite": "^8.4.6",
+    "wrangler": "^4.177.0",
+    "ws": "^8.23.4"
   },
   "dependencies": {
-    "@fontsource/archivo": "^6.0.2",
-    "@fontsource/archivo-black": "^6.0.1",
-    "@fontsource/dm-sans": "^6.0.2",
-    "@fontsource/dm-serif-display": "^6.0.1",
     "@fontsource/lexend": "^6.0.2",
     "openseadragon": "^6.1.1",
     "qrcode-generator": "^2.0.4",
