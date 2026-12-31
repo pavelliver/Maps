@@ -8,14 +8,17 @@ Needs Node 22.18 or newer.
 | Command | What it does |
 |---|---|
 | `npm ci` | installs the tools |
-| `npm run maps` | fetches the scans, covers printed years, cuts zoom levels, checks every record, writes `out/report.md` |
-| `npm run sheet` | builds the contact sheet with a playable round into `dist/sheet` |
+| `npm run maps` | fetches the scans, covers printed years, cuts zoom levels, checks every record |
+| `npm run dev` | builds the game and starts it with its server on this computer (needs `npm run maps` first) |
+| `npm run preview` | a playable round without a server, in `dist/preview`. It contains the answers |
+| `npm run sheet` | a page with every map, its year, clues and sources, in `dist/sheet` |
 | `npm run sources` | writes `SOURCES.md` from the records |
-| `npm test` | runs all tests |
+| `npm test` | rules, map selection, records and scans |
+| `npm run test:server` | whole games against the real server, and the search for leaked answers |
 | `npm run typecheck` | checks the types |
 
 The build stops with a list of problems if a map lacks a catalogue date, a rights statement, clues with sources, or an allowed licence.
 
 - `content/` holds everything decided by hand: map records, quotas, rejected maps. It contains the answers.
-- `workshop/` turns scans into maps. `rules/` holds years and points. `app/` is what players see.
+- `workshop/` turns scans into maps. `rules/` holds years, points, map selection and the room. `server/` is the Cloudflare worker. `app/` is what players see.
 - `.cache/` and `out/` can be deleted at any time; they are rebuilt.

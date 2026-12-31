@@ -1,0 +1,24 @@
+// Plays two rounds of the preview on six screen sizes with real taps: npm run preview, serve dist/preview, then
+// node tests/browser/play.cjs http://localhost:4173/   Pictures go to out/play. Needs Playwright with Chromium.
+const {chromium}=require('playwright');const fs=require('fs');const [,,base,only]=process.argv;
+const HOOK=()=>{window.__a={started:0,peak:0};const o=AudioNode.prototype.connect;AudioNode.prototype.connect=function(d,...r){if(d instanceof AudioDestinationNode){const a=this.context.createAnalyser();a.fftSize=2048;o.call(this,a);const b=new Float32Array(2048);setInterval(()=>{a.getFloatTimeDomainData(b);for(const x of b)window.__a.peak=Math.max(window.__a.peak,Math.abs(x))},20)}return o.call(this,d,...r)};for(const C of [OscillatorNode,AudioBufferSourceNode]){const s=C.prototype.start;C.prototype.start=function(...x){window.__a.started++;return s.apply(this,x)}}};
+const V={s360:[360,740,1],p390:[390,844,1],t820:[820,1180,1],d1440:[1440,900,0],l1024:[1024,600,0],land:[844,390,1]};
+(async()=>{const b=await chromium.launch({args:['--autoplay-policy=user-gesture-required']});const atlas=JSON.parse(fs.readFileSync('dist/preview/atlas.json'));
+await Promise.all(Object.entries(V).filter(([k])=>!only||only.split(',').includes(k)).map(async([n,[w,h,t]])=>{
+const errs=[];try{const c=await b.newContext({viewport:{width:w,height:h},isMobile:!!t,hasTouch:!!t});const p=await c.newPage();p.setDefaultTimeout(15000);await p.addInitScript(HOOK);let key='';
+p.on('console',m=>{if(['error','warning'].includes(m.type()))errs.push(m.text().slice(0,160))});p.on('pageerror',e=>errs.push('exception '+e.message));p.on('requestfailed',r=>errs.push('failed '+r.url()));p.on('response',r=>{if(r.status()>=400)errs.push(r.status()+' '+r.url())});p.on('request',r=>{const m=/img\/([a-z]{12})\.webp/.exec(r.url());if(m&&!key)key=m[1]});
+const shot=x=>p.screenshot({path:`out/play/${n}_${x}.png`}),tap=async l=>t?l.tap():l.click();
+await p.goto(base);await shot('0start');await tap(p.getByRole('button',{name:'Play'}));await p.waitForSelector('.keys');await p.waitForFunction(()=>document.querySelector('.scan.open'));await p.waitForTimeout(700);
+const truth=atlas.find(m=>m.key===key);const digits=String(n==='s360'||n==='d1440'?truth.firstYear:truth.firstYear+9);
+for(const d of digits.slice(0,3))await tap(p.locator('.keys').getByRole('button',{name:d,exact:true}));const early=await p.locator('.guess').isDisabled();
+const m=await p.evaluate(()=>{const r=s=>document.querySelector(s).getBoundingClientRect(),K=[...document.querySelectorAll('.keys button')].map(x=>x.getBoundingClientRect());return{mapShare:+(r('.plate').height/innerHeight).toFixed(2),keysIn:K.every(k=>k.bottom<=innerHeight+1&&k.right<=innerWidth+1&&k.left>=-1),smallest:Math.round(Math.min(...K.map(k=>Math.min(k.width,k.height)))),side:document.documentElement.scrollWidth>innerWidth,timer:Math.round(r('.timer').width)}});
+await tap(p.locator('.keys').getByRole('button',{name:digits[3],exact:true}));await shot('1typed');
+await tap(p.getByRole('button',{name:'Full screen'}));await p.waitForTimeout(350);await shot('2full');const fullYear=await p.locator('.fullbar .typed').getAttribute('aria-label');await tap(p.locator('.fullbar .btn'));
+// hold Enter on the focused Guess button: it must count once
+await p.locator('.guess').focus();await p.keyboard.down('Enter');for(let i=0;i<4;i++)await p.keyboard.down('Enter');await p.keyboard.up('Enter');await p.waitForTimeout(250);await shot('3wait');
+await p.waitForSelector('.reveal');const t0=Date.now();for(const [x,ms] of [['4a',650],['4b',1300],['4c',1850],['4d',2450],['4e',3300]]){await p.waitForTimeout(Math.max(0,ms-(Date.now()-t0)));await shot(x)}
+const score=(await p.locator('.score p').first().innerText()).replace(/\n/g,' | ');await tap(p.locator('.clues button').first());await p.waitForTimeout(800);await shot('5clue');
+const audio=await p.evaluate(()=>window.__a);await tap(p.locator('.score .btn'));await p.waitForSelector('.keys');const second=await p.locator('.count b').innerText();
+// second round: skip the reveal with a tap, muted
+await tap(p.getByRole('button',{name:'Turn sound off'}));for(const d of '1700')await p.keyboard.press('Digit'+d);await p.keyboard.press('Enter');await p.waitForSelector('.reveal');await p.waitForTimeout(500);await p.evaluate(()=>{window.__a.peak=0});await tap(p.locator('.scale'));await p.waitForTimeout(400);const skipped=await p.locator('.round').evaluate(e=>e.classList.contains('now')),mute=await p.evaluate(()=>window.__a.peak);
+console.log(n,JSON.stringify({...m,early,fullYear,score,second,skipped,sounds:audio.started,peak:+audio.peak.toFixed(2),mutedPeak:+mute.toFixed(4)}),errs.length?'\n   ERRORS '+[...new Set(errs)].join('\n   '):'no errors');await c.close()}catch(e){console.log(n,'FAILED',e.message.split('\n').slice(0,3).join(' '),errs.join(';'))}}));await b.close()})().catch(e=>{console.error(e.message.slice(0,600));process.exit(1)})

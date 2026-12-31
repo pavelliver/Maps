@@ -9,9 +9,12 @@
     "maps": "node workshop/build.ts",
     "test": "node --test \"tests/*.test.ts\"",
     "typecheck": "tsc --noEmit && tsc --noEmit -p server/tsconfig.json",
-    "sheet": "node workshop/sheet.ts dist/sheet-data && vite build && cp -r dist/sheet-data/. dist/sheet/ && cp app/public-preview/atlas.webp dist/sheet/img/ && mv dist/sheet/sheet.html dist/sheet/index.html",
+    "sheet": "node workshop/sheet.ts dist/sheet-data && vite build --mode sheet && cp -r dist/sheet-data/. dist/sheet/ && mv dist/sheet/sheet.html dist/sheet/index.html",
     "sources": "node workshop/sources-md.ts",
-    "test:server": "node --test \"tests/server/*.test.ts\""
+    "test:server": "node --test \"tests/server/*.test.ts\"",
+    "preview": "vite build --mode preview && node workshop/preview.ts dist/preview && mv dist/preview/preview.html dist/preview/index.html",
+    "build": "vite build && node workshop/site.ts",
+    "dev": "npm run build && wrangler dev"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261229.1",

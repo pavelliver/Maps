@@ -252,3 +252,30 @@ The playable round shown after Task 4 runs without the room server, so its page 
 The guide has no entry on countdowns; that part is my own design.
 
 **Your choice (31 December 2026): Quiz show, and old maps only.** Night and Poster are deleted. The question is always "When was this map made?", the years run from about 1500 to 1930, and the quotas in `quotas.json` are now final. The BCE switch is dropped from the screen; the rules still handle BCE.
+
+## Task 3. Rules and room server (31 December 2026)
+
+| Choice | Why |
+|---|---|
+| A room is one pure set of rules (`rules/room.ts`); the server only carries messages | The same rules can be tested in milliseconds, and the preview without a server uses them too |
+| Maps nobody has ever seen come first, then those from more than 50 games ago | One player meets no map twice in 50 games and has seen all 1,000 after about 110 games. A phone remembers 1,000 maps |
+| Two maps by the same maker never meet in one game | Not in the brief. Two sheets by Sanson from 1654 would give each other away |
+| A guess may arrive 0.7 seconds late | It was sent in time but travelled slowly |
+| A missing player holds up a round for 12 seconds at most; a missing host hands over after the same time | Long enough for a lift or a tunnel, short enough for the others |
+| Opening the game twice moves the seat to the newer window | Otherwise one player could guess twice |
+
+**Proof.** 10,000 simulated games follow every mixing rule. Three games of three phones over the network: 474 messages and 40 map files were searched for the year, title, maker, library, clues and other players' guesses, and nothing was found before a round ended. The same search does find them in the reveal.
+
+## Task 4. One perfect round (31 December 2026)
+
+| Choice | Why |
+|---|---|
+| The clock hangs over the upper edge of the map; the map starts below it | It is always in view and covers nothing |
+| "Guess" needs four digits | All maps date from after 1500, and nobody sends half a year by accident |
+| Points and standings stay hidden until the pins have landed | Otherwise the reveal gives itself away |
+| Clue markers are pins whose tip touches the spot | A disc covered the very word the clue is about |
+| Sounds are made by the browser: paper, pins, stamp, clock | No files to load and no licences. The clock ticks only in the last ten seconds and only until you have guessed |
+| A tapped button gives the keyboard back | After pressing Mute, Enter used to press Mute again instead of sending the year |
+| The map takes 59 to 61% of the height on phones, 70% on a tablet held upright | The brief asks for at least 55% |
+
+**Measured** in Chromium: two rounds each on 360 x 740, 390 x 844, 820 x 1180, 1440 x 900, a 1024 x 600 laptop and a phone on its side, no console errors. With the processor slowed down four times: playable after 0.7 s on simulated 4G, first map sharp after 0.4 s, 60 frames per second while dragging. No accessibility problems found by axe in the light and dark versions. Not yet tested: real phones, Safari, Firefox.

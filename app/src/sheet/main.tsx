@@ -1,7 +1,4 @@
 import { createRoot } from 'react-dom/client';
-import '../round/looks/show.css';
-import '../round/looks/night.css';
-import '../round/looks/poster.css';
 import '../theme.css';
 import './sheet.css';
 import { Sheet, type Card } from './Sheet.tsx';

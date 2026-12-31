@@ -1,5 +1,6 @@
 import { useLayoutEffect, useRef, useState } from 'react';
 import { formatWindow, formatYear, type Year } from '../../../rules/years.ts';
+import { T } from '../text.ts';
 import './ruler.css';
 
 export interface Guess { name: string; year: Year; you?: boolean; tint?: string }
@@ -8,7 +9,9 @@ interface Props { first: Year; last: Year; guesses: Guess[]; play?: boolean }
 const FAR = 100;
 const STEPS = [1, 2, 5, 10, 20, 50];
 /** The moments of the reveal, in milliseconds. */
-export const REVEAL = { pins: 500, window: 1600, points: 2100, end: 2900 };
+export const REVEAL = { window: 1600, points: 2100, end: 2900, pin: (i: number, n: number) => 450 + (n > 1 ? (i * 850) / (n - 1) : 300) };
+/** The farthest guess lands first. */
+export const pinOrder = <G extends { year: Year }>(g: G[], first: Year, last: Year): G[] => [...g].sort((a, b) => distance(b.year, first, last) - distance(a.year, first, last));
 
 const distance = (g: Year, first: Year, last: Year) => (g < first ? first - g : g > last ? g - last : 0);
 
@@ -27,7 +30,7 @@ export function Ruler({ first, last, guesses, play }: Props) {
   const lanes: number[] = [], order = [...near].sort((a, b) => a.at - b.at || Number(!!b.you) - Number(!!a.you));
   const placed = order.map((g) => { const at = x(g.at + 0.5); let lane = lanes.findIndex((e) => at - e > 40); if (lane < 0) lane = lanes.length; lanes[lane] = at; return { ...g, x: at, lane }; });
   const rise = lanes.length * 40, base = rise + 44, H = base + 56;
-  const byFar = [...placed].sort((a, b) => b.off - a.off), wait = (g: (typeof placed)[number]) => REVEAL.pins + (byFar.indexOf(g) * 800) / Math.max(1, byFar.length - 1 || 1);
+  const byFar = pinOrder(placed, first, last), wait = (g: (typeof placed)[number]) => REVEAL.pin(byFar.indexOf(g), byFar.length);
   const a = x(first), b = Math.max(x(last + 1), a + 6), mid = Math.min(w - 60, Math.max(60, (a + b) / 2));
   const say = `${formatWindow(first, last)} was right. ${near.map((g) => `${g.you ? 'You' : g.name}: ${formatYear(g.year)}, ${g.off ? `${g.off} ${g.off === 1 ? 'year' : 'years'} off` : 'exactly right'}`).join('. ')}.`;
   return (
@@ -45,13 +48,13 @@ export function Ruler({ first, last, guesses, play }: Props) {
             <rect fill="url(#hatch)" x={a} y={base - 20} width={b - a} height={30} />
           </g>
           <g className="say" style={{ animationDelay: `${REVEAL.window + 150}ms` }}><text className="windowText" x={mid} y={H - 1} textAnchor="middle">{formatWindow(first, last)}</text></g>
-          {placed.map((g) => {
+          {[...placed].sort((p, q) => Number(!!p.you) - Number(!!q.you) || q.lane - p.lane).map((g) => {
             const top = rise - g.lane * 40 - 18, far = g.at !== g.year, dir = g.year < first ? -1 : 1;
             return (
               <g key={g.name} className={`pin ${g.you ? 'you' : 'them'}`} style={{ animationDelay: `${wait(g)}ms` }}>
                 <path className="stem" d={`M${g.x} ${top + 14}V${base}`} />
                 {g.you ? <circle cx={g.x} cy={top} r={17} /> : <rect x={g.x - 15} y={top - 14} width={30} height={28} fill={g.tint ?? 'var(--straw)'} />}
-                <text className="name" x={g.x} y={top + 5} textAnchor="middle">{g.you ? 'You' : g.name.slice(0, 2)}</text>
+                <text className="name" x={g.x} y={top + 5} textAnchor="middle">{g.you ? T.you : [...g.name].slice(0, 2).join('')}</text>
                 {far && <path className="edge" strokeWidth={2} d={`M${g.x + dir * 20} ${top - 5}l${dir * 6} 5l${-dir * 6} 5`} />}
               </g>
             );

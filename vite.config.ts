@@ -1,3 +1,7 @@
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vite';
-export default defineConfig({ root: 'app', base: './', plugins: [react()], build: { outDir: '../dist/sheet', emptyOutDir: true, rolldownOptions: { input: 'app/sheet.html' } } });
+/** `vite build` builds the game; `--mode sheet` the contact sheet and `--mode preview` the round that runs without a server. */
+export default defineConfig(({ mode }) => {
+  const page = mode === 'sheet' || mode === 'preview' ? mode : 'index';
+  return { root: 'app', base: page === 'index' ? '/' : './', plugins: [react()], build: { outDir: page === 'index' ? '../dist/app' : `../dist/${page}`, emptyOutDir: true, chunkSizeWarningLimit: 900, rolldownOptions: { input: `app/${page}.html` } } };
+});
