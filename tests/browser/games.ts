@@ -1,12 +1,11 @@
 // Whole games in real browser windows against the real server: node tests/browser/games.ts [alone] [2] [5] [8]
 // Needs `npm run maps`, `npm run build` and Playwright with Chromium. Pictures go to out/play.
-import { mkdirSync, readFileSync } from 'node:fs';
+import { mkdirSync } from 'node:fs';
 import { createRequire } from 'node:module';
-import type { GameMap } from '../../rules/room.ts';
 import { startServer } from '../server/local.ts';
 const { chromium } = createRequire(import.meta.url)('playwright');
 mkdirSync('out/play', { recursive: true });
-const atlas = new Map((JSON.parse(readFileSync('out/server/atlas.json', 'utf8')) as GameMap[]).map((m) => [m.key, m])), want = process.argv.slice(2), all = !want.length;
+const want = process.argv.slice(2), all = !want.length;
 const { url, stop } = await startServer(), b = await chromium.launch(), t0 = Date.now(), sec = () => `${((Date.now() - t0) / 1000).toFixed(0)} s`;
 type P = any; let bad = 0; const check = (ok: boolean, what: string) => { if (!ok) { bad++; console.log('  WRONG:', what); } };
 async function phone(name: string, o: object = {}) {
@@ -59,8 +58,8 @@ async function room(size: number) {
     await lead.waitForSelector('.score .btn'); if (await lead.locator('.round.now').count() === 0) await lead.locator('.scale').tap(); await lead.waitForTimeout(60); await lead.locator('.score .btn').tap();
   }
   await Promise.all(live.map((p) => p.waitForSelector('.result', { timeout: 40_000 }))); await live[0].waitForTimeout(500);
-  const table = await Promise.all(live.map((p) => p.locator('.standings li').evaluateAll((x: HTMLElement[]) => x.map((l) => [l.querySelector('i')!.textContent, l.querySelector('span')!.textContent, l.querySelector('b')!.textContent].join(' '))))); const same = table.map((t, i) => t.map((l) => l.replace(' You ', ` ${live[i].who} `)).join(', ')); check(new Set(same).size === 1, `different standings:\n   ${same.join('\n   ')}`);
-  const totals = table[0].map((l) => Number(l.split(' ').at(-1)!.replace('−', '-'))); check(totals.every((t, i) => !i || t >= totals[i - 1]), 'lowest total first'); if (size === 5) await shot(lead, 'result_room');
+  const table = await Promise.all(live.map((p) => p.locator('.standings li').evaluateAll((x: HTMLElement[]) => x.map((l) => [l.querySelector('i')!.textContent, l.querySelector('span')!.textContent, l.querySelector('b')!.textContent].join(' '))))); const same = table.map((t, i) => t.map((l: string) => l.replace(' You ', ` ${live[i].who} `)).join(', ')); check(new Set(same).size === 1, `different standings:\n   ${same.join('\n   ')}`);
+  const totals = table[0].map((l: string) => Number(l.split(' ').at(-1)!.replace('−', '-'))); check(totals.every((t: number, i: number) => !i || t >= totals[i - 1]), 'lowest total first'); if (size === 5) await shot(lead, 'result_room');
   await lead.getByRole('button', { name: 'Play again' }).tap(); await Promise.all(live.map((p) => p.waitForSelector('.lobby'))); if (live.length > 1) { await lead.getByRole('button', { name: 'Start the game' }).tap(); await Promise.all(live.map((p) => round(p, 1))); }
   for (const p of live) check(!p.errs.length, `${p.who}: ${p.errs.join(' | ')}`); console.log(sec(), `${size} phones: ${same[0]}`); await Promise.all(ps.map((p) => p.context().close()));
 }

@@ -1,0 +1,5218 @@
+[
+ {
+  "item": "2021668435",
+  "part": "world",
+  "title": "World Map on Double Cordiform Projection.",
+  "published": [
+   "[place of publication not identified] : [publisher not identified], 1538."
+  ],
+  "makers": [
+   "mercator, gerhard"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:06:76:6:wdl_06766:am000289/full/full/0/default.jpg",
+  "sha256": "1c28e7ddb4fa45fa94559d53d8d2bcab102cf5d1468571f857d12104548c4811",
+  "crop": null,
+  "covers": [
+   [
+    3250,
+    990,
+    150,
+    80,
+    "1538"
+   ],
+   [
+    565,
+    2862,
+    110,
+    56,
+    "capta anno 1530"
+   ]
+  ]
+ },
+ {
+  "item": "2005630228",
+  "part": "world",
+  "title": "Noua, et integra uniuersi orbis descriptio",
+  "published": [
+   "[Paris?] : Orontius Fineus, 1531."
+  ],
+  "makers": [
+   "fine, oronce"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct001393/full/full/0/default.jpg",
+  "sha256": "579d87f44315f7e0e12cff0f05539acb49d46a38a8ded9775ca8de9d7a6d3a8f",
+  "crop": null,
+  "covers": [
+   [
+    2844,
+    3408,
+    100,
+    46,
+    "Anno 1531"
+   ]
+  ]
+ },
+ {
+  "item": "2017585801",
+  "part": "world",
+  "title": "Orbis terrarum typus de integro multis in locis emendatus",
+  "published": [
+   "Amstelodami : [Claes Jansz. Visscher], anno 1639."
+  ],
+  "makers": [
+   "visscher, claes jansz",
+   "goos, pieter"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct007033/full/full/0/default.jpg",
+  "sha256": "c5a40dafe985991bbbcfd11311ea408e7fc8e2320fcc398b1097396ec63926d5",
+  "crop": null,
+  "covers": [
+   [
+    5608,
+    3892,
+    92,
+    50,
+    "Anno 1639"
+   ],
+   [
+    6612,
+    5292,
+    160,
+    70,
+    "pencilled 1639"
+   ]
+  ]
+ },
+ {
+  "item": "2006627251",
+  "part": "world",
+  "title": "Nova orbis tabula, ad usum serenissimi Burgundiae Ducis",
+  "published": [
+   "[Paris] : H. Jaillot, 1694."
+  ],
+  "makers": [
+   "jaillot, alexis hubert"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct001474r/full/!7000,7000/0/default.jpg",
+  "sha256": "e87f688025a1f4aecaa0039c4030295819e5c16c5b7acee135ee351eefc781d9",
+  "crop": null,
+  "covers": [
+   [
+    6480,
+    268,
+    290,
+    140,
+    "Parisiis 1694"
+   ],
+   [
+    3585,
+    1442,
+    330,
+    70,
+    "M.D.C.XCIV"
+   ]
+  ]
+ },
+ {
+  "item": "2017585711",
+  "part": "world",
+  "title": "Carte vniverselle du commerce, c'est à dire carte hidrographique, où sont exactement decrites les costes des 4 parties du monde, avecque les routes pour la navigation des Indes occidentales et orientales",
+  "published": [
+   "A Paris : Chez l'autheur, en l'isle du palais, sur le quay de l'Orlage, au coin de la rue de Harlay, avec privilege du roy pour vingt ans, 1677."
+  ],
+  "makers": [
+   "duval, p. (pierre)"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct007060/full/full/0/default.jpg",
+  "sha256": "8f37316915798f41bd7604c056a8f398060d509d5337a2bcf89d9080a88d11a4",
+  "crop": null,
+  "covers": [
+   [
+    3985,
+    532,
+    185,
+    66,
+    "1677"
+   ]
+  ]
+ },
+ {
+  "item": "2017585681",
+  "part": "world",
+  "title": "A map of the world on a new projection with a delineation of the various parts and phenomena of the solar system to facilitate the principles and study of geography and astronomy",
+  "published": [
+   "London : Published by Laurie & Whittle, no. 33 Fleet Street, as the act directs, May the 12th, 1794."
+  ],
+  "makers": [
+   "dunn, samuel",
+   "martin, benjamin"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct009316/full/!7000,7000/0/default.jpg",
+  "sha256": "fe158333dc6d9608f6614515c4c09ea13a6254e33fd167886a5838fc3fa66ddd",
+  "crop": null,
+  "covers": [
+   [
+    3450,
+    1268,
+    96,
+    62,
+    "May the 12th 1794"
+   ],
+   [
+    6745,
+    3410,
+    200,
+    110,
+    "label 1794"
+   ]
+  ]
+ },
+ {
+  "item": "2005627023",
+  "part": "world",
+  "title": "Mappemonde a l'usage du roy",
+  "published": [
+   "Paris : Chez Guillaume Delisle, premier geographe du roy, de l'Academie royale des sciences, sur le quay de l'horloge, avec privilege, 1720."
+  ],
+  "makers": [
+   "l'isle, guillaume de"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct001352/full/!7000,7000/0/default.jpg",
+  "sha256": "eceb330b0ed83154651ee39ba1972d8445bb8d897321a52652b66de04a089e44",
+  "crop": null,
+  "covers": [
+   [
+    3435,
+    4392,
+    118,
+    56,
+    "15 Avril 1720"
+   ],
+   [
+    6540,
+    4215,
+    190,
+    66,
+    "pencilled 1720"
+   ]
+  ]
+ },
+ {
+  "item": "2017585644",
+  "part": "world",
+  "title": "Mappe-monde, ou carte generale de la terre : divisée en deux hemispheres suivant la projection la plus commune ou tous les points principaux sont placez sur les observations de mrs. de l'Academie royale des sciences",
+  "published": [
+   "A Paris : Chez Bernard dans l'Isle du palais sur le Quay de l'orloge a la sphere royale, 1718."
+  ],
+  "makers": [
+   "loon, h. v. (herman van)",
+   "fer, nicolas de"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct009350/full/!7000,7000/0/default.jpg",
+  "sha256": "569a302d0f964a83ca20157ac658038eca69ba0c9bb1bbb7ebce4d29632a5f0d",
+  "crop": [
+   130,
+   260,
+   6720,
+   4245
+  ],
+  "covers": [
+   [
+    6096,
+    4402,
+    130,
+    56,
+    "1718"
+   ]
+  ]
+ },
+ {
+  "item": "2009579466",
+  "part": "world",
+  "title": "Colton's illustrated & embellished steel plate map of the world on Mercator's projection : compiled from the latest & most authentic sources exhibiting the recent Arctic and Antarctic discoveries & explorations",
+  "published": [
+   "New York : J.H. Colton, 1854."
+  ],
+  "makers": [
+   "Johnson, D. Griffing"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct002354/full/!7000,7000/0/default.jpg",
+  "sha256": "49acb6ec8de4c0849551f3136f7b3088b58dbbe51d011524a3a68ede629139f2",
+  "crop": null,
+  "covers": [
+   [
+    3458,
+    4296,
+    105,
+    56,
+    "1854"
+   ]
+  ]
+ },
+ {
+  "item": "97683562",
+  "part": "europe",
+  "title": "Leo Belgicus",
+  "published": [
+   "[S.l.], 1611."
+  ],
+  "makers": [
+   "hondius, jodocus"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5990:g5990:ct000073/full/full/0/default.jpg",
+  "sha256": "8d5abca62dc6412c87ce3c64c6cd0bd7aff1698b0f5bd1a7eca2aa4c5bdab596",
+  "crop": null,
+  "covers": [
+   [
+    335,
+    3215,
+    145,
+    64,
+    "Anno 1611"
+   ]
+  ]
+ },
+ {
+  "item": "99466740",
+  "part": "europe",
+  "title": "Mediterranean Sea divided into its Principall parts or seas",
+  "published": [
+   "London, Sold by William Berry, 1685."
+  ],
+  "makers": [
+   "berry, william",
+   "sanson, nicolas"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5672:g5672m:ct000228/full/!7000,7000/0/default.jpg",
+  "sha256": "61b49735330aa8eca54e9ade4af8927ff0e7bd6ecf574b57cadcd16a8441e8fc",
+  "crop": null,
+  "covers": []
+ },
+ {
+  "item": "2021668531",
+  "part": "europe",
+  "title": "The Kingdom of Serbia, Otherwise Called Rascia.",
+  "published": [
+   "Rome : Giovanni Giacomo de Rossi, 1689."
+  ],
+  "makers": [
+   "cantelli da vignola, giacomo"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:81:0:wdl_11810:KKR-10/full/!7000,7000/0/default.jpg",
+  "sha256": "1d3af521f5ef4dbcdeca7c34384b7650690c56d0dc3b7bc08621789af07873c0",
+  "crop": null,
+  "covers": [
+   [
+    795,
+    4786,
+    100,
+    56,
+    "L'Anno 1689"
+   ]
+  ]
+ },
+ {
+  "item": "2021668530",
+  "part": "europe",
+  "title": "General Map of the Swedish Kingdom.",
+  "published": [
+   "[place of publication not identified] : [publisher not identified], 1688."
+  ],
+  "makers": [
+   "gripenhielm, carl"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:62:7:wdl_11627:Sverige_1688_Gripenhielm_nr2/full/!7000,7000/0/default.jpg",
+  "sha256": "d62b9d774a661c028d192f35fbffd2d2a082cb0d1ebeb6dec06903c3eefaf736",
+  "crop": null,
+  "covers": [
+   [
+    3862,
+    1056,
+    150,
+    58,
+    "Anno 1688"
+   ]
+  ]
+ },
+ {
+  "item": "2025367152",
+  "part": "europe",
+  "title": "Danubius fluminum europaeorum princeps : secundum naturalem suum cursum pontes, stationes, et accessoria flumina una cum intimatione ubi et quinam eorum navigabilia. Nec non omnia finissima reona principatur, provincias, dynastias, urbes, et paoos proximos quos alluita fonte ad ostia. Ex optimis fam vetustis quam recentioribus geographorum monumentis sedulo",
+  "published": [
+   "Ulmae : sumptibus Matthai Wagner, 1685."
+  ],
+  "makers": [
+   "krauss, johann ulrich",
+   "wagner, mattias",
+   "willius p."
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6032:g6032d:ct012105/full/!7000,7000/0/default.jpg",
+  "sha256": "eafe7dd75970de96c5265df3d6c503cd967bb666fa856791b6af67ef7d57a9c5",
+  "crop": null,
+  "covers": [
+   [
+    4010,
+    2222,
+    312,
+    44,
+    "ANNO CHRISTI CIƆ IƆ C LXXXV"
+   ]
+  ]
+ },
+ {
+  "item": "89696524",
+  "part": "europe",
+  "title": "La Russie Noire ou Polonaise : qui comprend les provinces de la Russie Noire de Volhynie et de Podolie divisées en leurs palatinats : vulgairement connües sous le nom d'Vkraine ou Pays de Cosaques",
+  "published": [
+   "[Paris? : s.n., 1674]"
+  ],
+  "makers": [
+   "sanson, guillaume"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7100:g7100:ct003504/full/full/0/default.jpg",
+  "sha256": "e02976deafcd327337d23c070ea4cee1a0141639a473cddc65f2c4770fe5314d",
+  "crop": null,
+  "covers": [
+   [
+    3220,
+    1135,
+    165,
+    70,
+    "1674"
+   ]
+  ]
+ },
+ {
+  "item": "92680589",
+  "part": "europe",
+  "title": "Helvetia Tredecim Statibus Liberis, quos cantones vocant, composita : una cum foe deratis & subjectis provinciis, ex probatissimis subsidiis",
+  "published": [
+   "Norimbergae : Homannianis Heredibus, 1751."
+  ],
+  "makers": [
+   "homann erben (firm)",
+   "mayer, tobias"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6040:g6040:ct002416c/full/!7000,7000/0/default.jpg",
+  "sha256": "fd2f123b4fcde08f1554474360830f5ead80c90f4d06f260885e66c0a3ad20c7",
+  "crop": [
+   120,
+   60,
+   6710,
+   5400
+  ],
+  "covers": [
+   [
+    738,
+    1252,
+    150,
+    70,
+    "A. 1751"
+   ]
+  ]
+ },
+ {
+  "item": "88690943",
+  "part": "europe",
+  "title": "Novai︠a︡ karta Rossīĭskoĭ Imperīi razdi︠e︡lennai︠a︡ na nami︠e︡stnichestva : sochinennai︠a︡ 1786",
+  "published": [
+   "[Saint Petersburg? : s.n., 1786]"
+  ],
+  "makers": [],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7000:g7000:mf000069/full/!7000,7000/0/default.jpg",
+  "sha256": "4a12d0db634f1a1b90e1f144777727faf9e12abdd80655f9eaaf2fd64b93a433",
+  "crop": null,
+  "covers": [
+   [
+    4000,
+    580,
+    72,
+    56,
+    "1786"
+   ],
+   [
+    6922,
+    3398,
+    62,
+    36,
+    "pencilled 1786"
+   ]
+  ]
+ },
+ {
+  "item": "2017585646",
+  "part": "world",
+  "title": "Nova delineatio totius orbis terrarum",
+  "published": [
+   "[Leiden] : [Pieter van der Aa], [1703]"
+  ],
+  "makers": [
+   "aa, pieter van der"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct009336/full/full/0/default.jpg",
+  "sha256": "df82768c9e85386ec1026c91d110ce017dd36e1f4eb42e889242be768b792f08",
+  "crop": [
+   130,
+   110,
+   4120,
+   3110
+  ],
+  "covers": []
+ },
+ {
+  "item": "78692118",
+  "part": "world",
+  "title": "The world on Mercator's projection,",
+  "published": [
+   "Philadelphia [1817]"
+  ],
+  "makers": [
+   "Melish, John, 1771-1822",
+   "Harrison, Samuel, 1789-1818",
+   "Bridport, Hugh, 1794-approximately 1868",
+   "Murray, George, -1822"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct007148/full/!7000,7000/0/default.jpg",
+  "sha256": "f75c08560b4908db84dbcbddf47ba4b2e4514f9ba41bbab78d830e9ffe88d98c",
+  "crop": null,
+  "covers": []
+ },
+ {
+  "item": "99463787",
+  "part": "world",
+  "title": "The world",
+  "published": [
+   "1833."
+  ],
+  "makers": [
+   "Van Schaack, Mary"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct007149/full/!7000,7000/0/default.jpg",
+  "sha256": "b6cf2117983fb9eb3751f9a90e9efd6cadbe6934245b4301a43c9a5ad68cd1dc",
+  "crop": null,
+  "covers": [
+   [
+    6420,
+    5215,
+    180,
+    72,
+    "pencilled 1833"
+   ],
+   [
+    3426,
+    4626,
+    316,
+    122,
+    "January 1833"
+   ]
+  ]
+ },
+ {
+  "item": "98687103",
+  "part": "world",
+  "title": "Western New World or Hemisphere. Eastern Old World or Hemisphere",
+  "published": [
+   "[S.l., 1786]"
+  ],
+  "makers": [
+   "faden, william"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct000159/full/full/0/default.jpg",
+  "sha256": "3a606d6d8156e9933005a96560cc551ede979793ab5e38b1a9b1afd3d9e84620",
+  "crop": [
+   30,
+   1130,
+   4390,
+   4500
+  ],
+  "covers": [
+   [
+    2182,
+    5432,
+    102,
+    50,
+    "Dec. 1, 1786"
+   ]
+  ]
+ },
+ {
+  "item": "2001621056",
+  "part": "europe",
+  "title": "Europia, ěst nor ashkharhagrakan znnutʻeantsʻ : pʻoragreal i Vēnētik i Vans Srboyn Ghazaru i tʻuis merum 1235",
+  "published": [
+   "Vēnētik : i Vans Srboyn Ghazaru, 1786."
+  ],
+  "makers": [
+   "endasian, elia",
+   "vankʻ srboyn ghazaru (venice, italy)"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5700:g5700:ct011952/full/!7000,7000/0/default.jpg",
+  "sha256": "61b83792470d61a57772e32915ee19831931c0f27fbe5c0d53deccce3e92f990",
+  "crop": [
+   620,
+   250,
+   5920,
+   4520
+  ],
+  "covers": [
+   [
+    1055,
+    1282,
+    280,
+    54,
+    "Armenian numerals 1786"
+   ],
+   [
+    1138,
+    1343,
+    128,
+    54,
+    "1786"
+   ]
+  ]
+ },
+ {
+  "item": "2015591084",
+  "part": "europe",
+  "title": "Advance of the French Army to Moscow",
+  "published": [
+   "Paternoster Row [London] : Published ... by Longman, Hurst, Rees, Orme & Browne, June 4th 1813."
+  ],
+  "makers": [
+   "rees",
+   "porter, robert ker",
+   "hurst",
+   "and brown",
+   "neele, samuel john",
+   "longman",
+   "orme"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7011:g7011s:fi000087a/full/full/0/default.jpg",
+  "sha256": "27e13fa7091fdf832acbe0e429c86556e1556151a929baba8292ed78b924f6d2",
+  "crop": [
+   130,
+   60,
+   5450,
+   4980
+  ],
+  "covers": []
+ },
+ {
+  "item": "2018588039",
+  "part": "europe",
+  "title": "Übersichts-Karte der Eisenbahnen und der bedeutenderen Post- und Dampfschiff-Verbindungen in Deutschland : und den angrenzenden Ländern",
+  "published": [
+   "Berlin : Verlag der deckerschen Geheimen Ober Hofbuchdruckerei, 1855.",
+   "In Berlin : Lith. Anst. v. L. Kraatz, [1855]"
+  ],
+  "makers": [
+   "fillmore, millard",
+   "reichspostdirektion berlin"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6081:g6081p:fi000152/full/full/0/default.jpg",
+  "sha256": "4f9a361d5b95f2e2189cb5f0c91fb95d2d9e9d5ed07ff7847a787a29029b03e0",
+  "crop": null,
+  "covers": [
+   [
+    1112,
+    1050,
+    132,
+    62,
+    "1855"
+   ],
+   [
+    1886,
+    442,
+    132,
+    64,
+    "library stamp 1916"
+   ]
+  ]
+ },
+ {
+  "item": "2012590218",
+  "part": "europe",
+  "title": "Europe",
+  "published": [
+   "[Philadelphia : S. Augustus Mitchell, 1849]"
+  ],
+  "makers": [
+   "mitchell, s. augustus (samuel augustus)"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5700:g5700:ct002447/full/full/0/default.jpg",
+  "sha256": "6be698b2704ba5591b9c8595a787871d95b9b6069100e39b98e21a290732a008",
+  "crop": [
+   330,
+   250,
+   4510,
+   3580
+  ],
+  "covers": []
+ },
+ {
+  "item": "2013593217",
+  "part": "europe",
+  "title": "Europa politisch",
+  "published": [
+   "Bielefeld und Leipzig : Velhagen & Klasing, 1881."
+  ],
+  "makers": [
+   "andree, richard",
+   "velhagen & klasing (firm)"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5700:g5700:ct003865/full/full/0/default.jpg",
+  "sha256": "4fa2ac545d477bac7021ca0026d206e530b1f79b3191b6f96270e956a697befa",
+  "crop": [
+   480,
+   130,
+   5960,
+   4620
+  ],
+  "covers": []
+ },
+ {
+  "item": "2018688636",
+  "part": "europe",
+  "title": "Generalʹnai︠a︡ Karta T︠S︡arstva Polʹskago, sʺ pokazaniemʺ pochtovykhʺ i bolʹshikhʺ proi︠e︡zzhikhʺ dorogʺ, stant︠s︡iĭ i razstoi︠a︡nii︠a︡ mezhdu onymi milʹ",
+  "published": [
+   "Saint Petersburg, Russia : Military Topographical Depot, [1820]"
+  ],
+  "makers": [
+   "frolov (engraver)",
+   "russia. general staff. military topographical depot",
+   "pi︠a︡dyshev, vasiliĭ petrovich"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/public:gdc:2018688636:natl0004_00301/full/full/0/default.jpg",
+  "sha256": "ddf52eef004466570747d62cc57e1b52b3d2d633c1e7f3ca254325aa54b26062",
+  "crop": null,
+  "covers": [
+   [
+    1452,
+    1444,
+    360,
+    74,
+    "1820 года"
+   ],
+   [
+    2876,
+    1446,
+    156,
+    70,
+    "roku 1820"
+   ]
+  ]
+ },
+ {
+  "item": "2021668715",
+  "part": "world",
+  "title": "Nautical Atlas of the World, Folio 6 Recto, North Atlantic Ocean.",
+  "published": [
+   "[place of publication not identified] : [publisher not identified], 1519."
+  ],
+  "makers": [
+   "reinel, pedro, born approximately 1464",
+   "reinel, jorge, active 16th century",
+   "manuel i, king of portugal",
+   "homem, lopo, flourished",
+   "holanda, antónio de"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:18:55:7:wdl_18557:T0000001/full/!7000,7000/0/default.jpg",
+  "sha256": "88996c263273b50bd133576c91e6a40e065eacb226429a29d7c96005e3dfebc7",
+  "crop": null,
+  "covers": []
+ },
+ {
+  "item": "2021668431",
+  "part": "europe",
+  "title": "A New Depiction of the Whole of Hungary.",
+  "published": [
+   "Nuremberg : [publisher not identified], 1567."
+  ],
+  "makers": [
+   "zündt, matthias"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:06:76:1:wdl_06761:am001835/full/!7000,7000/0/default.jpg",
+  "sha256": "a60021dcceab59d3c54358b138767567f850680324804a2acce69d1bc6ad53d2",
+  "crop": null,
+  "covers": [
+   [
+    6070,
+    3670,
+    336,
+    54,
+    "M.D.LXVII"
+   ],
+   [
+    5960,
+    3872,
+    300,
+    52,
+    "1567"
+   ]
+  ]
+ },
+ {
+  "item": "2021668418",
+  "part": "europe",
+  "title": "Map of the Sea.",
+  "published": [
+   "Rome : Antoine Lafréry, 1572."
+  ],
+  "makers": [
+   "magnus, olaus"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:03:03:7:wdl_03037:001998377/full/!7000,7000/0/default.jpg",
+  "sha256": "81da7d1f6feded0ff4399b315717935418cfd4909860aff0b6cac7a123221f28",
+  "crop": null,
+  "covers": [
+   [
+    670,
+    4545,
+    215,
+    50,
+    "Anno M D LXXII"
+   ]
+  ]
+ },
+ {
+  "item": "2006627688",
+  "part": "europe",
+  "title": "Ethnographic map of the Balkan Peninsula",
+  "published": [
+   "[New York, N.Y.] : American Geographical Society of New York, c1918."
+  ],
+  "makers": [
+   "cvijić, jovan",
+   "briesemeister, william a.",
+   "american geographical society of new york"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6801:g6801e:ct001462/full/full/0/default.jpg",
+  "sha256": "049cf70ee0fda18b3b155536b9a040c22b5787b5b35186fd9aadd769f03e8aa0",
+  "crop": [
+   190,
+   243,
+   5900,
+   4890
+  ],
+  "covers": []
+ },
+ {
+  "item": "2007627460",
+  "part": "europe",
+  "title": "Austria-Hungary",
+  "published": [
+   "Chicago : Rand, McNally & Co., 1906."
+  ],
+  "makers": [
+   "rand mcnally and company"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6030:g6030:ct002033/full/!7000,7000/0/default.jpg",
+  "sha256": "c39f34eb5621f4b2a3cab032ee6910a26234f97821911293275e767cda77d678",
+  "crop": [
+   205,
+   215,
+   6600,
+   4790
+  ],
+  "covers": [
+   [
+    6493,
+    4510,
+    106,
+    52,
+    "stamp 1906"
+   ],
+   [
+    6500,
+    4572,
+    100,
+    62,
+    "handwritten 1906"
+   ]
+  ]
+ },
+ {
+  "item": "2016585175",
+  "part": "europe",
+  "title": "Ethnographical map of central & south eastern Europe",
+  "published": [
+   "[London] : War Office, [1916]"
+  ],
+  "makers": [
+   "great britain. war office. general staff. geographical section",
+   "great britain. war office"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6031:g6031e:ct012126/full/!7000,7000/0/default.jpg",
+  "sha256": "46dcb349e42053b88c0382c9c1ab71866f99a1a5be523134102723f432f3121f",
+  "crop": [
+   900,
+   480,
+   3900,
+   5900
+  ],
+  "covers": []
+ },
+ {
+  "item": "2007627462",
+  "part": "europe",
+  "title": "The Rand-McNally new library atlas map of Europe",
+  "published": [
+   "Chicago : Rand McNally & Co., 1912."
+  ],
+  "makers": [
+   "rand mcnally and company"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5700:g5700:ct002032/full/!7000,7000/0/default.jpg",
+  "sha256": "f4db35387757b1d43973189f827c95cdfce41b7671362c0aa4e0f901d82754d2",
+  "crop": null,
+  "covers": []
+ },
+ {
+  "item": "2013593009",
+  "part": "middle-east",
+  "title": "Premiere partie de la carte d'Asie : contenant la Turquie, l'Arabie, la Perse, l'Indie en deca du Gange et de la Tartarie ce qui est limitrophe de la Perse et de l'Inde",
+  "published": [
+   "A Paris : Chez l'Auteur aux Galleries du Louvre, [1751]"
+  ],
+  "makers": [
+   "anville, jean baptiste bourguignon d"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7420:g7420:ct003763/full/!7000,7000/0/default.jpg",
+  "sha256": "3c07c1f73ec1bdf1e5ae760dcc88fec741a922b6e0b1fdcc0169a990474b5e06",
+  "crop": null,
+  "covers": [
+   [
+    3680,
+    5750,
+    200,
+    72,
+    "MDCCLI"
+   ]
+  ]
+ },
+ {
+  "item": "2021668638",
+  "part": "world",
+  "title": "World Map, 1566.",
+  "published": [
+   "[place of publication not identified] : [publisher not identified], 1566."
+  ],
+  "makers": [
+   "desliens, nicolas, active"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:49:0:wdl_15490:T0000001/full/!7000,7000/0/default.jpg",
+  "sha256": "4db9fc0bbcd6deb9c7535c4cece069218e421a79cb11f2d9b10cae5651bb2dfa",
+  "crop": null,
+  "covers": []
+ },
+ {
+  "item": "2017585786",
+  "part": "world",
+  "title": "Charte vniuerselle de tovt le monde : en laqvelle plvsievrs regions representees plvs exactement qvavx precedentes & les terres novvellement descovvertes fidellement corrigees svr les dernieres relations des anglois, hollandois et avtres",
+  "published": [
+   "A Paris : Chez Melchior Tauernier, graveur et imprimeur du roy, pour les tailles douce, demē en l'Isle du palais, Ao. 1628."
+  ],
+  "makers": [
+   "danckerts, cornelis",
+   "tavernier, melchior"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct007031/full/!7000,7000/0/default.jpg",
+  "sha256": "2e2e89fd24b741c275c741050e7e7f4b6ab722f635c3c4acb61c05f268c266d9",
+  "crop": [
+   100,
+   110,
+   6800,
+   3840
+  ],
+  "covers": []
+ },
+ {
+  "item": "2018588036",
+  "part": "middle-east",
+  "title": "General-Karte des Türkischen Reiches in Europa und Asien : nebst Ungarn, Südrussland, den kaukasischen Ländern und West-Persien",
+  "published": [
+   "Berlin : Verlag von Dietrich Reimer, 1855."
+  ],
+  "makers": [
+   "dietrich reimer verlag (berlin, germany)",
+   "fillmore, millard",
+   "kiepert, heinrich"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7430:g7430:fi000154a/full/!7000,7000/0/default.jpg",
+  "sha256": "5d0be4f47102287c49380ef1cb522af0b5466acad809aa987a80ea07dd8de42a",
+  "crop": null,
+  "covers": [
+   [
+    4650,
+    4692,
+    124,
+    78,
+    "1855"
+   ],
+   [
+    5114,
+    4766,
+    82,
+    48,
+    "library stamp 1916"
+   ]
+  ]
+ },
+ {
+  "item": "2013593026",
+  "part": "middle-east",
+  "title": "Johnson's Turkey in Asia : Persia Arabia &c",
+  "published": [
+   "[New York] : Johnson and Ward, [1864]"
+  ],
+  "makers": [
+   "johnson and ward"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7420:g7420:ct003764/full/!7000,7000/0/default.jpg",
+  "sha256": "0bea46396789d636ab6a49a3af3a0bc71abe6d370fbf4b648e66af1ef22c3fe4",
+  "crop": [
+   440,
+   390,
+   6310,
+   4640
+  ],
+  "covers": []
+ },
+ {
+  "item": "2013593034",
+  "part": "middle-east",
+  "title": "The Eastern question in Europe and Asia",
+  "published": [
+   "London : Edward Stanford, 1886."
+  ],
+  "makers": [
+   "edward stanford ltd"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7420:g7420:ct003773/full/!7000,7000/0/default.jpg",
+  "sha256": "e4bbb567adb669f43c47289950279ca7c358004d2979ea9b19f8bcfd4f8cc245",
+  "crop": null,
+  "covers": [
+   [
+    5930,
+    4628,
+    520,
+    74,
+    "January 1, 1886"
+   ],
+   [
+    6484,
+    4586,
+    274,
+    150,
+    "library stamp"
+   ]
+  ]
+ },
+ {
+  "item": "2022590160",
+  "part": "middle-east",
+  "title": "Map of Armenia and adjacent countries",
+  "published": [
+   "London : Edward Stanford, 1901."
+  ],
+  "makers": [
+   "lynch, h. f. b. (harry finnis blosse)",
+   "edward stanford ltd",
+   "oswald, felix",
+   "shawe, w."
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7150:g7150:ct011940/full/!7000,7000/0/default.jpg",
+  "sha256": "e98319bbb751eacc5830b1e8c0e561ee0af98dc1e262c8cfd6b8b1c78f5034af",
+  "crop": [
+   130,
+   380,
+   6790,
+   3960
+  ],
+  "covers": [
+   [
+    1080,
+    798,
+    122,
+    56,
+    "1901"
+   ]
+  ]
+ },
+ {
+  "item": "2010593205",
+  "part": "middle-east",
+  "title": "Ana Vatan : [Turkey]",
+  "published": [
+   "İstanbul : Kitaphane-yi Sûdî., 1927."
+  ],
+  "makers": [
+   "kitaphane-yi sûd"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7431:g7431f:ct003172/full/!7000,7000/0/default.jpg",
+  "sha256": "3488f90d4e1d788b3305527046928770dfc97a9c9a7b694ed956c6f1a44163d1",
+  "crop": [
+   0,
+   60,
+   7000,
+   4395
+  ],
+  "covers": [
+   [
+    1388,
+    4386,
+    136,
+    52,
+    "١٩٢٧ (1927)"
+   ]
+  ]
+ },
+ {
+  "item": "80695244",
+  "part": "middle-east",
+  "title": "Boundary between Turkey and Armenia : as determined by Woodrow Wilson, president of the United States of America",
+  "published": [
+   "[Washington? D.C. : s.n.], 1920."
+  ],
+  "makers": [
+   "united states. department of state",
+   "martin, lawrence",
+   "wilson, woodrow",
+   "geological survey (u.s.). topographic branch"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7431:g7431f:ct000197/full/!7000,7000/0/default.jpg",
+  "sha256": "1fb437c3e05aa932c2c8e2c799cddc618721e5084dddee9e429763b5e5d0fd66",
+  "crop": [
+   60,
+   30,
+   6900,
+   6800
+  ],
+  "covers": [
+   [
+    6190,
+    6600,
+    130,
+    84,
+    "pencilled 1919"
+   ]
+  ]
+ },
+ {
+  "item": "2005625331",
+  "part": "africa",
+  "title": "L'Afrique, ou Lybie ulterieure : ou font le Saara, or desért, le pays des Negres, la Guinee, et les pays circonv., tirée en partie de Sanut, et de l'Arabe du Nubie : en partie de diverses cartes veues, jusques a present : la coste de Negres, et Guinee, &c. est apres les observations de Samuel Blomart",
+  "published": [
+   "A Paris : Chez l'autheur, 1679."
+  ],
+  "makers": [
+   "somer, j.",
+   "sanson, nicolas"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8735:g8735:ct001449/full/!7000,7000/0/default.jpg",
+  "sha256": "c986d441627b300efd45ba06455893d649016af45ad7a428136f185e12f748cc",
+  "crop": [
+   230,
+   170,
+   6460,
+   4040
+  ],
+  "covers": [
+   [
+    5596,
+    3902,
+    184,
+    90,
+    "1679"
+   ]
+  ]
+ },
+ {
+  "item": "2009583841",
+  "part": "africa",
+  "title": "A map shewing the progress of, discovery & improvement, in the geography of North Africa",
+  "published": [
+   "[S.l. : s.n.], 1798."
+  ],
+  "makers": [
+   "rennell, james"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8220:g8220:ct002741/full/!7000,7000/0/default.jpg",
+  "sha256": "9f22f65a9b5de4b30c9e2e9eda65a2b28fab86a27a085b02836ac4b30ae86509",
+  "crop": [
+   150,
+   180,
+   6700,
+   3880
+  ],
+  "covers": [
+   [
+    5905,
+    952,
+    164,
+    96,
+    "1798"
+   ]
+  ]
+ },
+ {
+  "item": "2010587000",
+  "part": "africa",
+  "title": "Charte von Africa : nach den neuesten astronomischen Beobachtungen und Reisen berichtiget und gezeichnet",
+  "published": [
+   "Weimar : Geograph. Instituts, 1804."
+  ],
+  "makers": [
+   "reinecke, j. c. m. (johann christoph matthias)"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8200:g8200:ct002740/full/!7000,7000/0/default.jpg",
+  "sha256": "fa1a9392e9278cb4a54e0d96955882be09d3426bf3738930f2eae507b91f4aca",
+  "crop": null,
+  "covers": [
+   [
+    2200,
+    5106,
+    296,
+    90,
+    "September 1804"
+   ],
+   [
+    2056,
+    5304,
+    194,
+    88,
+    "1804"
+   ]
+  ]
+ },
+ {
+  "item": "2005625320",
+  "part": "africa",
+  "title": "Carte de l'Afrique",
+  "published": [
+   "Paris : chez Chles. Simonneau, 1820."
+  ],
+  "makers": [
+   "brué, adrien hubert"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8200:g8200:ct001194/full/full/0/default.jpg",
+  "sha256": "654d45e97468d1f4a2b2651fc6d41b0ad309157113738bb659cdaccb44c46c15",
+  "crop": null,
+  "covers": [
+   [
+    1044,
+    4284,
+    128,
+    74,
+    "Janvier 1820"
+   ]
+  ]
+ },
+ {
+  "item": "2005625334",
+  "part": "africa",
+  "title": "A language map of Africa",
+  "published": [
+   "London : Stanford's Geogl. Estabt., 1883."
+  ],
+  "makers": [
+   "cust, robert needham",
+   "ravenstein, ernst georg"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8201:g8201e:ct001441/full/!7000,7000/0/default.jpg",
+  "sha256": "ac9b21e9b75d293ffcc203070dddc3a574ad5122bcb09eef90f36b93bbf98659",
+  "crop": null,
+  "covers": [
+   [
+    1112,
+    5504,
+    266,
+    98,
+    "1883"
+   ]
+  ]
+ },
+ {
+  "item": "2011594799",
+  "part": "africa",
+  "title": "Die Deutschen und Britischen Schutzgebiete und Interessenspharen in Aequatorial-Ost-Afrika : nach den Vereinbarungen vom Juni 1890",
+  "published": [
+   "Berlin : Dietrich Reimer, 1890"
+  ],
+  "makers": [
+   "sprigade, paul",
+   "dietrich reimer verlag (berlin, germany)",
+   "kraatz, leopold",
+   "kiepert, richard"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8440:g8440:ct003505/full/!7000,7000/0/default.jpg",
+  "sha256": "09df329e05745e62cd94cb1abaf3ef1ab2975f1600416ccdd6c97f81c237907e",
+  "crop": [
+   60,
+   0,
+   6880,
+   5455
+  ],
+  "covers": [
+   [
+    2172,
+    274,
+    160,
+    80,
+    "1. Juli 1890"
+   ],
+   [
+    5543,
+    283,
+    146,
+    64,
+    "Juni 1890"
+   ]
+  ]
+ },
+ {
+  "item": "2009582410",
+  "part": "africa",
+  "title": "South Africa",
+  "published": [
+   "Boston : Geo. H. Walker & Co., 1899."
+  ],
+  "makers": [
+   "geo. h. walker & co"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8500:g8500:ct003079/full/full/0/default.jpg",
+  "sha256": "e7de94da0ec69ad3cbfb53e26f5caf9fdd28e32d3146982d176559ca36e39c25",
+  "crop": [
+   360,
+   370,
+   6150,
+   4980
+  ],
+  "covers": [
+   [
+    5620,
+    5248,
+    135,
+    72,
+    "Copyright 1899"
+   ]
+  ]
+ },
+ {
+  "item": "2013590282",
+  "part": "africa",
+  "title": "The Anglo-Egyptian Sudan",
+  "published": [
+   "[London] : War Office, 1904."
+  ],
+  "makers": [
+   "great britain. war office. general staff. geographical section",
+   "great britain. war office. intelligence division"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8310:g8310:ct011330/full/!7000,7000/0/default.jpg",
+  "sha256": "e10944bb98bc8f6b38ce03c8413684fe6d47be05422d978a41ccf122a87ffdfd",
+  "crop": [
+   360,
+   350,
+   5110,
+   5850
+  ],
+  "covers": [
+   [
+    1896,
+    704,
+    190,
+    82,
+    "May 1904"
+   ],
+   [
+    1712,
+    1228,
+    126,
+    76,
+    "stamp 1907"
+   ]
+  ]
+ },
+ {
+  "item": "2006627705",
+  "part": "central-south-asia",
+  "title": "Perse, Kaboul, Beloutchistan et Pendjab",
+  "published": [
+   "[S.l. : Dufour et Duvotenay, 1840]"
+  ],
+  "makers": [
+   "duvotenay, th. (thunot)"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7620:g7620:ct001142/full/full/0/default.jpg",
+  "sha256": "bf666be14c882eca8e64552bc8110bfa8174107d805e36bf32fdf016a38ee916",
+  "crop": [
+   360,
+   430,
+   4100,
+   3010
+  ],
+  "covers": []
+ },
+ {
+  "item": "96687096",
+  "part": "africa",
+  "title": "Gvinea propria, nec non Nigritiae vel Terrae Nigrorvm maxima pars : geographis hodiernis dicta utraq[ue] Aethiopia inferior, & hujus quidem pars australis",
+  "published": [
+   "Norimb[ergæ] : Homannianorum Heredum, 1743."
+  ],
+  "makers": [
+   "anville, jean baptiste bourguignon d",
+   "marchais, r. de",
+   "homann erben (firm)"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8735:g8735:ct000313/full/full/0/default.jpg",
+  "sha256": "8bc482d2e5c8e6e8a98bc35e6e5b1df956c4b6b11690960b322eb1bec2a4b7dd",
+  "crop": [
+   0,
+   0,
+   6608,
+   6072
+  ],
+  "covers": [
+   [
+    2915,
+    282,
+    215,
+    68,
+    "A. 1743 left"
+   ],
+   [
+    6118,
+    282,
+    180,
+    68,
+    "A. 1743 right"
+   ]
+  ]
+ },
+ {
+  "item": "2009583840",
+  "part": "africa",
+  "title": "A Map of part of Africa : drawn by the latest authorities to illustrate the narrative of Captain James Riley",
+  "published": [
+   "New York : [s.n.], 1816."
+  ],
+  "makers": [
+   "riley, james",
+   "eddy, john h. (john hartshorne)"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8200:g8200:ct002739/full/full/0/default.jpg",
+  "sha256": "fa89707df359295c5a09986447ef159797ef89d9eca4c5b4c49d5e8d8ecf5ef2",
+  "crop": null,
+  "covers": [
+   [
+    885,
+    5360,
+    114,
+    60,
+    "1816"
+   ]
+  ]
+ },
+ {
+  "item": "2016431301",
+  "part": "africa",
+  "title": "YaʼItyop̣yā kārtā : Moʻā ʼanbasā zaʼemnagada Yehudā",
+  "published": [
+   "[Addis Ababa?] : Papazian, 1923."
+  ],
+  "makers": [
+   "papazian, kh. b."
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8330:g8330:ct002308/full/!7000,7000/0/default.jpg",
+  "sha256": "0f99bb25fc33f8767fe2b8fc17098a088a4150ba185456e89e5ed0066ab8a31d",
+  "crop": null,
+  "covers": []
+ },
+ {
+  "item": "2013593206",
+  "part": "central-south-asia",
+  "title": "L'Inde de ç̧à et de là le Gange ou est l'Empire du Grand Mogol et pays circonvoisins tirée de purchas et de diverses relations les plus nouvelles",
+  "published": [
+   "A Paris : Chez Pierre Mariette, rue St. Iacques a l'Esperance, 1654."
+  ],
+  "makers": [
+   "somer, j.",
+   "sanson, nicolas",
+   "mariette, pierre"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7650:g7650:ct003848/full/full/0/default.jpg",
+  "sha256": "ace6b20bb5e2cbe4c7e331918b01a05685fad02777ee0b9424b07ef913af2783",
+  "crop": null,
+  "covers": [
+   [
+    5642,
+    1416,
+    176,
+    74,
+    "1654"
+   ]
+  ]
+ },
+ {
+  "item": "99446168",
+  "part": "central-south-asia",
+  "title": "Carte de Tartarie",
+  "published": [
+   "[S.l.], 1706."
+  ],
+  "makers": [
+   "l'isle, guillaume de"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7270:g7270:mf000003/full/!7000,7000/0/default.jpg",
+  "sha256": "372dccdc06c5706fa82d2400fc6e9d40ff76632f38d7ce5ba5506d3390fb8929",
+  "crop": [
+   500,
+   130,
+   5960,
+   4500
+  ],
+  "covers": [
+   [
+    1260,
+    4046,
+    106,
+    66,
+    "1706"
+   ]
+  ]
+ },
+ {
+  "item": "2018588009",
+  "part": "central-south-asia",
+  "title": "The marches of the British armies, in the peninsula of India during the campaigns of 1790 and 1791",
+  "published": [
+   "[London] : Published by J. Rennell, Feb. 21 1792."
+  ],
+  "makers": [
+   "rennell, james",
+   "fillmore, millard",
+   "beatson, alexander"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7651:g7651s:fi000208/full/!7000,7000/0/default.jpg",
+  "sha256": "f57b2f438182e2e802b71762247ace5f6755c1c8eaec34305d049beb4cb785c8",
+  "crop": null,
+  "covers": [
+   [
+    670,
+    3956,
+    316,
+    80,
+    "1790, and 1791"
+   ],
+   [
+    3826,
+    4684,
+    132,
+    50,
+    "Feb. 21, 1792"
+   ]
+  ]
+ },
+ {
+  "item": "2004629160",
+  "part": "central-south-asia",
+  "title": "A new & accurate map of Persia, with the adjacent countries : drawn from the most approved modern maps &c, the whole being regulated by astronl. observations",
+  "published": [
+   "[S.l. : s.n., 1747]"
+  ],
+  "makers": [
+   "bowen, emanuel"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7620:g7620:ct001185/full/full/0/default.jpg",
+  "sha256": "06af8a67388b6fedd4910fa1ffd36cd2e5e7526594fdb01339f7f5df56708176",
+  "crop": [
+   290,
+   325,
+   5110,
+   4150
+  ],
+  "covers": []
+ },
+ {
+  "item": "2004629229",
+  "part": "central-south-asia",
+  "title": "Afghanistan : a map",
+  "published": [
+   "New York : Jackson & Wyndham, 1879."
+  ],
+  "makers": [
+   "jackson, p.",
+   "wyndham, w."
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7630:g7630:ct001158/full/full/0/default.jpg",
+  "sha256": "d615d5bceb8ef8a4deccd468826f2c88d350d9f061127ff5c92565b39de6d77b",
+  "crop": null,
+  "covers": [
+   [
+    5538,
+    5922,
+    250,
+    78,
+    "1879"
+   ],
+   [
+    5812,
+    434,
+    96,
+    44,
+    "in the year 1878"
+   ]
+  ]
+ },
+ {
+  "item": "2006458642",
+  "part": "central-south-asia",
+  "title": "A general map of China Chinese-Tartary & Tibet",
+  "published": [
+   "New York : Published by John P. Haven, 1834"
+  ],
+  "makers": [
+   "gützlaff, karl friedrich august",
+   "friend, norman m.",
+   "haven, john preston",
+   "stodart & currier",
+   "anville, jean baptiste bourguignon d"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7820:g7820:ct005060/full/!7000,7000/0/default.jpg",
+  "sha256": "1f53057c2d5153712f08196025bfa3208e3a9491fbffcf7449b228b5832a7846",
+  "crop": null,
+  "covers": [
+   [
+    3016,
+    962,
+    126,
+    50,
+    "1834"
+   ]
+  ]
+ },
+ {
+  "item": "2004629161",
+  "part": "central-south-asia",
+  "title": "Afghanistan",
+  "published": [
+   "[England] : War Office, 1912."
+  ],
+  "makers": [
+   "great britain. war office. general staff. geographical section"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7630:g7630:ct001184/full/full/0/default.jpg",
+  "sha256": "5792dc493d97abb3cd13e597490eb8ba3f71dcdfe347cda2a29c76710f9e819c",
+  "crop": [
+   545,
+   300,
+   5000,
+   4320
+  ],
+  "covers": []
+ },
+ {
+  "item": "gm71005210",
+  "part": "east-southeast-asia",
+  "title": "Nihon kaisan chōrikuzu",
+  "published": [
+   "Edo : Sagamiya Tahē, Genroku 4 [1691]"
+  ],
+  "makers": [
+   "sagamiya, tah",
+   "ishikawa, tomonobu"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7960:g7960:ct011914/full/!7000,7000/0/default.jpg",
+  "sha256": "708a5a8046e7acc418cac8748f7b5bf4043bde62bed9665b548d44a83130dac1",
+  "crop": null,
+  "covers": [
+   [
+    36,
+    2616,
+    54,
+    200,
+    "元禄四辛未年 (1691)"
+   ]
+  ]
+ },
+ {
+  "item": "2006629393",
+  "part": "east-southeast-asia",
+  "title": "L'Empire de la Chine pour servir a L'histoire générale des voyages",
+  "published": [
+   "[Le Haye : P. de Hondt], 1748."
+  ],
+  "makers": [
+   "bellin, jacques nicolas"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7820:g7820:ct004972/full/full/0/default.jpg",
+  "sha256": "b381ad5a5ae45b53088e925ff66dd59ae9eb24820175a75685d7e8cbd9ddd833",
+  "crop": null,
+  "covers": [
+   [
+    5650,
+    3960,
+    145,
+    76,
+    "1748"
+   ]
+  ]
+ },
+ {
+  "item": "2006629414",
+  "part": "east-southeast-asia",
+  "title": "Chinese empire and Japan",
+  "published": [
+   "[Brattleboro, VT : J. Greenleaf, 1840]"
+  ],
+  "makers": [
+   "greenleaf, j. (jeremiah)"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7820:g7820:ct005079/full/full/0/default.jpg",
+  "sha256": "d62b17c11860e89cd40fb1e8c6737825214bcc8f701388dc36e7318f282e2786",
+  "crop": null,
+  "covers": []
+ },
+ {
+  "item": "2013585226",
+  "part": "east-southeast-asia",
+  "title": "Carta hydrographica y chorographica de las Yslas Filipinas : dedicada al Rey Nuestro Señor por el Mariscal d. Campo D. Fernando Valdes Tamon Cavallo del Orden de Santiago de Govor. Y Capn",
+  "published": [
+   "Manila : [publisher not identified], 1734."
+  ],
+  "makers": [
+   "bagay, nicolás de la cruz",
+   "murillo velarde, pedro"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8060:g8060:ct003137/full/!7000,7000/0/default.jpg",
+  "sha256": "4f15ad1acceb7cb5b0ca98a3b230b5500361bcb287e5dffedd96a4822dda03dd",
+  "crop": null,
+  "covers": [
+   [
+    4934,
+    1774,
+    90,
+    56,
+    "1734"
+   ]
+  ]
+ },
+ {
+  "item": "2001621055",
+  "part": "east-southeast-asia",
+  "title": "Asia, ěst nor ashkharhagrakan znnutʻeantsʻ : pʻoragreal i Vēnētik i Vans Srboyn Ghazaru i tʻuis merum 1236",
+  "published": [
+   "Vēnētik : i Vans Srboyn Ghazaru, 1787."
+  ],
+  "makers": [
+   "vankʻ srboyn ghazaru (venice, italy)",
+   "endasian, elia"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7400:g7400:ct000486/full/!7000,7000/0/default.jpg",
+  "sha256": "e0f13c13e984a81a8eaa85984fa446319392cf5ffb815f9428e8694c6c2d4ff2",
+  "crop": null,
+  "covers": [
+   [
+    1072,
+    3990,
+    220,
+    54,
+    "Armenian numerals 1787"
+   ],
+   [
+    1096,
+    4050,
+    94,
+    54,
+    "1787"
+   ]
+  ]
+ },
+ {
+  "item": "80691918",
+  "part": "east-southeast-asia",
+  "title": "Shinkoku Dai Nihon zenzu",
+  "published": [
+   "Ōsaka : Kawachiya Kihē, Genji 2 [1865]"
+  ],
+  "makers": [
+   "matsukawa, hanzan",
+   "nagakubo, sekisui",
+   "okamoto, chikusō",
+   "kawachiya, kih"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7961:g7961p:ct011931/full/!7000,7000/0/default.jpg",
+  "sha256": "8fd4be98c1834b1552a1a034afd722392e4d1a93af8c492875d3642b9d313f2c",
+  "crop": [
+   0,
+   40,
+   5690,
+   4270
+  ],
+  "covers": [
+   [
+    5104,
+    2766,
+    50,
+    190,
+    "安永乙未 (1775), preface"
+   ],
+   [
+    5004,
+    3476,
+    60,
+    250,
+    "元治乙丑二年 (1865)"
+   ]
+  ]
+ },
+ {
+  "item": "2004629236",
+  "part": "east-southeast-asia",
+  "title": "Map of Korea and Manchuria",
+  "published": [
+   "Washington, D.C. : National Geographic Society, [1904]"
+  ],
+  "makers": [
+   "norris peters co",
+   "national geographic society (u.s.)",
+   "united states. adjutant-general's office. military information division"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7900:g7900:ct001325/full/!7000,7000/0/default.jpg",
+  "sha256": "866109e5c6f1f0646984b2edfed326d4aafee97127e4fcfc526f327278fd94c8",
+  "crop": [
+   20,
+   300,
+   5700,
+   6560
+  ],
+  "covers": [
+   [
+    2296,
+    6462,
+    190,
+    46,
+    "February, 1904"
+   ]
+  ]
+ },
+ {
+  "item": "2006458852",
+  "part": "east-southeast-asia",
+  "title": "China",
+  "published": [
+   "Boston : Geo. H. Walker, c1900."
+  ],
+  "makers": [
+   "geo. h. walker & co"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7820:g7820:ct005356/full/full/0/default.jpg",
+  "sha256": "90c3e24f07f2979ccc03a814af23c98633639f74112bd5ede58e603d0d7b2463",
+  "crop": [
+   255,
+   318,
+   5150,
+   6365
+  ],
+  "covers": [
+   [
+    866,
+    888,
+    118,
+    60,
+    "Copyright 1900"
+   ],
+   [
+    980,
+    368,
+    195,
+    86,
+    "stamp 1900"
+   ]
+  ]
+ },
+ {
+  "item": "2017585830",
+  "part": "americas",
+  "title": "Le novveav monde descovvert et illvstre de nostre temps",
+  "published": [
+   "A Paris : Chez Guillaume Chaudiere, ruë S. Iaques, à l'enseigne du temps & de l'Homme Sauuge, 1581."
+  ],
+  "makers": [
+   "thevet, andré",
+   "lessing j. rosenwald collection (library of congress)",
+   "chaudière, guillaume"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3290:g3290:ct007017/full/full/0/default.jpg",
+  "sha256": "c67cf9a2838138bcf5fe6dcc43b1731471de6dbfe601c1f86f51349c95e30f7b",
+  "crop": [
+   130,
+   0,
+   5400,
+   4355
+  ],
+  "covers": []
+ },
+ {
+  "item": "2021668301",
+  "part": "americas",
+  "title": "New Map of the Wonderful, Large and Rich Land of Guiana.",
+  "published": [
+   "Amsterdam : [publisher not identified], 1598."
+  ],
+  "makers": [
+   "hondius, jodocus"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:00:16:5:wdl_00165:cart170410/full/!7000,7000/0/default.jpg",
+  "sha256": "ca4e324b37b97c647c01c0d1a2cc43eb13237f6aab0a20a46a487b0890b0c96d",
+  "crop": [
+   900,
+   280,
+   5850,
+   4230
+  ],
+  "covers": [
+   [
+    5910,
+    854,
+    510,
+    72,
+    "1594. 95 ende 1596"
+   ]
+  ]
+ },
+ {
+  "item": "96686646",
+  "part": "americas",
+  "title": "Americae nova descriptio",
+  "published": [
+   "[London? : A. Seile], 1663."
+  ],
+  "makers": [
+   "vaughan, robert",
+   "seile, anne"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3290:g3290:ct007255/full/full/0/default.jpg",
+  "sha256": "d7261a74763241936f024634ef029093c64c998887fcd33d0948382a6f18ef3e",
+  "crop": [
+   130,
+   180,
+   5080,
+   4110
+  ],
+  "covers": [
+   [
+    530,
+    712,
+    198,
+    114,
+    "1663"
+   ]
+  ]
+ },
+ {
+  "item": "2021668652",
+  "part": "americas",
+  "title": "Geographical Map of New France Made by Mr. de Champlain of Saintonge, Ordinary Captain for the King's Navy.",
+  "published": [
+   "Paris : Jean Berjon, 1612."
+  ],
+  "makers": [
+   "pelletier, david",
+   "champlain, samuel de"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:55:5:wdl_15555:3816241/full/!7000,7000/0/default.jpg",
+  "sha256": "b7bcf49f46ed35acfa85bf275ed761b41f4417fe14c9ee2b0094539f53cc739d",
+  "crop": null,
+  "covers": [
+   [
+    6710,
+    302,
+    95,
+    56,
+    "faict len 1612"
+   ]
+  ]
+ },
+ {
+  "item": "97683511",
+  "part": "americas",
+  "title": "L'Amerique divisée en ses principales parties où sont distingués les uns des autres les estats : selon quils appartiennent presentement aux differents souverains de l'Europe : dressée sur les relations les plus recentes et rectifiées sur les dernieres observations",
+  "published": [
+   "A Lyon : Chez Daudet, grande rue merciere, M.D. CC. LII [1752]"
+  ],
+  "makers": [
+   "bailleul, nicolas",
+   "daudet, jean-louis"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3290:g3290:ct007301/full/!7000,7000/0/default.jpg",
+  "sha256": "f21b8808b5950e1c63e22c6cbaf6de9830d11cb679f81f1792012a1c9b389911",
+  "crop": null,
+  "covers": [
+   [
+    1340,
+    1968,
+    272,
+    68,
+    "M.DCC.LII"
+   ]
+  ]
+ },
+ {
+  "item": "2003684535",
+  "part": "americas",
+  "title": "Mapa de una parte de la America Meridional en que se manifiestan los paises pertenecientes al Nuebo Reyno de Granada y Capitania General de Caracas de los dominios de nuestro muy augusto soberano que confinan con los establecimientos de su magestad fidelisima para acompañar a la relacion sobre las operaciones executadas en la demarcacion de limites por la quarta partida de divicion",
+  "published": [
+   "1783."
+  ],
+  "makers": [
+   "requena, francisco"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5200:g5200:lh001007/full/!7000,7000/0/default.jpg",
+  "sha256": "b4fb45f1e3e3e1d3f5eb6274fef8be852401450bd5d6429f85798ecda21faef9",
+  "crop": null,
+  "covers": [
+   [
+    5656,
+    4990,
+    134,
+    74,
+    "Abril de 1783"
+   ]
+  ]
+ },
+ {
+  "item": "98687132",
+  "part": "americas",
+  "title": "Auswanderer-Karte und Wegweiser nach Nordamerika",
+  "published": [
+   "Stuttgart : J.B. Metzler'schen Buchh., 1853."
+  ],
+  "makers": [
+   "zimmermann, gotthelf"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3701:g3701e:ct000244/full/!7000,7000/0/default.jpg",
+  "sha256": "f2824de357823b5931f97227ccbadd4b3bcd92161a48603ced42b6637f365cc8",
+  "crop": null,
+  "covers": [
+   [
+    5764,
+    5114,
+    136,
+    76,
+    "1853"
+   ]
+  ]
+ },
+ {
+  "item": "2008622175",
+  "part": "americas",
+  "title": "Map of the United States of America : with the contiguous British & Spanish possessions",
+  "published": [
+   "Philadelphia : John Melish, 1820."
+  ],
+  "makers": [
+   "melish, john",
+   "vallance, j. (john)",
+   "tanner, henry schenck"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3700:g3700:ct002320/full/!7000,7000/0/default.jpg",
+  "sha256": "89bb8b250cf6cb6d5583469bb6e229d4feedffe4c7d7fcb98abdcc12906e860a",
+  "crop": null,
+  "covers": [
+   [
+    6206,
+    3318,
+    84,
+    54,
+    "June 1820"
+   ]
+  ]
+ },
+ {
+  "item": "2021668722",
+  "part": "oceania",
+  "title": "South Sea. Pacific Ocean",
+  "published": [
+   "[place of publication not identified] : [publisher not identified], 1622."
+  ],
+  "makers": [
+   "gerritsz, hessel"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:18:56:4:wdl_18564:T0000001/full/!7000,7000/0/default.jpg",
+  "sha256": "224c86d78c428f1bff49a55b6f28e03e6b82f5d53acf2261743d59d706cc2164",
+  "crop": null,
+  "covers": [
+   [
+    668,
+    4404,
+    282,
+    82,
+    "CIƆ IƆC XXII"
+   ]
+  ]
+ },
+ {
+  "item": "2021668444",
+  "part": "oceania",
+  "title": "A Chart of Part of the Sea Coast of New South Wales on the East Coast of New Holland from Cape Palmerston to Cape Flattery.",
+  "published": [
+   "[place of publication not identified] : [publisher not identified], 1771."
+  ],
+  "makers": [
+   "cook, james"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:06:77:5:wdl_06775:am005458/full/!7000,7000/0/default.jpg",
+  "sha256": "14438810cb33451f8d57ed38c9f90f2ae4fcae995e42aa29bbd47b27687d967f",
+  "crop": [
+   510,
+   390,
+   5975,
+   4110
+  ],
+  "covers": [
+   [
+    1816,
+    1180,
+    190,
+    114,
+    "1770"
+   ]
+  ]
+ },
+ {
+  "item": "2003627047",
+  "part": "oceania",
+  "title": "Map of the Hawaiian Islands",
+  "published": [
+   "[S.l.], 1876."
+  ],
+  "makers": [
+   "giles, h."
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd438:g4380:g4380:ct001051/full/!7000,7000/0/default.jpg",
+  "sha256": "e946db5b1ca957ac9fec3f6b07e09f7f8faad978a123549bc85e192eec9fa645",
+  "crop": null,
+  "covers": [
+   [
+    1804,
+    2776,
+    122,
+    70,
+    "1876"
+   ]
+  ]
+ },
+ {
+  "item": "2021668700",
+  "part": "middle-east",
+  "title": "Representation of the Turkish Empire.",
+  "published": [
+   "[place of publication not identified] : [publisher not identified], 1570."
+  ],
+  "makers": [
+   "gastaldi, giacomo",
+   "ortelius, abraham"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:57:7:wdl_17577:59/full/!7000,7000/0/default.jpg",
+  "sha256": "ffd8f3f04caed636dab534b479fca348294c628f4ee2f40080ca2107dd2c4ef5",
+  "crop": null,
+  "covers": []
+ },
+ {
+  "item": "2021668689",
+  "part": "africa",
+  "title": "Fez and the Kingdom of Morocco.",
+  "published": [
+   "Amsterdam : Jodocus Hondius, 1606."
+  ],
+  "makers": [
+   "hondius, jodocus",
+   "mercator, gerhard"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:56:6:wdl_17566:239/full/!7000,7000/0/default.jpg",
+  "sha256": "99aeba02c5c2b40e334f409dc02ced68896113577f5c9b661e38a7b75c23a71f",
+  "crop": null,
+  "covers": []
+ },
+ {
+  "item": "99446212",
+  "part": "oceania",
+  "title": "The Russian discoveries from the map published by the Imperial Academy of St. Petersburg",
+  "published": [
+   "[S.l.], 1775."
+  ],
+  "makers": [],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7321:g7321s:mf000006/full/!7000,7000/0/default.jpg",
+  "sha256": "f4a3379efe267c51006226aef71c87c43553a56ceeaf7fb0a9722fa655887517",
+  "crop": null,
+  "covers": [
+   [
+    3708,
+    1402,
+    152,
+    78,
+    "March 2d, 1775"
+   ]
+  ]
+ },
+ {
+  "item": "98687123",
+  "part": "africa",
+  "title": "Cape of Good Hope",
+  "published": [
+   "[S.l.], 1842."
+  ],
+  "makers": [
+   "arrowsmith, john"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8500:g8500:ct000161/full/!7000,7000/0/default.jpg",
+  "sha256": "02492fed57e85c02ad991cc90d89dc2612caaeeb3aeb5a9f5a16159556ef8fc0",
+  "crop": [
+   0,
+   0,
+   6060,
+   4640
+  ],
+  "covers": [
+   [
+    4634,
+    4322,
+    166,
+    78,
+    "1842"
+   ]
+  ]
+ },
+ {
+  "item": "99446110",
+  "part": "africa",
+  "title": "The map of Africa by treaty",
+  "published": [
+   "London : Printed for H. M. Stationery off., by Harrison and sons, 1909."
+  ],
+  "makers": [
+   "brant, r. w. (richard william)",
+   "hertslet, edward",
+   "sherwood, h. l. (harry leslie)"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8m:g8200m:g8200m:gct00004:ca000001/full/!7000,7000/0/default.jpg",
+  "sha256": "89cc4e90634230df44d3e85a1bfb127660cbbd368c7517a038d5a7108b87a5ef",
+  "crop": [
+   150,
+   285,
+   6240,
+   6440
+  ],
+  "covers": []
+ },
+ {
+  "item": "2006627674",
+  "part": "africa",
+  "title": "A map of the Great Forest Region : showing routes of the Emin Pasha Relief Expedition, from the River Congo to the Victoria Nyanza",
+  "published": [
+   "New York : Charles Scribner's Sons, 1890."
+  ],
+  "makers": [
+   "Stanley, Henry M. (Henry Morton), 1841-1904"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8650:g8650:ct001275/full/!7000,7000/0/default.jpg",
+  "sha256": "14e3f5a1d8f6fb364a29a7162137ec6fb63fbccdc5ead4590dd510869f7d3259",
+  "crop": [
+   200,
+   150,
+   6610,
+   4765
+  ],
+  "covers": []
+ },
+ {
+  "item": "2017585680",
+  "part": "world",
+  "title": "Mappe-monde, dressé sur les observations de mrs. de l'Academie royale des sciences et quelques autres et sur les memoires les plus recens",
+  "published": [
+   "A Paris : Chez l'auteur, rue des Canettes, pres de St. Sulpice, 1700."
+  ],
+  "makers": [
+   "berey, claude auguste",
+   "l'isle, guillaume de"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct009349/full/!7000,7000/0/default.jpg",
+  "sha256": "a231e9717679214e24dd903cd6d203f8ddff56b039de96aefa36f050a6ede258",
+  "crop": [
+   120,
+   262,
+   6760,
+   4415
+  ],
+  "covers": [
+   [
+    3444,
+    4420,
+    154,
+    70,
+    "1700"
+   ]
+  ]
+ },
+ {
+  "item": "2009580102",
+  "part": "africa",
+  "title": "General map of Cairo",
+  "published": [
+   "[Cairo] : Survey of Egypt, 1920."
+  ],
+  "makers": [
+   "egypt. maṣlaḥat al-misāḥah"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8304:g8304c:ct002478/full/!7000,7000/0/default.jpg",
+  "sha256": "735457d0f6f2dca992610b20777fa7a4616cbbe481fb83ad115c7693fb1b1133",
+  "crop": [
+   400,
+   445,
+   6070,
+   4390
+  ],
+  "covers": []
+ },
+ {
+  "item": "2019589339",
+  "part": "africa",
+  "title": "The \"Daily Mail\" commercial map of Africa : the Cape-Town to Cairo route",
+  "published": [
+   "London : George Philip & Son, [1898?]"
+  ],
+  "makers": [
+   "george philip & son"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8200:g8200:ct011329/full/!7000,7000/0/default.jpg",
+  "sha256": "8fdb56956363809d21052192af1a61de2b2d71e9cc436a782364ca0ac1e3c98b",
+  "crop": null,
+  "covers": []
+ },
+ {
+  "item": "2021668541",
+  "part": "europe",
+  "title": "Geographical Map of Modern Northern Greece.",
+  "published": [
+   "Nürnberg, Germany : Homann Erben, 1770."
+  ],
+  "makers": [
+   "homann erben (firm)"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:82:1:wdl_11821:KKR-8/full/full/0/default.jpg",
+  "sha256": "e735451e4d1338066e55f675667211d8012731fbd3df6574f1e62d519778f818",
+  "crop": null,
+  "covers": [
+   [
+    6074,
+    1548,
+    294,
+    138,
+    "Ao. 1770"
+   ]
+  ]
+ },
+ {
+  "item": "2004626925",
+  "part": "europe",
+  "title": "Tableau général des Isles Britanniques : comprenant les royaumes d'A̓ngleterre et d'Ecosse sous la dénomination de Grande Bretagne, et le royaume d'I̓rlande, avec la chronologie généalogique des rois",
+  "published": [
+   "A Paris : Chez les Campions frères, mds. de̓stampes, rue St. Jacques, à la ville de Rouen, 1783."
+  ],
+  "makers": [
+   "brion de la tour, louis",
+   "campion frères"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5740:g5740:ct000418/full/!7000,7000/0/default.jpg",
+  "sha256": "d090f28279d9757c896aed29d711d55ea53fc25bffea5788e5aa019a67d3547e",
+  "crop": null,
+  "covers": [
+   [
+    4128,
+    736,
+    166,
+    82,
+    "1783"
+   ]
+  ]
+ },
+ {
+  "item": "2018588063",
+  "part": "europe",
+  "title": "Ducatus Sabaudiae, princp. Pedemontium ut et ducatus Montisferrati in suas dition. et territ. determin. cum finitinis provinciis",
+  "published": [
+   "Auguststae Vindelicorum : Prostat in officinii M. Will, 1793."
+  ],
+  "makers": [
+   "will, johann martin",
+   "fillmore, millard",
+   "walch, johannes"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5833:g5833s:fi000233/full/full/0/default.jpg",
+  "sha256": "9b5c86d4b6fbfa4028b081076f2e9455ec4a6229807db19aa4d5d17ccb030c45",
+  "crop": null,
+  "covers": [
+   [
+    5706,
+    1352,
+    188,
+    84,
+    "1793"
+   ],
+   [
+    6006,
+    5422,
+    110,
+    70,
+    "library stamp 1916"
+   ]
+  ]
+ },
+ {
+  "item": "2021668391",
+  "part": "europe",
+  "title": "Map of Sweden.",
+  "published": [
+   "[place of publication not identified] : [publisher not identified], 1797."
+  ],
+  "makers": [
+   "akrel, fredrik",
+   "hermelin, samuel gustaf benzelstierna"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:01:22:5:wdl_01225:cart325163/full/!7000,7000/0/default.jpg",
+  "sha256": "f5946e4e8aff095c2e5a35ffd4c8dbd2293b4964fc70849821bf2cf5d19f1eb6",
+  "crop": [
+   760,
+   260,
+   5890,
+   5620
+  ],
+  "covers": []
+ },
+ {
+  "item": "2004629002",
+  "part": "europe",
+  "title": "A new map of Ireland : civil and ecclesiastical",
+  "published": [
+   "London : Wm. Faden, Geographer to the King, Charing Cross ; Dublin : William Allen, 1797."
+  ],
+  "makers": [
+   "faden, william",
+   "neele, samuel john",
+   "beaufort, daniel augustus",
+   "w. allen (firm)"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5780:g5780:hl000012/full/!7000,7000/0/default.jpg",
+  "sha256": "71d6fd90d4b6f98b82f21ba397ef04fc92d4ca29665a3f594f8c5b41690b0cc5",
+  "crop": [
+   245,
+   205,
+   5300,
+   6600
+  ],
+  "covers": [
+   [
+    1256,
+    1192,
+    108,
+    60,
+    "1797"
+   ]
+  ]
+ },
+ {
+  "item": "2018588040",
+  "part": "europe",
+  "title": "Carte de l'Empire d'Allemagne, divisé en ses cercles : contenant aussi le Royaume de Bohême, la Silésie &c",
+  "published": [
+   "A Paris : Chez Basset, md. d'estampes et de papiers peints, rue Jacques, no. 670, près celle des Mathurins, 1800."
+  ],
+  "makers": [
+   "fillmore, millard",
+   "hérisson, eustache",
+   "chamouin, jean baptiste marie"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6080:g6080:fi000151/full/!7000,7000/0/default.jpg",
+  "sha256": "c613fd7cce2186368753997622714c9b5fda80ff01c898a4e2b28448535848f1",
+  "crop": null,
+  "covers": [
+   [
+    6240,
+    1350,
+    160,
+    56,
+    "1800"
+   ],
+   [
+    5705,
+    215,
+    108,
+    50,
+    "library stamp 1916"
+   ]
+  ]
+ },
+ {
+  "item": "2018588030",
+  "part": "europe",
+  "title": "Map of the seat of war in the northern part of Europe",
+  "published": [
+   "London : Published by John Stockdale, Piccadilly, 25th July 1812."
+  ],
+  "makers": [
+   "stockdale, john"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5700:g5700:fi000190r/full/!7000,7000/0/default.jpg",
+  "sha256": "e781e9ce976c0b7b5f6ad9ee27539377679374279f88d1b92320005968674000",
+  "crop": null,
+  "covers": [
+   [
+    940,
+    1170,
+    154,
+    56,
+    "25th July 1812"
+   ],
+   [
+    972,
+    1436,
+    66,
+    40,
+    "library stamp 1916"
+   ]
+  ]
+ },
+ {
+  "item": "85695467",
+  "part": "europe",
+  "title": "Wallis's New map of Europe divided into its empires kingdoms &c. : from the latest astronomical observations",
+  "published": [
+   "London : Ino. Wallis, [1814]"
+  ],
+  "makers": [
+   "wallis, j. (john)",
+   "mc intyre"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5701:g5701a:ct006151/full/!7000,7000/0/default.jpg",
+  "sha256": "130983bc1cbf804df3d406f8bcc33253d6af3d2cee6e0029b6092fb463ce71bb",
+  "crop": [
+   84,
+   105,
+   5425,
+   4515
+  ],
+  "covers": [
+   [
+    928,
+    1546,
+    80,
+    54,
+    "April 6th 1814"
+   ]
+  ]
+ },
+ {
+  "item": "2015591077",
+  "part": "europe",
+  "title": "Carta d'Italia postale, itineraria e amministrativa per uso de viaggiatori degli studenti",
+  "published": [
+   "Milano : Presso gli editori Pietro e Giuseppe Vallardi, 1851."
+  ],
+  "makers": [
+   "fillmore, millard",
+   "bordiga, giovanni battista"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6711:g6711p:fi000096/full/!7000,7000/0/default.jpg",
+  "sha256": "7e3f0c186ce5697e9c8002357271d7c43fb749aff5e456dfc60baa13d2690201",
+  "crop": null,
+  "covers": [
+   [
+    4335,
+    1385,
+    168,
+    64,
+    "1851"
+   ],
+   [
+    3750,
+    6712,
+    90,
+    50,
+    "library stamp 1916"
+   ]
+  ]
+ },
+ {
+  "item": "2018588025",
+  "part": "europe",
+  "title": "General Karte vom Preussischen Staate mit den Gränzen der Regierungs-Bezirke und landräthlichen Kreise",
+  "published": [
+   "Berlin : Bei Simon Schropp et Compagnie, 1854."
+  ],
+  "makers": [
+   "fillmore, millard",
+   "engelhardt, f. b.",
+   "bembé, wilhelm"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6080:g6080:fi000188r/full/!7000,7000/0/default.jpg",
+  "sha256": "f9e7fc09c0b3ad891a55f6bb28ad102b061535ec3b05268082c752a48427a4a3",
+  "crop": null,
+  "covers": [
+   [
+    650,
+    1216,
+    142,
+    60,
+    "1854"
+   ],
+   [
+    6345,
+    3160,
+    184,
+    60,
+    "zu Ende des Jahres 1842"
+   ],
+   [
+    6380,
+    4450,
+    116,
+    50,
+    "library stamp 1916"
+   ]
+  ]
+ },
+ {
+  "item": "2018588020",
+  "part": "europe",
+  "title": "General Karte vom europäischen Russland",
+  "published": [
+   "Weimar [Germany] : Im Verlage des geograph. Instituts, 1854."
+  ],
+  "makers": [
+   "geographisches institut (weimar, thuringia, germany)",
+   "fillmore, millard",
+   "weiland, c. f. (carl ferdinand)",
+   "roetsch, a."
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7010:g7010:fi000180r/full/!7000,7000/0/default.jpg",
+  "sha256": "80b7f1efd8ff61955d67ca739dff71034be081cab2b554cc78907520a19e3ca5",
+  "crop": null,
+  "covers": [
+   [
+    700,
+    1048,
+    165,
+    70,
+    "1854"
+   ],
+   [
+    4703,
+    6642,
+    70,
+    46,
+    "library stamp 1916"
+   ]
+  ]
+ },
+ {
+  "item": "2018588019",
+  "part": "europe",
+  "title": "Neueste General- Post- und Strassen Karte der Oesterreichischen Monarchie : mit politischer Eintheilung der einzelnen Provinzen derselben und Angabe der wichtigsten Bergwerke u. besuchtesten Mineralquellen : nebst einer bildlichen Darstellung des Monarchie-Wapens, so wie sämmtlicher Provinzial-Wapen",
+  "published": [
+   "Wien : Bei Artaria & compagie., [1854]"
+  ],
+  "makers": [
+   "fried, f. (franz)",
+   "fillmore, millard",
+   "artaria & co"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6481:g6481p:fi000183r/full/!7000,7000/0/default.jpg",
+  "sha256": "cd850383d60ac2af92ba3fc5d3326fd468a3a6eb28bad88e735781b5dffac53c",
+  "crop": null,
+  "covers": [
+   [
+    1616,
+    1762,
+    94,
+    50,
+    "im Jahre 1854"
+   ]
+  ]
+ },
+ {
+  "item": "2011593626",
+  "part": "europe",
+  "title": "Geschäfts- und Reise-Karte von Europa : mit Angabe aller Eisenbahnen, Dampfschiffslinien und Haupt Poststrassen",
+  "published": [
+   "Berlin : Verlag von Mitscher & Röstell, 1866."
+  ],
+  "makers": [
+   "könig, theophil",
+   "verlag von mitscher & röstell"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5701:g5701p:ct003549/full/!7000,7000/0/default.jpg",
+  "sha256": "043f24ed940fd2279d627beeb5d4a125cf7cda3f81fd0168a2da83861c8c060f",
+  "crop": [
+   924,
+   124,
+   6020,
+   4789
+  ],
+  "covers": []
+ },
+ {
+  "item": "99466752",
+  "part": "europe",
+  "title": "Italy",
+  "published": [
+   "New York, 1890"
+  ],
+  "makers": [
+   "charles scribner's sons"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6710:g6710:ct000373/full/!7000,7000/0/default.jpg",
+  "sha256": "ed28f48b19be97f50264bf802327babaf83c22b6b8507c067c82577175cd4c02",
+  "crop": [
+   53,
+   105,
+   5156,
+   6594
+  ],
+  "covers": []
+ },
+ {
+  "item": "99446180",
+  "part": "europe",
+  "title": "Map of the Russian Empire showing the regions of the precious metals",
+  "published": [
+   "[S.l.], 1890."
+  ],
+  "makers": [
+   "jlyne, a."
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7001:g7001h:mf000018/full/full/0/default.jpg",
+  "sha256": "6236cb7a46d2a546de8fff8239e5f957e0b8f162788cea621ee70c397ef0479c",
+  "crop": [
+   95,
+   139,
+   6173,
+   3665
+  ],
+  "covers": [
+   [
+    646,
+    3322,
+    106,
+    48,
+    "gold produced in 1890"
+   ],
+   [
+    654,
+    3450,
+    106,
+    48,
+    "silver produced in 1890"
+   ],
+   [
+    724,
+    3572,
+    106,
+    48,
+    "platinum produced in 1890"
+   ],
+   [
+    5400,
+    3400,
+    160,
+    66,
+    "library stamp"
+   ]
+  ]
+ },
+ {
+  "item": "2006636627",
+  "part": "europe",
+  "title": "Rand, McNally & Co.'s map of Europe : compiled from the latest and most authentic sources",
+  "published": [
+   "Chicago : Rand McNally Co., 1894."
+  ],
+  "makers": [
+   "rand mcnally and company"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5700:g5700:ct001974/full/!7000,7000/0/default.jpg",
+  "sha256": "210069119fdf4ee0e7dd5084fe30f8c9cd1e97a777c727d699d4f6f1eacdb63c",
+  "crop": [
+   0,
+   0,
+   5542,
+   7000
+  ],
+  "covers": [
+   [
+    1558,
+    6538,
+    76,
+    52,
+    "library stamp 1894"
+   ],
+   [
+    4998,
+    6778,
+    240,
+    30,
+    "Copyright 1890 and 1894"
+   ]
+  ]
+ },
+ {
+  "item": "99466750",
+  "part": "europe",
+  "title": "Europe",
+  "published": [
+   "New York, 1897"
+  ],
+  "makers": [
+   "century atlas co"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5700:g5700:ct000371/full/full/0/default.jpg",
+  "sha256": "5ff39177240816b565e59fe3e7e73cc8797f1a0657fd634a0428dc226695fcf8",
+  "crop": [
+   281,
+   131,
+   4551,
+   3226
+  ],
+  "covers": [
+   [
+    678,
+    1098,
+    76,
+    46,
+    "Copyright 1897"
+   ]
+  ]
+ },
+ {
+  "item": "2003627052",
+  "part": "europe",
+  "title": "Large scale map of Russia in Europe",
+  "published": [
+   "[S.l.], 1918"
+  ],
+  "makers": [
+   "c.s. hammond & company"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7000:g7000:ct001067/full/!7000,7000/0/default.jpg",
+  "sha256": "5e231afe3012ea935534ca73b2ef98e704e14772afecc5b2e5a649aafdd50305",
+  "crop": null,
+  "covers": [
+   [
+    702,
+    6446,
+    100,
+    54,
+    "Copyright 1918"
+   ]
+  ]
+ },
+ {
+  "item": "2017586294",
+  "part": "europe",
+  "title": "Russian Socialist Federated Soviet Republic 1922",
+  "published": [
+   "[Washington, D.C.?] : Reproduced by Military Intelligence Division, General Staff, U.S. Army, [1922]",
+   "© 1922"
+  ],
+  "makers": [
+   "Martin, Lawrence, 1880-1955, cartographer",
+   "United States. Department of the Army. General Staff. Military Intelligence Division, publisher"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7001:g7001f:ct007695/full/full/0/default.jpg",
+  "sha256": "968698afc1211bc341f9e46bc6c2af6f55bc71eb69bbd3df7ad97e1c6b2c3182",
+  "crop": [
+   287,
+   366,
+   2973,
+   4734
+  ],
+  "covers": [
+   [
+    2370,
+    4406,
+    220,
+    80,
+    "1922"
+   ]
+  ]
+ },
+ {
+  "item": "99466746",
+  "part": "europe",
+  "title": "Baptista Boazio's Irlandiæ c. 1606 = Irlandiæ accvrata descriptio",
+  "published": [
+   "[Antwerp : A. Ortelius, 1606]"
+  ],
+  "makers": [
+   "boazio, baptista",
+   "ortelius, abraham",
+   "vrients, jan baptista"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5780:g5780:ct000403/full/full/0/default.jpg",
+  "sha256": "21b1feb1f0b3eaa9e6a68873a2dfe8a940e20a2bd6993480a4e6d2e052c20094",
+  "crop": null,
+  "covers": []
+ },
+ {
+  "item": "2013593292",
+  "part": "middle-east",
+  "title": "Perse",
+  "published": [
+   "[Paris] : [Chez François Buisson], [1812]"
+  ],
+  "makers": [
+   "lapie, (pierre)",
+   "malte-brun, conrad",
+   "chamouin, jean baptiste marie"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7620:g7620:ct003973/full/full/0/default.jpg",
+  "sha256": "fd84f16c8c2e29bd1dbd94fa50f83ee1763f383b3216327828e0bcde9ae92590",
+  "crop": [
+   0,
+   63,
+   4122,
+   2894
+  ],
+  "covers": []
+ },
+ {
+  "item": "86694260",
+  "part": "middle-east",
+  "title": "Map of Persia and adjacent countries, for Sir John Malcolm's History of Persia",
+  "published": [
+   "London : I. Murray, 1815."
+  ],
+  "makers": [
+   "arrowsmith, aaron"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7420:g7420:ct001165/full/!7000,7000/0/default.jpg",
+  "sha256": "ea9341e475e9254939806f91bc9e7dbd3175059a626b25a8b1f3665ec54d26d4",
+  "crop": [
+   49,
+   303,
+   6916,
+   5021
+  ],
+  "covers": []
+ },
+ {
+  "item": "2014592610",
+  "part": "middle-east",
+  "title": "Palestine, with the Hauran, and the adjacent districts",
+  "published": [
+   "London : Charles Knight & Co, [1843]"
+  ],
+  "makers": [
+   "charles knight & co",
+   "society for the diffusion of useful knowledge (great britain)",
+   "burckhardt, john lewis",
+   "jacotin, pierre",
+   "hughes, william",
+   "robinson, edward"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7500:g7500:hl000031/full/full/0/default.jpg",
+  "sha256": "3ed9439593b7618f53fe64aba686932f00d9e3d2c146b83ecd6fb6fad5a031b2",
+  "crop": [
+   86,
+   25,
+   4162,
+   4813
+  ],
+  "covers": []
+ },
+ {
+  "item": "2021668552",
+  "part": "middle-east",
+  "title": "Newest Map of Arabia.",
+  "published": [
+   "Hildburghausen : Bibliographisches Institut Leipzig, 1845."
+  ],
+  "makers": [
+   "radefeld, carl christian franz",
+   "meyer, joseph"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:12:89:4:wdl_12894:ocn632616711/full/!7000,7000/0/default.jpg",
+  "sha256": "976147d9879d676b4599db016902513234a2c5b7ca88f2982ff3296fdcb993bf",
+  "crop": null,
+  "covers": [
+   [
+    5360,
+    4015,
+    350,
+    130,
+    "1845"
+   ]
+  ]
+ },
+ {
+  "item": "2021668540",
+  "part": "middle-east",
+  "title": "European Turkey as the Theater of War between the Turks and the Russians.",
+  "published": [
+   "Paris : Gustava Barba, 1855."
+  ],
+  "makers": [
+   "dufour, a.h. (auguste henri)"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:82:0:wdl_11820:KKR-26/full/full/0/default.jpg",
+  "sha256": "734b01a7be7700285889ec5f4c8760ac55daf0a02c06844e0360c671373676e9",
+  "crop": [
+   222,
+   277,
+   3298,
+   4078
+  ],
+  "covers": []
+ },
+ {
+  "item": "2015591079",
+  "part": "middle-east",
+  "title": "Treaty map shewing the boundaries of Russia & the Eastern European states : & the proposed boundary between Russia & Turkey",
+  "published": [
+   "London : Published by James Wyld, Geographer to the Queen & H.R.H. Prince Albert, February 25th 1856."
+  ],
+  "makers": [
+   "wyld, james",
+   "fillmore, millard"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7001:g7001f:fi000094/full/!7000,7000/0/default.jpg",
+  "sha256": "7158db4522df985356056e444868a0b9e847ed791241e9e78ffa80519ecfce8d",
+  "crop": [
+   980,
+   0,
+   5180,
+   3980
+  ],
+  "covers": [
+   [
+    5600,
+    3868,
+    420,
+    60,
+    "February 25th 1856"
+   ]
+  ]
+ },
+ {
+  "item": "2021668550",
+  "part": "middle-east",
+  "title": "Northeast Africa and Arabia Drawn to the Scale of 1:12,500,000.",
+  "published": [
+   "Gotha : Justus Perthes, 1875."
+  ],
+  "makers": [
+   "hanemann, fritz",
+   "stieler, adolf",
+   "petermann, a. (august heinrich)",
+   "kuhn, ernst",
+   "kramer, a."
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:12:89:2:wdl_12892:ocn316611191/full/!7000,7000/0/default.jpg",
+  "sha256": "6ffdbbe16ec0a0f3a8b2c87e51a0c614043833eb51b13fa9e0ce5bb397dfc211",
+  "crop": [
+   525,
+   369,
+   6020,
+   5030
+  ],
+  "covers": [
+   [
+    3400,
+    5490,
+    140,
+    60,
+    "1875"
+   ]
+  ]
+ },
+ {
+  "item": "2004629243",
+  "part": "middle-east",
+  "title": "Imperii Persici in omnes suas provincias nova tabula geographica",
+  "published": [
+   "Norimbergae : Io. Baptista Homann, [1724]"
+  ],
+  "makers": [
+   "homann, johann baptist"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7620:g7620:ct001336/full/!7000,7000/0/default.jpg",
+  "sha256": "031430cf1c41484a7c63aaf184b2a3ad9d04945af6a8ba9a25321a4fb8d51c6e",
+  "crop": [
+   175,
+   88,
+   6720,
+   5652
+  ],
+  "covers": []
+ },
+ {
+  "item": "2021668549",
+  "part": "middle-east",
+  "title": "A New Map of Arabia: Divided into Its Several Regions and Districts.",
+  "published": [
+   "London : Laurie & Whittle, 1794."
+  ],
+  "makers": [
+   "anville, jean-baptiste bourguignon d",
+   "niebuhr, carsten"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:12:89:1:wdl_12891:ocn234196118/full/!7000,7000/0/default.jpg",
+  "sha256": "3a03a0a5f9f3edff7a18d1f610ee4fdca20a6b42587966e89b9008f9d4c3b2d8",
+  "crop": null,
+  "covers": [
+   [
+    5870,
+    1278,
+    170,
+    70,
+    "12th May 1794"
+   ]
+  ]
+ },
+ {
+  "item": "2021668706",
+  "part": "middle-east",
+  "title": "Sixth Map of Asia.",
+  "published": [
+   "Strasbourg : Johann Grüninger, 1525."
+  ],
+  "makers": [
+   "pirckheimer, willibald",
+   "ptolemy, 2nd century",
+   "regiomontanus, joannes"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:58:3:wdl_17583:164/full/!7000,7000/0/default.jpg",
+  "sha256": "62b390edbb721471a31bc7d21afbcd19f5236d72b0e6c911591d6aa375752890",
+  "crop": [
+   154,
+   133,
+   6720,
+   4173
+  ],
+  "covers": []
+ },
+ {
+  "item": "2013593013",
+  "part": "middle-east",
+  "title": "Generalkarte des Turkischen Kriegsschauplatzes : auf Grund der Carte Generale des Provinces Europeennes et Asiatiques de L'Empire Ottoman",
+  "published": [
+   "Berlin: Heinrich Kiepert, [1916]"
+  ],
+  "makers": [
+   "kiepert, heinrich"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7420:g7420:ct003743/full/!7000,7000/0/default.jpg",
+  "sha256": "09ea076869b86b74f50711cecfe5db5ddbea777a95e8a81faed3231762d1410b",
+  "crop": null,
+  "covers": [
+   [
+    4720,
+    4030,
+    130,
+    62,
+    "Ausgabe Juli 1916"
+   ],
+   [
+    4740,
+    4760,
+    110,
+    50,
+    "railways up to 1916"
+   ]
+  ]
+ },
+ {
+  "item": "2010589530",
+  "part": "middle-east",
+  "title": "Pontos, Sew tsov",
+  "published": [
+   "Venice : [publisher not identified], [1820]"
+  ],
+  "makers": [],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5692:g5692b:hl000027/full/!7000,7000/0/default.jpg",
+  "sha256": "09dd4e59eb349c78d436710c91a69724c0777a55aefc7dfee92aeddd0467cd43",
+  "crop": [
+   385,
+   403,
+   6335,
+   4464
+  ],
+  "covers": [
+   [
+    810,
+    1325,
+    800,
+    100,
+    "1820, in three scripts"
+   ]
+  ]
+ },
+ {
+  "item": "2021668717",
+  "part": "central-south-asia",
+  "title": "Nautical Atlas of the World, Folio 3 Recto, Northern Indian Ocean with Arabia and India and Folio 3 Verso, Southern Indian Ocean with Insulindia on the Left, and Madagascar on the Right",
+  "published": [
+   "[place of publication not identified] : [publisher not identified], 1519."
+  ],
+  "makers": [
+   "reinel, pedro, born approximately 1464",
+   "reinel, jorge, active 16th century",
+   "manuel i, king of portugal",
+   "homem, lopo, flourished",
+   "holanda, antónio de"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:18:55:9:wdl_18559:T0000001/full/!7000,7000/0/default.jpg",
+  "sha256": "81335b1f0a75a9ea246a7253422d73e7cddfebc6bfefc200f1186d07a500a2ef",
+  "crop": [
+   161,
+   177,
+   6685,
+   4660
+  ],
+  "covers": []
+ },
+ {
+  "item": "2021668673",
+  "part": "central-south-asia",
+  "title": "Map Outlining the Maritime Coasts of Arabia Felix, the Meccan Shores, and also the Red Sea, the Arabian Peninsula, Hormuz, Persia, from Sinda to the Indus River, Khambhat in India and Malabar, the Island of Ceylon, the Coromandel Coast, the Orixa Coast, the River Ganges, and the Kingdom of Bengal.",
+  "published": [
+   "Amsterdam : Cornelis Claesz, 1596."
+  ],
+  "makers": [
+   "langren, henricus f. ab (henricus florentius)",
+   "linschoten, jan huygen van"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:16:19:5:wdl_16195:41/full/!7000,7000/0/default.jpg",
+  "sha256": "4a2a46f249ce398ddc98fee6f2a7523c2cd8907a0ecbff73317a4991c1cfc9bf",
+  "crop": [
+   245,
+   207,
+   6580,
+   4726
+  ],
+  "covers": []
+ },
+ {
+  "item": "2018588065",
+  "part": "central-south-asia",
+  "title": "To the right honorable John Sullivan, M.P., one of his Majesty's Commissioners for the Affairs of India, whose life has been devoted to the improvement of the British interests in the past, this map of India",
+  "published": [
+   "[London] : [A. Arrowsmith], April 1818."
+  ],
+  "makers": [
+   "arrowsmith, aaron",
+   "fillmore, millard"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7650:g7650:fi000237/full/!7000,7000/0/default.jpg",
+  "sha256": "a816544e7f0de6e1bd99c11b0611c818e8eec1585e771e387f5d9896bd63877a",
+  "crop": null,
+  "covers": [
+   [
+    3130,
+    1405,
+    250,
+    100,
+    "April 1818"
+   ]
+  ]
+ },
+ {
+  "item": "2006626074",
+  "part": "central-south-asia",
+  "title": "Iran und Turan : Persien, Afghanistan, Biludschistan, Turkestan : eine geographische Skizze",
+  "published": [
+   "Gotha : Justus Perthes, 1835"
+  ],
+  "makers": [
+   "justus perthes (firm : gotha, germany)",
+   "berghaus, heinrich karl wilhelm"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7620:g7620:ct001143/full/full/0/default.jpg",
+  "sha256": "4adb1fe6b918652f70a09470acb66785e54d983ad4407ec480918c192704904c",
+  "crop": [
+   155,
+   167,
+   4765,
+   3776
+  ],
+  "covers": [
+   [
+    425,
+    3660,
+    440,
+    68,
+    "1829 and 1834"
+   ],
+   [
+    920,
+    3748,
+    140,
+    50,
+    "1831"
+   ],
+   [
+    745,
+    3776,
+    150,
+    60,
+    "1835"
+   ],
+   [
+    4160,
+    2912,
+    124,
+    60,
+    "Jahre 1834"
+   ]
+  ]
+ },
+ {
+  "item": "2003627035",
+  "part": "central-south-asia",
+  "title": "Übersichts-Blatt Afghanistan und den Ländern an der Nord-West Grenze Von Indien",
+  "published": [
+   "[S.l.], 1842."
+  ],
+  "makers": [
+   "schroeder, e. h.",
+   "zimmermann, carl"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7630:g7630:ct001043/full/full/0/default.jpg",
+  "sha256": "87151364e803b4322f3c1b8c4a9a0141cfaf9aaf26d489d70c6cb187c8d57313",
+  "crop": null,
+  "covers": [
+   [
+    3262,
+    606,
+    160,
+    76,
+    "1842"
+   ]
+  ]
+ },
+ {
+  "item": "2021668609",
+  "part": "central-south-asia",
+  "title": "Wyld's Military Staff Map of Central Asia and Afghanistan.",
+  "published": [
+   "London : James Wyld, 1879."
+  ],
+  "makers": [
+   "wyld, james"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:03:3:wdl_15033:am004734/full/!7000,7000/0/default.jpg",
+  "sha256": "3f0baea31c65cddd674558aa157d49125b4853a03a3e6b9f349b698fc8a6648b",
+  "crop": null,
+  "covers": [
+   [
+    6600,
+    5120,
+    230,
+    100,
+    "pencilled 1879"
+   ]
+  ]
+ },
+ {
+  "item": "2006626070",
+  "part": "central-south-asia",
+  "title": "Persia, Afghanistan and Beluchistan",
+  "published": [
+   "[S.l.] : Rand McNally & Co., 1881."
+  ],
+  "makers": [
+   "rand mcnally and company"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7620:g7620:ct001147/full/full/0/default.jpg",
+  "sha256": "37734ebbb1738fac4f8bc70e4107471e607ab557dc3557e85a1c0dcf37f97e3c",
+  "crop": [
+   104,
+   145,
+   3935,
+   2940
+  ],
+  "covers": [
+   [
+    485,
+    2215,
+    140,
+    66,
+    "library stamp 1887"
+   ]
+  ]
+ },
+ {
+  "item": "2003627033",
+  "part": "central-south-asia",
+  "title": "Afghanistan, Beloochistan, etc",
+  "published": [
+   "New York, 1893."
+  ],
+  "makers": [
+   "hunt & eaton"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7630:g7630:ct001040/full/full/0/default.jpg",
+  "sha256": "fd4a83b4ada7138bec483904213cb66d365fb41e4b11f37fee66ffd34c13805a",
+  "crop": [
+   235,
+   361,
+   2818,
+   3483
+  ],
+  "covers": []
+ },
+ {
+  "item": "2021668612",
+  "part": "central-south-asia",
+  "title": "Turkestan. Asia in Ten Folios. Folio II.",
+  "published": [
+   "Paris : Hachette & Company, 1909."
+  ],
+  "makers": [
+   "aïtoff, david",
+   "delaune, e.",
+   "dumas-vorzet, p.",
+   "schrader, franz",
+   "vivien de saint-martin, louis",
+   "dufrénoy (firm)",
+   "bagge, gustave, 1915"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:03:7:wdl_15037:am004744/full/!7000,7000/0/default.jpg",
+  "sha256": "94e02f74ce61c45e2eafa2784af5f82608547cc04675398038d93e2d7680b816",
+  "crop": [
+   560,
+   421,
+   5915,
+   4802
+  ],
+  "covers": []
+ },
+ {
+  "item": "2004629036",
+  "part": "central-south-asia",
+  "title": "Persia (Iran), Afghanistan and Baluchistan",
+  "published": [
+   "[S.l.] : The Century Co., 1902."
+  ],
+  "makers": [
+   "century company"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7620:g7620:ct001155/full/full/0/default.jpg",
+  "sha256": "47178353d40d989375071be171332303b0d02c5f1496e928aaf21312770dd9c8",
+  "crop": [
+   279,
+   160,
+   4620,
+   3191
+  ],
+  "covers": [
+   [
+    2850,
+    160,
+    385,
+    250,
+    "library stamp 1902"
+   ]
+  ]
+ },
+ {
+  "item": "2004629007",
+  "part": "americas",
+  "title": "Spanish North America, southern part",
+  "published": [
+   "Edinburgh : W. & D. Lizars, 1816]"
+  ],
+  "makers": [
+   "w. & d. lizars"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd4:g4800:g4800:ma001006/full/!7000,7000/0/default.jpg",
+  "sha256": "b50b91e770307a08bf8bca20dda8adcae21562c0f637878f8a2f9a0398bba2a7",
+  "crop": [
+   0,
+   29,
+   7000,
+   5613
+  ],
+  "covers": []
+ },
+ {
+  "item": "2003682775",
+  "part": "americas",
+  "title": "Nova carta do Brazil e da America portugueza, anno de 1821",
+  "published": [
+   "[Rio de Janeiro? : s.n., 1821]"
+  ],
+  "makers": [],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5400:g5400:br000020/full/!7000,7000/0/default.jpg",
+  "sha256": "2368e7cebf5d293c6749fed75770907dbc7df720235eecca78bd28b0dcc4b1c5",
+  "crop": [
+   427,
+   455,
+   4483,
+   5670
+  ],
+  "covers": [
+   [
+    4232,
+    5586,
+    140,
+    74,
+    "anno de 1821"
+   ]
+  ]
+ },
+ {
+  "item": "2010593159",
+  "part": "americas",
+  "title": "A map of the United States of Mexico : as organized and defined by the several acts of the Congress of that Republic, constructed from a great variety of printed and manuscript documents",
+  "published": [
+   "Philadelphia : H.S. Tanner, 1826."
+  ],
+  "makers": [
+   "tanner, henry schenck"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd4:g4410:g4410:ct003214/full/!7000,7000/0/default.jpg",
+  "sha256": "e70ae3d6626cc865ea9d91199125ccc3090550dd861d59a6a9d302e5d43a1afe",
+  "crop": [
+   0,
+   54,
+   7000,
+   5324
+  ],
+  "covers": [
+   [
+    5800,
+    1510,
+    145,
+    78,
+    "1826"
+   ]
+  ]
+ },
+ {
+  "item": "98688304",
+  "part": "americas",
+  "title": "Map of the United States of North America with parts of the adjacent countries",
+  "published": [
+   "[London] : John Arrowsmith, [1839]"
+  ],
+  "makers": [
+   "arrowsmith, john",
+   "burr, david h."
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3700:g3700:rr000060/full/!7000,7000/0/default.jpg",
+  "sha256": "5e3a3ddce039811d34660a04a554de3ded1399ed9b49077321db39cfac6a9459",
+  "crop": [
+   0,
+   0,
+   7000,
+   5051
+  ],
+  "covers": []
+ },
+ {
+  "item": "2012593364",
+  "part": "americas",
+  "title": "Mapa de los estados unidos de Méjico : segun lo organizado y definido por las varias actas del congreso de dicha républica y construido por las mejores autoridades",
+  "published": [
+   "Nueva York : Lo publican J. Disturnell, 102 Broadway, 1847."
+  ],
+  "makers": [
+   "disturnell, john"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd4:g4410:g4410:ct000581/full/!7000,7000/0/default.jpg",
+  "sha256": "35d535229babd18a2d3679e441043bbbb49f7e487647bf8bb7a14d6382bb52fa",
+  "crop": [
+   70,
+   50,
+   6860,
+   4925
+  ],
+  "covers": [
+   [
+    5405,
+    1345,
+    112,
+    70,
+    "1847"
+   ],
+   [
+    6712,
+    4770,
+    60,
+    46,
+    "library stamp"
+   ]
+  ]
+ },
+ {
+  "item": "2007626897",
+  "part": "americas",
+  "title": "Map of the United States of America, the British Provinces, Mexico, the West Indies and Central America, with part of New Granada and Venezuela",
+  "published": [
+   "New York : J.H. Colton, 1849."
+  ],
+  "makers": [
+   "barnard, william s.",
+   "colton, g. woolworth (george woolworth)",
+   "colton, j. h. (joseph hutchins)",
+   "atwood, john m."
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3700:g3700:ct001851/full/!7000,7000/0/default.jpg",
+  "sha256": "593878c783c6083241daff7a724acb05f1b5c7ed4df9c9ec977226ff3d63f0e1",
+  "crop": null,
+  "covers": [
+   [
+    5612,
+    3040,
+    130,
+    78,
+    "1849"
+   ]
+  ]
+ },
+ {
+  "item": "99466745",
+  "part": "americas",
+  "title": "Carta de los Estados de Centro-America",
+  "published": [
+   "1862."
+  ],
+  "makers": [
+   "gehüchte, erto. vital j., van de"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd4:g4800:g4800:ct000426/full/!7000,7000/0/default.jpg",
+  "sha256": "058ed5e60a41d04e96cdb1b35d1ff27ebd2fa2f740348acad975eb0e28874a1c",
+  "crop": [
+   175,
+   220,
+   6650,
+   5846
+  ],
+  "covers": [
+   [
+    1015,
+    4778,
+    180,
+    84,
+    "31 de Julio de 1862"
+   ]
+  ]
+ },
+ {
+  "item": "map61000230",
+  "part": "americas",
+  "title": "Carta general de la República Mexicana",
+  "published": [
+   "México : [Publisher not identified], 1863."
+  ],
+  "makers": [
+   "garcía cubas, antonio"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd4:g4410:g4410:ct001896/full/!7000,7000/0/default.jpg",
+  "sha256": "91e1c2947f219f78c9c93136847a307b069f61ee742d6cf3672452a6c9991d18",
+  "crop": [
+   100,
+   110,
+   6712,
+   5860
+  ],
+  "covers": [
+   [
+    3345,
+    825,
+    380,
+    165,
+    "1863"
+   ]
+  ]
+ },
+ {
+  "item": "2015591054",
+  "part": "americas",
+  "title": "New map of the Dominion of Canada",
+  "published": [
+   "Montreal : Dawson Brothers, 1870."
+  ],
+  "makers": [
+   "bartholomew, john"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3400:g3400:fi000110ra/full/!7000,7000/0/default.jpg",
+  "sha256": "f16914eaa374d0978e97dc189f495342e2059a834de05687e6b9e2951a9431fc",
+  "crop": null,
+  "covers": [
+   [
+    4718,
+    4150,
+    142,
+    66,
+    "1870"
+   ],
+   [
+    5215,
+    4405,
+    130,
+    68,
+    "library stamp 1916"
+   ]
+  ]
+ },
+ {
+  "item": "2001620473",
+  "part": "americas",
+  "title": "Carta da republica dos Estados Unidos do Brazil",
+  "published": [
+   "[S.l.], 1892."
+  ],
+  "makers": [
+   "correia, serzedelo",
+   "penha, lauriano josé martins"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5400:g5400:ct000636/full/!7000,7000/0/default.jpg",
+  "sha256": "44d102acd089daebe43d12bc4edc5d44d3e53505ae396e4b66486b076ef72b0b",
+  "crop": [
+   175,
+   204,
+   6685,
+   6399
+  ],
+  "covers": [
+   [
+    5560,
+    5632,
+    205,
+    115,
+    "1892"
+   ],
+   [
+    4990,
+    5185,
+    165,
+    75,
+    "organizada em 1883"
+   ]
+  ]
+ },
+ {
+  "item": "2003627060",
+  "part": "americas",
+  "title": "Carta de la republica de Colombia",
+  "published": [
+   "[S.l.], 1886."
+  ],
+  "makers": [
+   "erhard hermanos"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5291:g5291f:ct000871/full/!7000,7000/0/default.jpg",
+  "sha256": "48a087892020b5fc71a519374fe701bdfeea0026b19a6c7a878eba4c5b4e6d08",
+  "crop": [
+   175,
+   161,
+   6720,
+   5438
+  ],
+  "covers": [
+   [
+    5730,
+    4803,
+    175,
+    84,
+    "1886"
+   ]
+  ]
+ },
+ {
+  "item": "2003627005",
+  "part": "americas",
+  "title": "Central America",
+  "published": [
+   "[S.l.], 1902."
+  ],
+  "makers": [],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd4:g4800:g4800:ct000858/full/full/0/default.jpg",
+  "sha256": "442d8698ae6179c6c9f09952a8e6faa7a88bf2837527def155e0bdc66d70d469",
+  "crop": [
+   277,
+   126,
+   4585,
+   3210
+  ],
+  "covers": [
+   [
+    3495,
+    250,
+    310,
+    365,
+    "library stamp 1902"
+   ]
+  ]
+ },
+ {
+  "item": "2021668477",
+  "part": "americas",
+  "title": "Map of the Argentine Railways.",
+  "published": [
+   "London : Waterlow and Sons, 1911."
+  ],
+  "makers": [
+   "buenos aires and pacific railway company"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:31:3:wdl_11313:oas0205X/full/!7000,7000/0/default.jpg",
+  "sha256": "905abcf96e7bfb0284bcce914fec16da9b57a5b1c02b92f87122567b3f4299d4",
+  "crop": [
+   174,
+   175,
+   4599,
+   6650
+  ],
+  "covers": [
+   [
+    3715,
+    1105,
+    310,
+    108,
+    "1910-11"
+   ],
+   [
+    3790,
+    180,
+    310,
+    150,
+    "library stamp"
+   ]
+  ]
+ },
+ {
+  "item": "2003682784",
+  "part": "americas",
+  "title": "Carta da viação ferrea do Brasil",
+  "published": [
+   "S[ão] Paulo : Secção Geographica Artistica da Compa. Lith. Hartmann-Reichenbach, 1910."
+  ],
+  "makers": [
+   "cunha, ernesto a. lassance",
+   "luiz, eugenio dilermando e.",
+   "calmon, miguel",
+   "roosevelt, belle",
+   "gama, alipio",
+   "roosevelt, theodore"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5401:g5401p:br000060/full/!7000,7000/0/default.jpg",
+  "sha256": "699ecf9a9cb7ef2fa4d4b273aca3d25be5fbb709f416a303093df38d3c9e9bb6",
+  "crop": [
+   105,
+   100,
+   5040,
+   4773
+  ],
+  "covers": [
+   [
+    4350,
+    4530,
+    175,
+    90,
+    "1910"
+   ]
+  ]
+ },
+ {
+  "item": "87691568",
+  "part": "americas",
+  "title": "America",
+  "published": [
+   "London : Printed & sold by Henry Overton at the White Horse without Newgate, 1711."
+  ],
+  "makers": [
+   "overton, henry"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3290:g3290:ct007295/full/!7000,7000/0/default.jpg",
+  "sha256": "63e2e63db5c3cfd39e5ad1d5ab58cfc15ea97a3cfadc320e3bae46f388bf4741",
+  "crop": [
+   70,
+   202,
+   6824,
+   4083
+  ],
+  "covers": [
+   [
+    1255,
+    3836,
+    108,
+    60,
+    "1711 left"
+   ],
+   [
+    6390,
+    1598,
+    124,
+    72,
+    "1711 right"
+   ]
+  ]
+ },
+ {
+  "item": "99446137",
+  "part": "americas",
+  "title": "This map of North America",
+  "published": [
+   "[S.l.], 1715."
+  ],
+  "makers": [
+   "moll, herman"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3300:g3300:np000058/full/!7000,7000/0/default.jpg",
+  "sha256": "54a5f9d4c142433cb4480531c3464a739c30e478765d10dddd1e96798a27af00",
+  "crop": null,
+  "covers": []
+ },
+ {
+  "item": "73695756",
+  "part": "americas",
+  "title": "Carte des pays connus sous le nom de Canada, dans laquelle sont distinguées les possessions françoises, & angl?",
+  "published": [
+   "Paris, 1753."
+  ],
+  "makers": [
+   "robert de vaugondy, didier"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3400:g3400:ar001500/full/!7000,7000/0/default.jpg",
+  "sha256": "ed1befba214119e7b173ddbd25451e5fe5a942f357d211f3c68d4aae95c6f710",
+  "crop": [
+   70,
+   317,
+   6860,
+   4952
+  ],
+  "covers": [
+   [
+    3940,
+    5112,
+    115,
+    56,
+    "Avec Privilege 1753"
+   ]
+  ]
+ },
+ {
+  "item": "2003623385",
+  "part": "americas",
+  "title": "A map of the British and French settlements in North America",
+  "published": [
+   "[London : s.n., 1755]"
+  ],
+  "makers": [
+   "bowen, thomas"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3300:g3300:ct000693/full/full/0/default.jpg",
+  "sha256": "5fa612d0ddc5180bdc5b020db306caea3ac6fdab42f65ece7ffc6388b24dabc9",
+  "crop": null,
+  "covers": []
+ },
+ {
+  "item": "gm71005486",
+  "part": "americas",
+  "title": "The United States of America laid down from the best authorities, agreeable to the Peace of 1783",
+  "published": [
+   "London, 1783."
+  ],
+  "makers": [
+   "wallis, john"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3700:g3700:ct000080/full/!7000,7000/0/default.jpg",
+  "sha256": "850de3d01f39e0eebcd98aae9e2f56cd6a2209650d4a3b9d8236df3e14acf865",
+  "crop": [
+   245,
+   180,
+   6580,
+   5485
+  ],
+  "covers": [
+   [
+    5675,
+    4735,
+    275,
+    85,
+    "Peace of 1783"
+   ],
+   [
+    6005,
+    4828,
+    165,
+    74,
+    "April 3d 1783"
+   ]
+  ]
+ },
+ {
+  "item": "2004631556",
+  "part": "americas",
+  "title": "Ein Theil des Mitternaechtlichen America : welcher die Besitzungen der Englaender : in denselben begreist nach dem Original des Herr'n Bonne, Paris 1773",
+  "published": [
+   "Leipzig : J.C. Müller, Buch und Kunsthaendler, 1777."
+  ],
+  "makers": [
+   "bonne, rigobert",
+   "müller, j. c. (johann carl)"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3300:g3300:ct007478/full/!7000,7000/0/default.jpg",
+  "sha256": "709dc9fee957d02e4079ad8ccc89685cfb67b7feb944a56e824dc75f869ab605",
+  "crop": null,
+  "covers": [
+   [
+    1288,
+    1018,
+    120,
+    80,
+    "Paris 1773"
+   ],
+   [
+    1355,
+    1138,
+    135,
+    80,
+    "Leipzig 1777"
+   ]
+  ]
+ },
+ {
+  "item": "2003627054",
+  "part": "americas",
+  "title": "Central America, the West Indies South America and portions of the United States and Mexico",
+  "published": [
+   "[S.l.], 1909."
+  ],
+  "makers": [
+   "united fruit company"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3301:g3301p:ct000852/full/full/0/default.jpg",
+  "sha256": "b20da21812c1141e689e21f88b51919957eccaed765f7f5ef5ba5d9c3d29cfe4",
+  "crop": [
+   125,
+   116,
+   6037,
+   6066
+  ],
+  "covers": []
+ },
+ {
+  "item": "74693201",
+  "part": "americas",
+  "title": "North America including the British colonies and the territories of the United States",
+  "published": [
+   "Edin[bu]r[gh, 1787]"
+  ],
+  "makers": [
+   "hollingsworth, s.",
+   "lizars, daniel"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3300:g3300:ar019100/full/full/0/default.jpg",
+  "sha256": "e4456fd26385d484909d4f8331a8088d5e5b4b1fa85a234dfa6d44653df64fcf",
+  "crop": [
+   115,
+   41,
+   5528,
+   3745
+  ],
+  "covers": []
+ },
+ {
+  "item": "99446134",
+  "part": "americas",
+  "title": "Nova et rece terraum et regnorum Californae, nouae Hispaiae Mexicanae, et Peruviae",
+  "published": [
+   "[S.l.], 1600."
+  ],
+  "makers": [
+   "wright, benjamin",
+   "tatton, gabriel"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3300:g3300:np000055/full/full/0/default.jpg",
+  "sha256": "35941eb9602b4d868bc1b2a12b7b3c4fb791d56b6894004775ea85a42fc2d930",
+  "crop": null,
+  "covers": [
+   [
+    5665,
+    615,
+    185,
+    80,
+    "1600"
+   ]
+  ]
+ },
+ {
+  "item": "96686642",
+  "part": "americas",
+  "title": "Belgii novi, angliæ novæ, et partis Virginiæ : novissima delineatio",
+  "published": [
+   "[Amsterdam : J. Jansson, 1657]"
+  ],
+  "makers": [
+   "jansson, jan"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd371:g3715:g3715:ct003937r/full/full/0/default.jpg",
+  "sha256": "af7841a2b95efcddc6c98cb94ba88646fffcb403f1100da829cc39645351dd8f",
+  "crop": [
+   162,
+   108,
+   6104,
+   5110
+  ],
+  "covers": []
+ },
+ {
+  "item": "2003623103",
+  "part": "americas",
+  "title": "Nova America descriptio",
+  "published": [
+   "[Amsterdam? : s.n., 1657]"
+  ],
+  "makers": [
+   "jollain, gérard",
+   "visscher, nicolaes"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3290:g3290:ct007240/full/full/0/default.jpg",
+  "sha256": "7fceac0773e5dfb76f97e51b8b591712497d6a7ed748ea5c5e26adf29d46a66a",
+  "crop": [
+   720,
+   411,
+   5557,
+   4191
+  ],
+  "covers": [
+   [
+    5512,
+    4132,
+    140,
+    70,
+    "1657"
+   ]
+  ]
+ },
+ {
+  "item": "91683575",
+  "part": "americas",
+  "title": "Le Canada faict par le Sr. de Champlain, ou, sont, La Nouvelle France, la Nouvelle Angleterre, la Nouvelle Holande, la Nouvelle Svede, la Virginie &c. avec les nations voisines et autres terres nouvellement decouvertes suivant les memoires de P. du Val, géographe du Roy",
+  "published": [
+   "Paris : [s.n.], 1664."
+  ],
+  "makers": [
+   "duval, p. (pierre)"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3400:g3400:ct007539/full/full/0/default.jpg",
+  "sha256": "950f55e3ecb085b650f9f2fc68d755d4d3e55055ff10d70de7a6181dc98d2fb3",
+  "crop": [
+   242,
+   386,
+   6468,
+   4172
+  ],
+  "covers": [
+   [
+    4390,
+    4446,
+    125,
+    72,
+    "Avec Privilege 1664"
+   ]
+  ]
+ },
+ {
+  "item": "2021668635",
+  "part": "americas",
+  "title": "Map of the New Discovery Made by the Jesuit Fathers in 1672 and Continued by Father Jacques Marquette, from the Same Group, Accompanied by a Few Frenchmen in the Year 1673, Named \"Manitounie\".",
+  "published": [
+   "[place of publication not identified] : [publisher not identified], 1673."
+  ],
+  "makers": [
+   "jolliet, louis",
+   "marquette, jacques"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:48:7:wdl_15487:F0000001/full/full/0/default.jpg",
+  "sha256": "9526f55cb570e0ca4afece6451667d697b9fee18088e8219f49d8cffde58087a",
+  "crop": [
+   61,
+   252,
+   6021,
+   3372
+  ],
+  "covers": [
+   [
+    770,
+    2988,
+    150,
+    92,
+    "1672"
+   ],
+   [
+    1405,
+    3120,
+    185,
+    90,
+    "1673"
+   ]
+  ]
+ },
+ {
+  "item": "99446209",
+  "part": "americas",
+  "title": "North America divided into its III principall [sic] parts",
+  "published": [
+   "[S.l., 1685]"
+  ],
+  "makers": [
+   "lea, philip"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3300:g3300:mf000041/full/full/0/default.jpg",
+  "sha256": "13e2358121e0dbb42f762c39180a0c5aef6cb3c10cb7f14386eedd372a8b6c30",
+  "crop": null,
+  "covers": [
+   [
+    575,
+    5796,
+    120,
+    66,
+    "library stamp 1908"
+   ]
+  ]
+ },
+ {
+  "item": "2007628129",
+  "part": "east-southeast-asia",
+  "title": "Zhong hua guo chi di tu",
+  "published": [
+   "[Beijing] : Hebei Sheng Gong shang ting, Minguo 18 [1929]"
+  ],
+  "makers": [
+   "hebei sheng (china). gong shang ting"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7821:g7821f:ct002301/full/!7000,7000/0/default.jpg",
+  "sha256": "277577c4f66dca24742ed697468dd67829a1fdf0218eba1ac64242e6ac8c9a1d",
+  "crop": [
+   240,
+   385,
+   6510,
+   4440
+  ],
+  "covers": []
+ },
+ {
+  "item": "80691955",
+  "part": "east-southeast-asia",
+  "title": "Bushū Toshima-gun Edo shōzu",
+  "published": [
+   "[Japan : s.n.], Tenwa 2 [1682]"
+  ],
+  "makers": [],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7964:g7964t:ct002119/full/!7000,7000/0/default.jpg",
+  "sha256": "7e3af48c74a6ea41a1ca61d4c7a0833d035c569d2121fda931a4729cd869023f",
+  "crop": null,
+  "covers": []
+ },
+ {
+  "item": "2021668279",
+  "part": "east-southeast-asia",
+  "title": "Kyōto Pictorial.",
+  "published": [
+   "Kyoto : Hayashi Kichiei, 1686."
+  ],
+  "makers": [],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:43:6:wdl_14436:ezu7/full/!7000,7000/0/default.jpg",
+  "sha256": "bbee8e3c6e5ed8077734421cc4ce0863d6aefb16cdfe6512a269709485a9547c",
+  "crop": null,
+  "covers": [
+   [
+    95,
+    5235,
+    110,
+    420,
+    "貞享三丙寅年 (1686)"
+   ]
+  ]
+ },
+ {
+  "item": "2011589604",
+  "part": "east-southeast-asia",
+  "title": "A new general map of the East Indies : exhibiting in the Peninsula on this side of the Ganges, or Hindoostan, the several partitions of the Mogul's Empire and the dominions of the English East India Company in the provinces of Bengal, Bahar, Orixa, as well as upon the coasts of Malabar and Coromandel : with the French and Dutch possessions according to the peace of 1783 : and in the peninsula beyond the Ganges, the kingdoms of Assam, Cashar, Aua, Aracan, Mien, Pegu, Siam, Lao and Cambodia, &c",
+  "published": [
+   "London : Laurie & Whittle, 1794."
+  ],
+  "makers": [
+   "jefferys, thomas",
+   "laurie & whittle",
+   "rennell, james"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8000:g8000:ct003483/full/!7000,7000/0/default.jpg",
+  "sha256": "6ac8653edbd6d938ffd0c19be8c97297fb4f521dce0aacee015210d0c9cd9a38",
+  "crop": [
+   35,
+   59,
+   6930,
+   5716
+  ],
+  "covers": [
+   [
+    5815,
+    1664,
+    125,
+    60,
+    "12th May 1794"
+   ],
+   [
+    6745,
+    1094,
+    115,
+    64,
+    "Peace of 1783"
+   ]
+  ]
+ },
+ {
+  "item": "2021668633",
+  "part": "east-southeast-asia",
+  "title": "Map of New Discoveries North of the South Sea, in Eastern Siberia and Kamchatka, and in Western New France.",
+  "published": [
+   "Paris : Philippe Buache, 1750."
+  ],
+  "makers": [
+   "l'isle, joseph-nicolas de",
+   "buache, philippe"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:48:5:wdl_15485:F0000001/full/full/0/default.jpg",
+  "sha256": "86896ce9887e66ba68333f765fee9637582dab38c97142e6a6f6e81517c6c4e3",
+  "crop": null,
+  "covers": [
+   [
+    2962,
+    1212,
+    115,
+    85,
+    "8 Avril 1750"
+   ]
+  ]
+ },
+ {
+  "item": "85696123",
+  "part": "east-southeast-asia",
+  "title": "Asia, divided into its empires, kingdoms and states, with their general subdivisions",
+  "published": [
+   "London : Sold by T. Woodman & H. Mutlow (Late Spilsbury's), 1772."
+  ],
+  "makers": [
+   "t. woodman & h. mutlow"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7401:g7401a:ct011934/full/full/0/default.jpg",
+  "sha256": "ac1dc8006fceb5716f10fd2a274905bb1849cd4c637a8c8b09f932f9c03e5e44",
+  "crop": null,
+  "covers": [
+   [
+    738,
+    1250,
+    145,
+    84,
+    "1772"
+   ]
+  ]
+ },
+ {
+  "item": "2006458652",
+  "part": "east-southeast-asia",
+  "title": "Karte von der Kôraischen Halbinsel (Kôraïvl. Tsjo-Sjön) : nach einem japanischen originale",
+  "published": [
+   "[S.l. : s.n.], 1840"
+  ],
+  "makers": [
+   "f. desterbeog lith"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7900:g7900:ct003102/full/!7000,7000/0/default.jpg",
+  "sha256": "86e2cb0d06b6d0ec8286da02a202362003b6148ccc8f5681a1b096b2bbc30e87",
+  "crop": [
+   567,
+   1120,
+   3638,
+   5110
+  ],
+  "covers": [
+   [
+    3575,
+    2568,
+    150,
+    72,
+    "1840"
+   ]
+  ]
+ },
+ {
+  "item": "2006629371",
+  "part": "east-southeast-asia",
+  "title": "China : the interior, chiefly from du Halde and the Jesuits 1710 to 1718, and the sea coast from modern authorities",
+  "published": [
+   "London : George Cox, Jany. 1st,1853."
+  ],
+  "makers": [
+   "j. & c. walker (firm)",
+   "society for the diffusion of useful knowledge (great britain)",
+   "du halde, j.-b. (jean-baptiste)"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7820:g7820:ct005224/full/full/0/default.jpg",
+  "sha256": "cc8bdcc4a6288795f0674e82b34c01023f727680f8bc408b576ed713fcfee8ce",
+  "crop": [
+   107,
+   64,
+   5033,
+   6282
+  ],
+  "covers": [
+   [
+    2835,
+    6338,
+    125,
+    96,
+    "Jany. 1st 1853"
+   ]
+  ]
+ },
+ {
+  "item": "88694864",
+  "part": "east-southeast-asia",
+  "title": "Seisen Dai Nihon zenzu, ichimei, Dōchū hitori annai : tsuketari, meishōga iri",
+  "published": [
+   "[Tokyo] : Keikikaku, Meiji 21 [1888]"
+  ],
+  "makers": [
+   "sagano, hikotarō"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7960:g7960:ct001808/full/!7000,7000/0/default.jpg",
+  "sha256": "b512af25d8b367afb93a9fee8568d2cd82ee61d5dc6d658231411e723f4b5a2c",
+  "crop": [
+   0,
+   100,
+   6930,
+   4723
+  ],
+  "covers": []
+ },
+ {
+  "item": "2008621654",
+  "part": "east-southeast-asia",
+  "title": "Carte de l'Indo-Chine",
+  "published": [
+   "Paris : Augustin Challamel, 1895."
+  ],
+  "makers": [
+   "friquegnon, jean-baptiste",
+   "cupet, p.",
+   "malglaive, j. de (joseph)"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8005:g8005:ct002399/full/!7000,7000/0/default.jpg",
+  "sha256": "a3e05016d4780af9be4ea6d4af120555a00d834adda21ca6380cc537ed6d8052",
+  "crop": [
+   80,
+   140,
+   5123,
+   6790
+  ],
+  "covers": [
+   [
+    4962,
+    6556,
+    155,
+    84,
+    "1895"
+   ],
+   [
+    4290,
+    6362,
+    655,
+    92,
+    "surveys 1886-95"
+   ]
+  ]
+ },
+ {
+  "item": "2006629788",
+  "part": "east-southeast-asia",
+  "title": "Boxer-Aufstand in China : Karte der weiteren Umgebungen von Peking und Tiëntsin",
+  "published": [
+   "Berlin : Dietrich Reimer, 1900."
+  ],
+  "makers": [
+   "richthofen, ferdinand"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7824:g7824b:ct001954/full/full/0/default.jpg",
+  "sha256": "b3f8f458208af6720394d232c7bc48513fa8f8fd27f4bee468f3c71449447534",
+  "crop": [
+   47,
+   33,
+   4616,
+   6394
+  ],
+  "covers": [
+   [
+    2535,
+    742,
+    140,
+    70,
+    "1878"
+   ],
+   [
+    3168,
+    805,
+    135,
+    72,
+    "Reimer 1885"
+   ],
+   [
+    4300,
+    840,
+    150,
+    70,
+    "Reimer 1900"
+   ],
+   [
+    1772,
+    6290,
+    95,
+    56,
+    "bis Anfang 1900"
+   ],
+   [
+    3985,
+    6280,
+    98,
+    52,
+    "Reimer 1882"
+   ]
+  ]
+ },
+ {
+  "item": "2019585142",
+  "part": "east-southeast-asia",
+  "title": "Karta Manʹchzhurīi",
+  "published": [
+   "[Saint Petersburg, Russia] : Izdanīe Kant︠s︡eli︠a︡īi Ministra finansov, 1901",
+   "[Saint Petersburg] : Kartograficheskoe zavedenīe A. Ilʹina v S. Peterburgi︠e︡, [1901]"
+  ],
+  "makers": [
+   "borodovskiĭ, leonid ivanovich",
+   "russia. ministerstvo finansov",
+   "kartograficheskoe zavedenie a. ilʹina"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7822:g7822m:ct011346/full/!7000,7000/0/default.jpg",
+  "sha256": "dded41785564084d73caa0c495f46825a1c9ad9a54aab56308c2eab1a8e4d891",
+  "crop": [
+   175,
+   143,
+   6650,
+   5462
+  ],
+  "covers": [
+   [
+    5930,
+    1236,
+    235,
+    94,
+    "1901"
+   ]
+  ]
+ },
+ {
+  "item": "2007628701",
+  "part": "east-southeast-asia",
+  "title": "Map of Shanghai",
+  "published": [
+   "London : Waterlow & Sons Limited, 1918."
+  ],
+  "makers": [
+   "waterlow and sons"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7824:g7824s:ct003859/full/!7000,7000/0/default.jpg",
+  "sha256": "e9742a0ab46de95d22b109788727a81ddcdf100471b3653b2de2d528c17d289a",
+  "crop": [
+   35,
+   54,
+   6930,
+   3411
+  ],
+  "covers": [
+   [
+    6636,
+    3262,
+    100,
+    52,
+    "15th December 1918"
+   ]
+  ]
+ },
+ {
+  "item": "2003626668",
+  "part": "east-southeast-asia",
+  "title": "Tianjin di tu = Map of Tientsin",
+  "published": [
+   "Tianjin, China : Chung-Tung Litho Works, 1912."
+  ],
+  "makers": [],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7824:g7824t:ct003615/full/!7000,7000/0/default.jpg",
+  "sha256": "13cddb61a58a551cb0570ae97d51a12486a794ba7798b1221b69ed1b0048d6ca",
+  "crop": [
+   174,
+   140,
+   4596,
+   6755
+  ],
+  "covers": [
+   [
+    4490,
+    220,
+    190,
+    170,
+    "handwritten Jan 1915"
+   ],
+   [
+    1264,
+    6546,
+    38,
+    208,
+    "宣統元年 (1909)"
+   ]
+  ]
+ },
+ {
+  "item": "96685908",
+  "part": "central-south-asia",
+  "title": "Nansenbushū bankoku shōka no zu",
+  "published": [
+   "[Kyoto] : Bundaiken Uhei, Hōei 7 [1710]"
+  ],
+  "makers": [
+   "sōshun"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct002184/full/!7000,7000/0/default.jpg",
+  "sha256": "00b52eaf29f7dddb7a5ee3db57e150d22e35a1e46d8fa301cfc92bd7483fb3fe",
+  "crop": null,
+  "covers": [
+   [
+    122,
+    4250,
+    72,
+    610,
+    "寶永歲次庚寅 (1710)"
+   ],
+   [
+    92,
+    80,
+    80,
+    265,
+    "寶永歲次己丑 (1709)"
+   ]
+  ]
+ },
+ {
+  "item": "2018694067",
+  "part": "central-south-asia",
+  "title": "Karta i︠u︡zhnoĭ poloviny Vostochnoĭ Sibiri, chasti Mongolii, Man'chzhurii i Sakhaliina : k obshchemu ocherku orografii Vostochnoĭ Sibiri P. Kropotkina",
+  "published": [
+   "Saint Petersburg, Russia : [publisher not identified], [1875]"
+  ],
+  "makers": [
+   "kropotkin, p."
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/public:gdc:2018694067:smf0017/full/!7000,7000/0/default.jpg",
+  "sha256": "c6ced8a9408dc88cd5bed09e2ca4b8e7aa8a1a867bc2bf48d65031dfcc90e376",
+  "crop": [
+   140,
+   222,
+   6650,
+   4082
+  ],
+  "covers": []
+ },
+ {
+  "item": "2021668704",
+  "part": "middle-east",
+  "title": "New Map of Persia.",
+  "published": [
+   "Amsterdam : Isaak Tirion, 1744."
+  ],
+  "makers": [
+   "tirion, isaak, 1705 1769"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:58:1:wdl_17581:124/full/full/0/default.jpg",
+  "sha256": "0409cbfb71aca0e8999a574cb1aabae044ef3e2eaf2fc6a7bc71e3e839c7825c",
+  "crop": [
+   245,
+   198,
+   5693,
+   4592
+  ],
+  "covers": []
+ },
+ {
+  "item": "2021668616",
+  "part": "middle-east",
+  "title": "Northern Arabia.",
+  "published": [
+   "London : Great Britain. War Office. General Staff. Geographical Section, 1922."
+  ],
+  "makers": [
+   "royal geographical society (great britain)",
+   "great britain. war office. general staff. geographical section",
+   "carruthers, douglas"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:04:1:wdl_15041:am002751c/full/!7000,7000/0/default.jpg",
+  "sha256": "3ebab36cce44f055497c1242085af80af59ac5a9ec65f613299b2369271d8936",
+  "crop": [
+   35,
+   266,
+   6895,
+   4263
+  ],
+  "covers": [
+   [
+    6670,
+    4550,
+    125,
+    54,
+    "War Office, March 1922"
+   ]
+  ]
+ },
+ {
+  "item": "2005625310",
+  "part": "oceania",
+  "title": "Map of Hawaii, Hawaiian islands",
+  "published": [
+   "[S.l.] : Hawaiian Govt. Survey, 1886."
+  ],
+  "makers": [
+   "hawaii. oihana ana aina aupuni",
+   "wall, w. a."
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd438:g4382:g4382h:ha000009/full/!7000,7000/0/default.jpg",
+  "sha256": "c93f3f44711e1407b1b261b5d9b6bcaa4ca466072479153c0772ff899c7b03c5",
+  "crop": [
+   124,
+   210,
+   5954,
+   6510
+  ],
+  "covers": [
+   [
+    4545,
+    5943,
+    128,
+    58,
+    "1886"
+   ]
+  ]
+ },
+ {
+  "item": "2005625312",
+  "part": "oceania",
+  "title": "Oahu, Hawaiian Islands",
+  "published": [
+   "[Honolulu] : Hawaiian Govt. Survey, 1881."
+  ],
+  "makers": [
+   "hawaii. oihana ana aina aupuni",
+   "lyons, c. j.",
+   "covington, richard"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd438:g4382:g4382o:ha000014/full/!7000,7000/0/default.jpg",
+  "sha256": "9c42981c05b3076970a2cf07d25bf2f0214ac426d31029360a6209bbc84d2512",
+  "crop": [
+   140,
+   165,
+   6790,
+   5093
+  ],
+  "covers": [
+   [
+    5410,
+    1886,
+    200,
+    64,
+    "1881"
+   ]
+  ]
+ },
+ {
+  "item": "2021668718",
+  "part": "central-south-asia",
+  "title": "Nautical Atlas of the World, Folio 4 Recto, Magnus Sinus and Folio 4 Verso, China Sea with the Moluccas",
+  "published": [
+   "[place of publication not identified] : [publisher not identified], 1519."
+  ],
+  "makers": [
+   "holanda, antónio de",
+   "homem, lopo, flourished",
+   "reinel, pedro, born approximately 1464",
+   "manuel i, king of portugal",
+   "reinel, jorge, active 16th century"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:18:56:0:wdl_18560:T0000001/full/!7000,7000/0/default.jpg",
+  "sha256": "e1bc433ce6500b1909eda1f0e323d7ed74107da62f0d8d188526c51fd82df1d0",
+  "crop": [
+   175,
+   177,
+   6685,
+   4684
+  ],
+  "covers": []
+ },
+ {
+  "item": "2003630537",
+  "part": "world",
+  "title": "A new map of the world : with all the new discoveries by Capt. Cook and other navigators : ornamented with the Solar System, the eclipses of the sun, moon & planets &c",
+  "published": [
+   "London : I. Evans, 1799."
+  ],
+  "makers": [
+   "evans, john",
+   "kitchen, t. (thomas)"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct001219/full/!7000,7000/0/default.jpg",
+  "sha256": "b7d2ad560b2e85b26926b018a9a891aacea62aa9d6b25c6641498e39fef2b942",
+  "crop": null,
+  "covers": [
+   [
+    3580,
+    1035,
+    105,
+    66,
+    "Augt. 1 1799"
+   ]
+  ]
+ },
+ {
+  "item": "2021589936",
+  "part": "world",
+  "title": "Mappe monde nouvelle",
+  "published": [
+   "A Paris : chez le Sr. Rouge rue des grands Augustins vis a vis le panier Fleuri, 1744."
+  ],
+  "makers": [
+   "le rouge, georges-louis"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct011959/full/!7000,7000/0/default.jpg",
+  "sha256": "9fd7651b7438a8937329a14b9bd9902d6f97119d0200051cad8ba7bcdfd6812d",
+  "crop": [
+   56,
+   72,
+   6685,
+   4628
+  ],
+  "covers": [
+   [
+    3295,
+    1322,
+    310,
+    76,
+    "1744"
+   ]
+  ]
+ },
+ {
+  "item": "2006629779",
+  "part": "world",
+  "title": "A new and correct map of the world : laid down according to the newest observations & discoveries in several different projections including the trade winds, monsoons, variation of the compass, and illustrated with a coelestial planisphere, the various systems of Ptolomy, Copernicus, and Tycho Brahe together with ye apearances of the planets &c",
+  "published": [
+   "London : sold by George Willdey, [1702]"
+  ],
+  "makers": [
+   "godson, w."
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct000805/full/!7000,7000/0/default.jpg",
+  "sha256": "6e516982e22c0ec475164c2fd816ffc040af50b8b95c1be0c5d971fa9c3fb2d4",
+  "crop": null,
+  "covers": []
+ },
+ {
+  "item": "2021668584",
+  "part": "europe",
+  "title": "Bird's-Eye View of Amsterdam, 1597.",
+  "published": [
+   "[place of publication not identified] : [publisher not identified], 1597."
+  ],
+  "makers": [
+   "bast, pieter"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:38:9:wdl_14389:DelaG_161_Amsterdam/full/!7000,7000/0/default.jpg",
+  "sha256": "296f5956ba03c02a48be9204bc4ecc241e68635f7099b3b53ec20a3ac53ba67d",
+  "crop": [
+   182,
+   210,
+   5775,
+   6580
+  ],
+  "covers": [
+   [
+    5235,
+    1358,
+    245,
+    104,
+    "Anno 1597, twice"
+   ]
+  ]
+ },
+ {
+  "item": "2021668585",
+  "part": "europe",
+  "title": "Colonia Agrippina (Present-Day Cologne) Accurately Described in the Year 1571.",
+  "published": [
+   "[place of publication not identified] : [publisher not identified], 1571."
+  ],
+  "makers": [
+   "mercator, arnold"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:39:0:wdl_14390:koln_1571_DelaG_151_Cologne/full/!7000,7000/0/default.jpg",
+  "sha256": "571769523218735bb646ed91b272224aa67d6b154a8ff9a2daf988a34660038e",
+  "crop": null,
+  "covers": [
+   [
+    3655,
+    148,
+    680,
+    108,
+    "M.D.LXXI"
+   ]
+  ]
+ },
+ {
+  "item": "2021668454",
+  "part": "europe",
+  "title": "A Modern Map of Spain.",
+  "published": [
+   "Amsterdam : [publisher not identified], 1610."
+  ],
+  "makers": [
+   "mercator, gerhard",
+   "hondius, jodocus"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:07:32:8:wdl_07328:mv_3_adenda15/full/full/0/default.jpg",
+  "sha256": "18b8fd65052fe8b2efe94107de373ad6dc82650364aaf5cb080186a6ba47a328",
+  "crop": [
+   39,
+   91,
+   4839,
+   3493
+  ],
+  "covers": []
+ },
+ {
+  "item": "76696823",
+  "part": "europe",
+  "title": "A plan of the cities of London and Westminster, and borough of Southwark, with the contiguous buildings;",
+  "published": [
+   "London, John Pine & John Tinney, 1746."
+  ],
+  "makers": [
+   "rocque, john",
+   "tinney, john",
+   "pine, john"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5754:g5754l:ct004187/full/!7000,7000/0/default.jpg",
+  "sha256": "9aa09ce4d3eb7939f11067f2023d2b4b6d8f18d42034ecdf77462453ab97a863",
+  "crop": null,
+  "covers": [
+   [
+    3392,
+    3404,
+    80,
+    42,
+    "begun in March 1737"
+   ],
+   [
+    3515,
+    3404,
+    90,
+    42,
+    "published October 1746"
+   ]
+  ]
+ },
+ {
+  "item": "77695833",
+  "part": "europe",
+  "title": "Novoĭ plan stolichnago goroda i kri︠e︡posti Sanktpeterburga. Nouveau plan de la ville et de la forteresse de St. Pétersbourg",
+  "published": [
+   "[n.p.] 1776."
+  ],
+  "makers": [
+   "roth, christoph melchior"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7064:g7064s:ct001468/full/!7000,7000/0/default.jpg",
+  "sha256": "75049621032ea6e986095947a34d539bfb9bebbd16d4b402d6052c1e22cab2ce",
+  "crop": [
+   140,
+   221,
+   6720,
+   4574
+  ],
+  "covers": [
+   [
+    4985,
+    836,
+    240,
+    86,
+    "1776 года"
+   ],
+   [
+    4540,
+    1268,
+    205,
+    86,
+    "1776"
+   ]
+  ]
+ },
+ {
+  "item": "2021668347",
+  "part": "europe",
+  "title": "General Map of the City of Lisbon, 1785.",
+  "published": [
+   "Portugal : [publisher not identified], 1785."
+  ],
+  "makers": [
+   "milient, franc d."
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:00:92:6:wdl_00926:cart542216/full/full/0/default.jpg",
+  "sha256": "4c73a094fbb8983a217b9022adabc5ddf27bf491028f0e47613ffec75c0f056c",
+  "crop": [
+   256,
+   700,
+   5476,
+   4052
+  ],
+  "covers": [
+   [
+    4040,
+    1005,
+    470,
+    155,
+    "1785"
+   ]
+  ]
+ },
+ {
+  "item": "2018588017",
+  "part": "europe",
+  "title": "A map of the Austrian possessions in the Netherlands or Low Countries, with the pricipalities of Liege and Stavelo, &ca. : reduced from the trigonometric survey made by order of HRH the Price Charles of Lorraine",
+  "published": [
+   "London : Published by William Faden, geographer to his majesty, Jany. 1st. 1789."
+  ],
+  "makers": [
+   "faden, william"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6010:g6010:fi000196/full/!7000,7000/0/default.jpg",
+  "sha256": "cdca710bef94123f011116312c74d0132a826b904d52c4ee5f66cd19d9130172",
+  "crop": null,
+  "covers": [
+   [
+    890,
+    568,
+    150,
+    66,
+    "library stamp 1916"
+   ],
+   [
+    3475,
+    5514,
+    120,
+    48,
+    "Jany. 1st 1789"
+   ]
+  ]
+ },
+ {
+  "item": "2021668417",
+  "part": "europe",
+  "title": "Plan for the Improvement and Beautification of the City of Paris, in Accordance with the Designs Already Outlined by the Government.",
+  "published": [
+   "[place of publication not identified] : [publisher not identified], 1789."
+  ],
+  "makers": [
+   "wailly, charles de"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:03:02:8:wdl_03028:F0000001/full/full/0/default.jpg",
+  "sha256": "ce534587d265bf6009ee9f8b8b6dc069ed0c4ebc96d93dc8fd77189e8f7a3476",
+  "crop": [
+   81,
+   123,
+   5167,
+   3891
+  ],
+  "covers": []
+ },
+ {
+  "item": "2021668595",
+  "part": "europe",
+  "title": "Map of France's Post Offices.",
+  "published": [
+   "Paris : Alexis Hubert Jaillot, 1690."
+  ],
+  "makers": [
+   "jaillot, alexis-hubert",
+   "cordier, louis, 1711"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:14:77:0:wdl_14770:F0000001/full/full/0/default.jpg",
+  "sha256": "826ebbb2bc2a38d3eca966399d6092ab18e5c891c2af270fdb32004795c60aab",
+  "crop": null,
+  "covers": [
+   [
+    483,
+    3588,
+    112,
+    62,
+    "169."
+   ]
+  ]
+ },
+ {
+  "item": "2004626017",
+  "part": "europe",
+  "title": "A plan of the city of Dublin : as surveyed for the use of the division[a]l justices to which have been added plans of the canal harbour and its junction with the Grand Canal, the Royal Canal, and every projection and alteration to the present time, 1797",
+  "published": [
+   "London : W. Faden ; Dublin : Sold by W. Allen & J. Archer, 1797."
+  ],
+  "makers": [
+   "faden, william",
+   "neele, samuel john",
+   "w. allen (firm)",
+   "archer, j."
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5784:g5784d:ct000416/full/!7000,7000/0/default.jpg",
+  "sha256": "c7da55b9ccbddf06715e4c220f8aa3ec8b65d3adff43e0c927efce4bcab556d3",
+  "crop": [
+   245,
+   231,
+   6482,
+   4336
+  ],
+  "covers": [
+   [
+    880,
+    1228,
+    215,
+    105,
+    "1797"
+   ],
+   [
+    885,
+    4092,
+    100,
+    50,
+    "January 2d 1797"
+   ]
+  ]
+ },
+ {
+  "item": "2013593203",
+  "part": "europe",
+  "title": "Paris, ses fauxbourgs et ses environs : où se trouve le détail des villages, châteaux, gands chemins pavez, et autres, des hauteurs, bois, vignes, terres, et prez, levez géometriquement",
+  "published": [
+   "[Paris] : Roussel, 1731.",
+   "Se vend a Paris : Chez la Ve. Iaillot, joignant les Gds. Augustins, [1731]"
+  ],
+  "makers": [
+   "roussel"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5834:g5834p:ct003822/full/!7000,7000/0/default.jpg",
+  "sha256": "8f76397c71b2efc57bbd1b57243cc59e83cd7911565f0f25a84009349fd879ff",
+  "crop": [
+   70,
+   51,
+   6860,
+   4860
+  ],
+  "covers": [
+   [
+    3580,
+    4812,
+    85,
+    52,
+    "Ingenieur Ord. 1730"
+   ]
+  ]
+ },
+ {
+  "item": "77695545",
+  "part": "europe",
+  "title": "Plan imperatorskago stolichnago goroda Moskvy",
+  "published": [
+   "Petropoli, 1745."
+  ],
+  "makers": [
+   "michurin, ivan fedorovich"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7064:g7064m:hl000004/full/full/0/default.jpg",
+  "sha256": "fe6fe72254f5c253d360a99f3346db987638e45ddbf992adb9486239c987bc08",
+  "crop": [
+   67,
+   65,
+   6555,
+   6322
+  ],
+  "covers": [
+   [
+    612,
+    1364,
+    160,
+    72,
+    "1739"
+   ]
+  ]
+ },
+ {
+  "item": "2018694086",
+  "part": "central-south-asia",
+  "title": "Karta Sibirskoĭ gubernii, soderzhashchai︠a︡ v sebe Tobol'skui︠u︡ i Eniseĭskui︠u︡ provint︠s︡ii",
+  "published": [
+   "Saint Petersburg, Russia : [publisher not identified], [1775]"
+  ],
+  "makers": [
+   "treskot, johann",
+   "kuvakin, ivan"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/public:gdc:2018694086:smf0012/full/!7000,7000/0/default.jpg",
+  "sha256": "35d420a3c3463ceea5bd578553d85edde2f9b49fdd9e8a168a0cc359022dea13",
+  "crop": [
+   525,
+   162,
+   6020,
+   4863
+  ],
+  "covers": []
+ },
+ {
+  "item": "2018694064",
+  "part": "central-south-asia",
+  "title": "General'nai︠a︡ karta Irkutskoĭ gubernii, soderzhashchai︠a︡ v sebe Irkutskui︠u︡, I︠A︡kutskui︠u︡ i Udinskui︠u︡ provint︠s︡ii",
+  "published": [
+   "Saint Petersburg, Russia : [publisher not identified], 1776."
+  ],
+  "makers": [
+   "treskot, johann"
+  ],
+  "url": "https://tile.loc.gov/image-services/iiif/public:gdc:2018694064:smf0039/full/!7000,7000/0/default.jpg",
+  "sha256": "5196ceb12d07bb38db1988bd80e3bc1f68a6ffb8864d6a3dfe869f20c5dcccef",
+  "crop": [
+   490,
+   210,
+   6020,
+   4834
+  ],
+  "covers": []
+ }
+]

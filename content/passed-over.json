@@ -1,0 +1,1064 @@
+[
+ {
+  "part": "europe",
+  "item": "2018759311",
+  "title": "Russiae, Moscoviae et Tartariae descriptio, Anthony Jenkinson",
+  "reason": "The scan shows a printed facsimile with Russian notes, not the sheet of 1562."
+ },
+ {
+  "part": "europe",
+  "item": "2018759312",
+  "title": "Tabula Russiae, Hessel Gerritsz",
+  "reason": "A later facsimile, not the sheet of 1613."
+ },
+ {
+  "part": "europe",
+  "item": "2018759314",
+  "title": "Map of all Siberian towns and lands, Semyon Remezov",
+  "reason": "A later facsimile, not the drawing of 1699."
+ },
+ {
+  "part": "europe",
+  "item": "2021668434",
+  "title": "Mediterranean Sea region, Paolo Forlani",
+  "reason": "Dated 1569, but the imprint \"Claudij Ducheti formis\" belongs to a later reissue in Rome. The edition is unclear."
+ },
+ {
+  "part": "europe",
+  "item": "2004629175",
+  "title": "Expeditionis Hispanorum in Angliam vera descriptio",
+  "reason": "A title page, not a map."
+ },
+ {
+  "part": "europe",
+  "item": "00556409",
+  "title": "Map of the Empire of Germany, L. Delarochette",
+  "reason": "The scan shows two separate halves with a gap."
+ },
+ {
+  "part": "europe",
+  "item": "2021668473",
+  "title": "Plan of Warsaw, Rizzi Zannoni",
+  "reason": "A town plan; nothing on it allows the year to be reasoned out."
+ },
+ {
+  "part": "europe",
+  "item": "2013593155",
+  "title": "Eclipse of the sun over Europe, Isaak Tirion",
+  "reason": "The sheet is about the eclipse of 1748 and names it everywhere."
+ },
+ {
+  "part": "europe",
+  "item": "2004629232",
+  "title": "Russia in Empire, M. J. Kruming",
+  "reason": "The scan shows a folder, its cover and two maps at once."
+ },
+ {
+  "part": "middle-east",
+  "item": "2021668707",
+  "title": "Sixth map of Asia after Ptolemy, Mercator",
+  "reason": "The plate was reprinted for a century and the edition is not stated."
+ },
+ {
+  "part": "middle-east",
+  "item": "2021668401",
+  "title": "Holy Land, Heinrich Bünting",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "middle-east",
+  "item": "2005625325",
+  "title": "The three Arabias, Nicolas Sanson",
+  "reason": "There are already three maps by the Sanson family."
+ },
+ {
+  "part": "middle-east",
+  "item": "2009580106",
+  "title": "Deserts of Egypt, Michallet",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "middle-east",
+  "item": "2006629146",
+  "title": "Holy Land, Nicolaes Visscher",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "middle-east",
+  "item": "2021668547",
+  "title": "Persian Gulf, Bellin",
+  "reason": "The map fills only a small part of the scan and is under 4,000 pixels wide."
+ },
+ {
+  "part": "middle-east",
+  "item": "2021668677",
+  "title": "Red Sea, d'Anville",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "africa",
+  "item": "2020587731",
+  "title": "Chart of the South Atlantic, John Thornton",
+  "reason": "Mostly empty sea and faded; nothing narrows the year."
+ },
+ {
+  "part": "africa",
+  "item": "2021668451",
+  "title": "Africa after d'Anville, Laurie & Whittle",
+  "reason": "The scan shows two separate halves with a dark gap."
+ },
+ {
+  "part": "middle-east",
+  "item": "2021668729",
+  "title": "Arabia, Lizars",
+  "reason": "Nothing on it narrows the year enough."
+ },
+ {
+  "part": "central-south-asia",
+  "item": "2024592869",
+  "title": "India after Ptolemy, Lorenz Fries",
+  "reason": "Shows the India of the 2nd century; nothing narrows the year of printing."
+ },
+ {
+  "part": "central-south-asia",
+  "item": "2021668613",
+  "title": "Great Tartary, Covens and Mortier",
+  "reason": "Nearly the same map as Delisle's of 1706."
+ },
+ {
+  "part": "central-south-asia",
+  "item": "2013593037",
+  "title": "General map of Central Asia, Vienna",
+  "reason": "One sheet out of twelve, mostly title and legend."
+ },
+ {
+  "part": "central-south-asia",
+  "item": "2007627497",
+  "title": "Tibet, Royal Geographical Society",
+  "reason": "The varnish has darkened so much that the names cannot be read."
+ },
+ {
+  "part": "central-south-asia",
+  "item": "2021668597",
+  "title": "Afghanistan and its neighbours, Carl Flemming",
+  "reason": "Nearly the same subject and years as the War Office map of 1912."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2021668688",
+  "title": "Sumatra, Gastaldi for Ramusio",
+  "reason": "Printed again in 1565 and 1606; the edition is not stated."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2021668733",
+  "title": "Asia, Ortelius",
+  "reason": "The plate was reprinted for decades and the edition is not stated."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2021668270",
+  "title": "Huang Ming zhi fang di tu",
+  "reason": "One opening of an atlas; nothing on it narrows the year."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2021668272",
+  "title": "Outline map of Japan, Ishikawa Tomonobu",
+  "reason": "Nearly the same as the map of 1691 by the same maker, and smaller in the scan."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2006629364",
+  "title": "China, Cluver",
+  "reason": "The catalogue says 1697, a note on the sheet 1704."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "83691553",
+  "title": "Chosŏn chido, map of Korea",
+  "reason": "The scan lies on its side and half of it is a later Japanese text with the date."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "89691027",
+  "title": "San cai yi guan tu, Lü Fu",
+  "reason": "A chart of all knowledge, mostly text; the map is a small part."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2006629386",
+  "title": "China, Mathew Carey",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2006458368",
+  "title": "China, Rand McNally",
+  "reason": "Three later library stamps with years lie in the middle of the map."
+ },
+ {
+  "part": "americas",
+  "item": "2021668321",
+  "title": "Brazil, Gastaldi for Ramusio",
+  "reason": "Printed in 1556, 1565 and 1606; the edition is not stated."
+ },
+ {
+  "part": "americas",
+  "item": "2003627080",
+  "title": "Brazil, Nicolas Sanson",
+  "reason": "There are already three maps by the Sanson family."
+ },
+ {
+  "part": "americas",
+  "item": "2004629170",
+  "title": "South America, Levinus Hulsius",
+  "reason": "The scan shows two separate halves."
+ },
+ {
+  "part": "americas",
+  "item": "2021668384",
+  "title": "Brazil, Albrizzi",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "oceania",
+  "item": "97683597",
+  "title": "The Great Ocean, voyage of La Pérouse",
+  "reason": "The catalogue says 1788, but the atlas of the voyage appeared in 1797."
+ },
+ {
+  "part": "oceania",
+  "item": "2018693831",
+  "title": "New Zealand, Krusenstern",
+  "reason": "Part of the sheet is missing from the scan."
+ },
+ {
+  "part": "africa",
+  "item": "2021668727",
+  "title": "Land of Prester John, Jodocus Hondius",
+  "reason": "The catalogue gives 1619, but the plate was printed earlier."
+ },
+ {
+  "part": "africa",
+  "item": "2021668731",
+  "title": "Egypt, Nubia and Abyssinia, Guillaume Delisle",
+  "reason": "Faint, and nothing on it narrows the year."
+ },
+ {
+  "part": "africa",
+  "item": "2007630121",
+  "title": "Algeria by tribes, Carette and Warnier",
+  "reason": "The scan shows two sheets with a gap."
+ },
+ {
+  "part": "africa",
+  "item": "2008629057",
+  "title": "Colony of Eritrea, Italian military institute",
+  "reason": "The scan is a title sheet."
+ },
+ {
+  "part": "africa",
+  "item": "2009578537",
+  "title": "Colony of Eritrea, Italian military institute",
+  "reason": "One sheet of a series, mostly empty."
+ },
+ {
+  "part": "africa",
+  "item": "2009578552",
+  "title": "German East Africa, sheet Moa",
+  "reason": "One sheet of a series."
+ },
+ {
+  "part": "africa",
+  "item": "2005625330",
+  "title": "Africa, John Senex",
+  "reason": "The catalogue only guesses the year (1725?)."
+ },
+ {
+  "part": "africa",
+  "item": "2005625339",
+  "title": "Barbary, Nigritia and Guinea, Guillaume Delisle",
+  "reason": "The catalogue only guesses the year of this print (1707 or 1718)."
+ },
+ {
+  "part": "africa",
+  "item": "2017585730",
+  "title": "Africa, R. and J. Ottens",
+  "reason": "The catalogue only guesses the year (1730?), and the varnish is dark."
+ },
+ {
+  "part": "africa",
+  "item": "2009578548",
+  "title": "Eastern Equatorial Africa, E. G. Ravenstein",
+  "reason": "One sheet of a series, mostly title."
+ },
+ {
+  "part": "africa",
+  "item": "2009580104",
+  "title": "The Nile valley, Stanford",
+  "reason": "The catalogue only gives \"about 1910\"."
+ },
+ {
+  "part": "africa",
+  "item": "2012593359",
+  "title": "Libreville, French Equatorial Africa",
+  "reason": "The catalogue only guesses the year (1910?)."
+ },
+ {
+  "part": "africa",
+  "item": "2012593695",
+  "title": "The Anglo-Egyptian Sudan of 1921",
+  "reason": "The same subject as the War Office map of 1904."
+ },
+ {
+  "part": "africa",
+  "item": "2021668433",
+  "title": "Africa, Giacomo Gastaldi",
+  "reason": "The scan shows two halves with a gap and a missing part."
+ },
+ {
+  "part": "africa",
+  "item": "2020587728",
+  "title": "Chart of the Mediterranean, Jaume Olives",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "africa",
+  "item": "98687116",
+  "title": "Journeys of Barth and Livingstone, August Petermann",
+  "reason": "The scan is only 3,226 pixels high, below the limit of 4,000."
+ },
+ {
+  "part": "europe",
+  "item": "2021668388",
+  "title": "The northern kingdoms, Covens and Mortier",
+  "reason": "The catalogue says 1700, but the firm Covens and Mortier did not exist before 1721."
+ },
+ {
+  "part": "europe",
+  "item": "2009579459",
+  "title": "Switzerland, John Senex",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "europe",
+  "item": "2002624014",
+  "title": "France, after Sanson",
+  "reason": "There are already three maps by the Sanson family."
+ },
+ {
+  "part": "europe",
+  "item": "2009579457",
+  "title": "Switzerland, Brion de la Tour",
+  "reason": "There is already a map of Switzerland from these years, and nothing narrows the year."
+ },
+ {
+  "part": "europe",
+  "item": "85694389",
+  "title": "Spain and Portugal, Robert Sayer",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "europe",
+  "item": "2021668376",
+  "title": "Holland, Homann heirs",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "europe",
+  "item": "2009579456",
+  "title": "Switzerland, Laurie and Whittle",
+  "reason": "There is already a map of Switzerland from these years."
+ },
+ {
+  "part": "europe",
+  "item": "2021668382",
+  "title": "Spain and Portugal, Tomás López",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "europe",
+  "item": "2009579458",
+  "title": "Swisserland, Dobson after Pinkerton",
+  "reason": "There are already two maps of Switzerland from these years."
+ },
+ {
+  "part": "europe",
+  "item": "2018588038",
+  "title": "Post and railway map of Germany, Justus Perthes",
+  "reason": "Nearly the same as the Berlin railway map of 1855."
+ },
+ {
+  "part": "europe",
+  "item": "2018588028",
+  "title": "Post and travel map of Germany, Carl Jügel",
+  "reason": "Nearly the same as the Berlin railway map of 1855."
+ },
+ {
+  "part": "europe",
+  "item": "2016585055",
+  "title": "The proposed frontiers of Poland",
+  "reason": "The catalogue only guesses the year (1918?)."
+ },
+ {
+  "part": "europe",
+  "item": "2012593211",
+  "title": "Peoples and states in Central Europe, Wilhelm Winkler",
+  "reason": "The catalogue only guesses the year (1924?)."
+ },
+ {
+  "part": "europe",
+  "item": "2016585552",
+  "title": "The victory of October and its importance, 1928",
+  "reason": "The rights of the poster's artist are not clear."
+ },
+ {
+  "part": "europe",
+  "item": "2012593201",
+  "title": "Sicily, Antonio Vallardi",
+  "reason": "Torn, and nothing on it narrows the year."
+ },
+ {
+  "part": "europe",
+  "item": "2007627466",
+  "title": "Zones of civilization of the Balkans, Jovan Cvijić",
+  "reason": "Nearly the same as his ethnographic map of 1918."
+ },
+ {
+  "part": "europe",
+  "item": "2020587132",
+  "title": "Index sheet to the map of western Russia",
+  "reason": "An index sheet, not a map to look at."
+ },
+ {
+  "part": "europe",
+  "item": "99446224",
+  "title": "Sea chart behind Ireland, Hendrick Doncker",
+  "reason": "Two pieces of the sheet are missing."
+ },
+ {
+  "part": "europe",
+  "item": "2005634040",
+  "title": "Sea atlas, Jean André Brémond",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "europe",
+  "item": "2010588171",
+  "title": "Sagamore Hill, National Park Service",
+  "reason": "A leaflet of 2010."
+ },
+ {
+  "part": "middle-east",
+  "item": "2021668544",
+  "title": "Arabia and the Red Sea, John Cary",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "middle-east",
+  "item": "2021668546",
+  "title": "Arabia, Heinrich Kiepert for Carl Ritter",
+  "reason": "Nearly the same subject and years as Meyer's map of 1845."
+ },
+ {
+  "part": "middle-east",
+  "item": "2021668539",
+  "title": "European Turkey, Brué, revised by Levasseur",
+  "reason": "The catalogue says 1816, but the publisher and the reviser named on the sheet belong to the 1870s."
+ },
+ {
+  "part": "middle-east",
+  "item": "2013593025",
+  "title": "Persia and Arabia, Colton",
+  "reason": "Nearly the same as Johnson's map of 1864."
+ },
+ {
+  "part": "middle-east",
+  "item": "2013593036",
+  "title": "Asian provinces of the Ottoman Empire, Kiepert",
+  "reason": "The scan shows six sections with wide gaps."
+ },
+ {
+  "part": "middle-east",
+  "item": "2003627036",
+  "title": "Persian Empire of Darius, Moullart-Sanson",
+  "reason": "Shows antiquity, and there are already three maps by the Sanson family."
+ },
+ {
+  "part": "middle-east",
+  "item": "2017586278",
+  "title": "Armenia and Georgia, Bellin",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "middle-east",
+  "item": "2021668730",
+  "title": "Arabia and Asian Turkey, Bachiene after Bowen",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "middle-east",
+  "item": "2021668590",
+  "title": "Arabia, Rigobert Bonne",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "middle-east",
+  "item": "2017586288",
+  "title": "Empire of the Great Turk, William Berry",
+  "reason": "The catalogue says 1680, but the sheet is dedicated to James II, king from 1685."
+ },
+ {
+  "part": "middle-east",
+  "item": "2021668711",
+  "title": "Turcicum Imperium, Blaeu",
+  "reason": "The plate was reprinted for decades and the edition is not stated."
+ },
+ {
+  "part": "middle-east",
+  "item": "2021668412",
+  "title": "Arabia, Jan Jansson",
+  "reason": "The plate was reprinted and nothing on it narrows the year."
+ },
+ {
+  "part": "middle-east",
+  "item": "2013593032",
+  "title": "The Euphrates valley, Stanford",
+  "reason": "The catalogue gives no year."
+ },
+ {
+  "part": "middle-east",
+  "item": "2021668625",
+  "title": "War map of Egypt and the Near East, Alexander Gross",
+  "reason": "The maker died in 1958, so it is still protected in Europe."
+ },
+ {
+  "part": "middle-east",
+  "item": "2016585164",
+  "title": "Ethnographical maps, War Office",
+  "reason": "The scan shows a book cover."
+ },
+ {
+  "part": "central-south-asia",
+  "item": "2024592872",
+  "title": "Farther India after Ptolemy, Lorenz Fries",
+  "reason": "Shows the India of the 2nd century; nothing narrows the year of printing."
+ },
+ {
+  "part": "central-south-asia",
+  "item": "2021668698",
+  "title": "Persia, Armenia, Anatolia and Arabia, de Wit",
+  "reason": "The plate was reprinted and nothing on it narrows the year."
+ },
+ {
+  "part": "central-south-asia",
+  "item": "2013593014",
+  "title": "The expedition of Alexander, d'Anville",
+  "reason": "Shows antiquity; nothing narrows the year of printing."
+ },
+ {
+  "part": "central-south-asia",
+  "item": "2018588070",
+  "title": "Hindostan, George and John Cary",
+  "reason": "The scan shows sections with gaps."
+ },
+ {
+  "part": "central-south-asia",
+  "item": "2006626073",
+  "title": "Highland of Iran, C. F. Weiland",
+  "reason": "Nearly the same subject and years as Stieler's map of 1835."
+ },
+ {
+  "part": "central-south-asia",
+  "item": "2013593003",
+  "title": "Turkey in Asia, Persia and Afghanistan, Lapie",
+  "reason": "Too faint to read, and nothing narrows the year."
+ },
+ {
+  "part": "central-south-asia",
+  "item": "2021668593",
+  "title": "Asia, south western sheet, Colton",
+  "reason": "Nearly the same as Johnson's map of 1864."
+ },
+ {
+  "part": "central-south-asia",
+  "item": "2006627700",
+  "title": "Asia and Europe, Rand McNally",
+  "reason": "Contains the same map as the sheet of 1881 by the same maker."
+ },
+ {
+  "part": "central-south-asia",
+  "item": "2004629231",
+  "title": "Persia, Afghanistan and Baluchistan, Rand McNally",
+  "reason": "More than half of the scan is text."
+ },
+ {
+  "part": "central-south-asia",
+  "item": "2007628530",
+  "title": "Map of Tibet, 1904",
+  "reason": "The scan shows three strips with wide gaps."
+ },
+ {
+  "part": "americas",
+  "item": "2006626018",
+  "title": "New Spain, after Humboldt",
+  "reason": "The sheet is torn and partly missing."
+ },
+ {
+  "part": "americas",
+  "item": "2001620474",
+  "title": "Brazil, now called New Portugal, Mathew Carey",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "americas",
+  "item": "2015591088",
+  "title": "The United States and Canada, J. and A. Walker",
+  "reason": "The scan shows four sections with gaps."
+ },
+ {
+  "part": "americas",
+  "item": "2021668361",
+  "title": "The Brazilian Empire, Conrado de Niemeyer",
+  "reason": "The varnish has darkened so much that the names cannot be read."
+ },
+ {
+  "part": "americas",
+  "item": "98687149",
+  "title": "The Spanish-American War, Goff",
+  "reason": "The sheet names the year of the war in dozens of notes."
+ },
+ {
+  "part": "americas",
+  "item": "2021668478",
+  "title": "Argentine railways 1899",
+  "reason": "Nearly the same as the map of 1911 by the same railway company."
+ },
+ {
+  "part": "americas",
+  "item": "2007627461",
+  "title": "Republic of Guatemala, 1895",
+  "reason": "The legend dates every line; the year stands everywhere."
+ },
+ {
+  "part": "americas",
+  "item": "2004629152",
+  "title": "Republic of Colombia, Enrique Vidal",
+  "reason": "The maker's year of death is not known, so the rights in Europe are unclear."
+ },
+ {
+  "part": "americas",
+  "item": "74693876",
+  "title": "British colonies, Homann heirs",
+  "reason": "There are already three maps by this maker."
+ },
+ {
+  "part": "americas",
+  "item": "73691858",
+  "title": "The thirteen United States, Homann heirs",
+  "reason": "There are already three maps by this maker."
+ },
+ {
+  "part": "americas",
+  "item": "2010592453",
+  "title": "Strait of Magellan, Jodocus Hondius",
+  "reason": "There are already three maps by this maker."
+ },
+ {
+  "part": "americas",
+  "item": "2021668440",
+  "title": "North-west coast of America, George Vancouver",
+  "reason": "Too faint to read, and the scan has a gap."
+ },
+ {
+  "part": "americas",
+  "item": "2001620472",
+  "title": "Brazil, National Exhibition of 1908",
+  "reason": "Nearly the same as the railway map of 1910 from the same ministry."
+ },
+ {
+  "part": "americas",
+  "item": "74695637",
+  "title": "The Antilles, Antonio Zatta",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "americas",
+  "item": "74693288",
+  "title": "The whole continent of America, Sayer and Bennett",
+  "reason": "The scan shows two halves with a gap."
+ },
+ {
+  "part": "americas",
+  "item": "97683586",
+  "title": "Manatus, the Vingboons map of Manhattan",
+  "reason": "The catalogue gives 1639, the year of the survey, but the sheet is a later copy."
+ },
+ {
+  "part": "americas",
+  "item": "2021668369",
+  "title": "Paraguay, Willem Blaeu",
+  "reason": "The catalogue year 1616 does not fit the first printing of this plate."
+ },
+ {
+  "part": "americas",
+  "item": "2003629916",
+  "title": "All America, Giovanni Giacomo Rossi",
+  "reason": "The scan shows only the western half."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2002626725",
+  "title": "Guang yu tu atlas",
+  "reason": "The scan shows a book cover."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2021668356",
+  "title": "Interior of Malacca, Godinho de Eredia",
+  "reason": "Without the scanner bed the map is under 4,000 pixels."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2021668278",
+  "title": "Sea and land routes from Edo to Nagasaki",
+  "reason": "One part of a long scroll; nothing on it narrows the year."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "gm71005171",
+  "title": "Japan, Nagakubo Sekisui, 1791",
+  "reason": "Too dark to read, and there is already an earlier print of this map."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "gm71005053",
+  "title": "World map, Zhuang Tingfu",
+  "reason": "Too dark to read."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2011585243",
+  "title": "Asia, Homann heirs",
+  "reason": "There are already three maps by this maker."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2006636641",
+  "title": "Asia, Guillaume Delisle",
+  "reason": "The sheet says 1700, but the address on it is that of a later printing."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2006629363",
+  "title": "China, Herman Moll",
+  "reason": "A small map on a page of text."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2006635530",
+  "title": "China, Bonne and Santini",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2006636623",
+  "title": "Asia, Laurie and Whittle",
+  "reason": "There are already three maps by this maker."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2015588080",
+  "title": "Japan and Korea, Admiralty chart",
+  "reason": "The scan is in odd pieces with a gap."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2007627805",
+  "title": "Amoy tea districts",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2006458352",
+  "title": "Chinese Empire, Century Atlas",
+  "reason": "There are already three maps from this atlas."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2007633876",
+  "title": "China, China Inland Mission",
+  "reason": "The scan shows four sheets with gaps."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2011458821",
+  "title": "Maps of Korea and Taiwan, Ozawa Tokuhei",
+  "reason": "One harbour plan out of an album."
+ },
+ {
+  "part": "central-south-asia",
+  "item": "2021668687",
+  "title": "Coasts from Gujarat to Siam, Pieter van der Aa",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "central-south-asia",
+  "item": "98687107",
+  "title": "Malabar and Coromandel, Homann heirs",
+  "reason": "There are already three maps by this maker."
+ },
+ {
+  "part": "central-south-asia",
+  "item": "2003627034",
+  "title": "Afghanistan, US Army engineers",
+  "reason": "Nearly the same subject and years as three other maps."
+ },
+ {
+  "part": "central-south-asia",
+  "item": "2021668610",
+  "title": "Part of Central Asia, Royal Geographical Society",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "central-south-asia",
+  "item": "2013593007",
+  "title": "Persia and Arabia, Cowperthwait",
+  "reason": "Nearly the same as Johnson's map of 1864."
+ },
+ {
+  "part": "central-south-asia",
+  "item": "2006626293",
+  "title": "Map of Tibet, after 1862",
+  "reason": "The catalogue only gives the earliest possible year."
+ },
+ {
+  "part": "central-south-asia",
+  "item": "99447692",
+  "title": "Routes of Asiatic Russia, 1901",
+  "reason": "The scan shows three strips with gaps."
+ },
+ {
+  "part": "middle-east",
+  "item": "2021668702",
+  "title": "Arabia, Herman Moll",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "middle-east",
+  "item": "2021668703",
+  "title": "Red Sea, d'Après de Mannevillette",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "middle-east",
+  "item": "2021668551",
+  "title": "Arabia, Samuel Dunn",
+  "reason": "Nearly the same as the Arabia of the same year and publisher."
+ },
+ {
+  "part": "middle-east",
+  "item": "99446187",
+  "title": "Palestine, d'Anville and Remondini",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "middle-east",
+  "item": "2021668618",
+  "title": "Arabia and the Persian Gulf, Survey of India",
+  "reason": "The scan shows two halves with a gap."
+ },
+ {
+  "part": "middle-east",
+  "item": "2021668619",
+  "title": "Schools of law and sects in Arabia, Achille Dardano",
+  "reason": "The maker's year of death is not confirmed, so the rights in Europe are unclear."
+ },
+ {
+  "part": "middle-east",
+  "item": "2021668659",
+  "title": "Lebanon after the French expedition",
+  "reason": "The catalogue says 1913, the sheet itself 1862."
+ },
+ {
+  "part": "middle-east",
+  "item": "2021668405",
+  "title": "Western East Indies, Frederik de Wit",
+  "reason": "The plate was reprinted for decades and nothing on it narrows the year."
+ },
+ {
+  "part": "africa",
+  "item": "98687196",
+  "title": "Barbary, Nigritia and Guinea, Elwe after Delisle",
+  "reason": "Printed in 1792 from a map of 1707, so what it shows is misleading."
+ },
+ {
+  "part": "africa",
+  "item": "2021668305",
+  "title": "Travel diary of Francisco de Lacerda",
+  "reason": "The scan shows a page of handwriting."
+ },
+ {
+  "part": "africa",
+  "item": "2024586199",
+  "title": "The Western Ocean, Emanuel Bowen",
+  "reason": "Nearly all sea, and the notes name the year several times."
+ },
+ {
+  "part": "oceania",
+  "item": "2018693834",
+  "title": "Fiji Islands, Krusenstern",
+  "reason": "A stained grey copy; nothing on it narrows the year."
+ },
+ {
+  "part": "world",
+  "item": "2017585632",
+  "title": "World, Nicolas de Fer",
+  "reason": "There are already two world maps by this maker."
+ },
+ {
+  "part": "world",
+  "item": "2017585702",
+  "title": "World, Jaillot after Sanson",
+  "reason": "There are already three maps by the Sanson family."
+ },
+ {
+  "part": "europe",
+  "item": "2021668532",
+  "title": "Wallachia, Serbia and Bulgaria, Mercator",
+  "reason": "The plate was reprinted for decades and the edition is not stated."
+ },
+ {
+  "part": "europe",
+  "item": "2021668709",
+  "title": "Europe, Hendrik Hondius",
+  "reason": "The catalogue year 1620 does not fit; the sheet names a later publisher."
+ },
+ {
+  "part": "europe",
+  "item": "2009581687",
+  "title": "Pieter van den Keere's atlas of the Netherlands",
+  "reason": "The scan shows a book cover."
+ },
+ {
+  "part": "europe",
+  "item": "2016586563",
+  "title": "Sea chart of the Mediterranean, Giovanni Battista Cavallini",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "europe",
+  "item": "2010592710",
+  "title": "Dordrecht and Briel, Matthäus Merian",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "world",
+  "item": "2021668720",
+  "title": "Hemisphere from the Miller Atlas",
+  "reason": "There are already three maps from this atlas."
+ },
+ {
+  "part": "europe",
+  "item": "76516940",
+  "title": "Blaeu's towns of the Netherlands",
+  "reason": "The scan shows a book cover."
+ },
+ {
+  "part": "europe",
+  "item": "99446222",
+  "title": "Southern Ireland, Nicolas Sanson",
+  "reason": "There are already three maps by the Sanson family."
+ },
+ {
+  "part": "europe",
+  "item": "2014588813",
+  "title": "Sea chart, Cavallini 1678",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "europe",
+  "item": "2021668370",
+  "title": "Marquisate of Antwerp, Carel Allard",
+  "reason": "Too dark, and nothing on it narrows the year."
+ },
+ {
+  "part": "europe",
+  "item": "2021668375",
+  "title": "Fortress of Ath, Frederik de Wit",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "europe",
+  "item": "2021668671",
+  "title": "Ulster, William Berry after Petty",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "europe",
+  "item": "2018587217",
+  "title": "Holland and Dutch Brabant, Covens and Mortier",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "europe",
+  "item": "2012593525",
+  "title": "Scotland, Emanuel Bowen",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "europe",
+  "item": "2021668681",
+  "title": "Bay of Vigo, James Basire",
+  "reason": "Printed in 1759 but shows the battle of 1702, which misleads."
+ },
+ {
+  "part": "europe",
+  "item": "2012586601",
+  "title": "Venice, Bellin",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "europe",
+  "item": "2018588066",
+  "title": "Siege of Mainz",
+  "reason": "Burnt and stained, and nothing on it narrows the year."
+ },
+ {
+  "part": "europe",
+  "item": "85695464",
+  "title": "England and Wales, puzzle map by John Wallis",
+  "reason": "Half of the scan shows the wooden box."
+ },
+ {
+  "part": "europe",
+  "item": "2021668670",
+  "title": "Ireland, Johann Baptist Homann",
+  "reason": "There are already three maps by this maker."
+ },
+ {
+  "part": "europe",
+  "item": "14002124",
+  "title": "Plan of Saint Petersburg 1753",
+  "reason": "The scan shows a title page."
+ },
+ {
+  "part": "europe",
+  "item": "2008627963",
+  "title": "Twenty-five miles round London, William Faden",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "europe",
+  "item": "2021668535",
+  "title": "Macedonia, Franz von Reilly",
+  "reason": "Without its margins the map is under 4,000 pixels."
+ },
+ {
+  "part": "europe",
+  "item": "85690166",
+  "title": "Vienna, Joseph Daniel von Huber",
+  "reason": "The scan shows only the upper half of the plan."
+ }
+]
