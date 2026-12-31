@@ -1,0 +1,23 @@
+2004629005|1850|Central America, by John Baily|John Baily, published by Trelawney Saunders|1910|Europe|2|21,72 clayton|92,80 panrail
+2015591077|1851|Italy with its post roads, by Vallardi|Pietro and Giuseppe Vallardi||Europe|2|41,42 italy61|36,20.5 milven
+98687132|1853|A map for emigrants to America, by Gotthelf Zimmermann|Gotthelf Zimmermann||Europe|1|82,77 fortyeight|15,55 transcon|10,37 minn49
+2006629371|1853|China, by J. and C. Walker|John and Charles Walker|1872|Europe|2|18,90.3 amherst|69,71 hk42b|85,30 yellowr
+2018588007|1853|Genoa, by Celestino Luigi Foppiani|Celestino Luigi Foppiani||Europe|2|45,62 turgen|72,9 sardgen
+2009579466|1854|The whole world with pictures, by J. H. Colton|Joseph Hutchins Colton|1893|North America|1|80,86.5 antarc40|12,27 alaskarus|84,44 perry
+2018588025|1854|Prussia, by Simon Schropp and Company|F. B. Engelhardt, for Simon Schropp and Company|1854|Europe|2|30,28 schles64|20,49 hanover66
+2018588020|1854|European Russia, by Carl Ferdinand Weiland|Carl Ferdinand Weiland|1847|Europe|2|29,80 bessarab56|44.5,43.5 railmos
+2018588019|1854|The Austrian Empire, by Franz Fried|Franz Fried||Europe|2|14,57 lombven59|68,62 voivod
+gm71005089|1854|Ezo, Sakhalin and the Kuril Islands, by Utagawa Sadahide|Utagawa Sadahide|1879|Japan|2|25,33 shimoda55|50,5.5 hokkaido69
+2018588039|1855|Railways of Germany, by the post office in Berlin|Prussian general post office||Europe|2|69,74 semmering|36.5,37 hanover66
+2018588036|1855|The Turkish Empire, by Heinrich Kiepert|Heinrich Kiepert|1899|Europe|2|36,18 unitprinc|43,86 suez69
+2021668540|1855|The theatre of war between Turks and Russians, by Auguste-Henri Dufour|Auguste-Henri Dufour|1865|Europe|1|80,81 crimwar|52,60 thessaly81
+2015588078|1855|Bombay|Surveyors in Bombay||Europe|2|17,79 gipr53|8,66 vt87
+2021668481|1855|Peru and Bolivia, by J. H. Colton|Joseph Hutchins Colton|1893|North America|2|51,87 atacama|63,33 acre
+2015591079|1856|The new border between Russia and Turkey, by James Wyld|James Wyld|1887|Europe|2|58,4 paris56|77,45 bessarab56
+2021668658|1856|Central America, by Adolphus Ranney|Adolphus Ranney||North America|2|33,87 walker56|58,60 mosquito
+2025370636|1858|Tehran, by the pupils of the Dar ul-Funun|Pupils of the Dar ul-Funun school||Persian world|2|60,20 tehwall|43,36 naser
+2006700180|1861|China and Japan, by Alexander Keith Johnston|Alexander Keith Johnston|1871|Europe|2|61,32.5 yellowr|87,79 yokoh59
+99466745|1862|The states of Central America, by Ernst von Gehuchte|Ernst von Gehuchte||Europe|2|90,46 panrail55|60.5,55 mosquito60
+map61000230|1863|Mexico, by Antonio García Cubas|Antonio García Cubas|1912|Latin America|1|50,8 mexemp|24,32 gadsden
+80695485|1863|Osaka, by Itamiya Zenbei|Itamiya Zenbei||Japan|2|36,15.5 osaka68|21,29 han71
+2013593026|1864|Turkey, Persia and Arabia, by Johnson and Ward|Alvin Jewett Johnson|1884|North America|2|33.6,38 suez69|75,46 baluch

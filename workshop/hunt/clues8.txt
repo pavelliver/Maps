@@ -1,0 +1,22 @@
+2005625333|1887|Honolulu, by the Hawaiian Government Survey|W. A. Wall, Hawaiian Government Survey||Oceania|2|14,80 hawsurvey|88,76 kapi77
+88694864|1888|Japan with pictures of its sights, by Sagano Hikotarō|Sagano Hikotarō||Japan|2|44,79 okinawa79|83,38.6 pref71
+2002624048|1889|Macau, for the Geographical Society of Lisbon|Geographical Society of Lisbon||Europe|3|75,77 lisbon87|26,15 ilhaverde
+2011594799|1890|German and British East Africa, by Richard Kiepert|Richard Kiepert|1915|Europe|2|33,3.5 helig90|6,37 kongo85
+2006627674|1890|Stanley's way through the great forest|Henry Morton Stanley|1904|Europe|2|10,84.5 emin87|70,63.2 ruanda94
+99466752|1890|Italy, by John Bartholomew|John Bartholomew the younger|1893|Europe|2|45,8 trent18|51,43 romeit70
+99446180|1890|Gold and silver in the Russian Empire|A. Jlyne||Europe|2|67,81 sibprofile|24,80 bukhara88
+2001620473|1892|The United States of Brazil, for Innocêncio Serzedelo Corrêa|Lauriano José Martins Penha, for Innocêncio Serzedelo Corrêa|1932|Latin America|1|81,75 brazil89|20,47 acre03
+2003627033|1893|Afghanistan and Baluchistan, by Hunt and Eaton|Hunt and Eaton||North America|2|29,35 penjdeh85|68,55 durand93
+2006636627|1894|Europe, by Rand McNally|Rand McNally and Company||North America|2|42,37 norsw05|56,69 berlin78
+2008621654|1895|Indochina, by the Pavie Mission|Pierre Cupet, Jean-Baptiste Friquegnon and Joseph de Malglaive|1934|Europe|2|86,84.5 indoch87|86,89 pavie95
+99466750|1897|Europe with its clocks, from the Century Atlas|The Century Company||North America|2|15,53 timez93|57,61 austrohu
+98687203|1898|A pin map of the war with Spain|War Map Publishing Company||North America|1|67,16 cuba98|56,61 manila98
+2003627059|1898|Colombia and Venezuela, by Rand McNally|Rand McNally and Company||North America|2|19,30 panama03|87,83 caracas83
+77696392|1898|Tomsk in Siberia, by S. A. Syrtsov|S. A. Syrtsov||Europe|3|78,8.5 tomsk96|63,37 transsib
+2009582410|1899|South Africa, by George H. Walker|George H. Walker and Company||North America|1|75,25 sar02|14,24 gswa84
+gm71005155|1899|Tianjin from above, by Feng Qihuang|Feng Qihuang||China|2|82,27 tjrail|48,51 tjwall
+2006458852|1900|China, by George H. Walker|George H. Walker and Company||North America|2|87,75 formjp|52,38 hankow06
+2006629788|1900|Beijing and Tianjin in the Boxer uprising, by Ferdinand von Richthofen|Ferdinand von Richthofen|1905|Europe|1|45,3 boxer|50,56 legat00
+2019585142|1901|Manchuria, by the Russian finance ministry|Leonid Borodovsky|1927|Europe|2|47,49.5 cer|28.5,83 kwant98
+2004629036|1902|Persia and Afghanistan, from the Century Atlas|The Century Company||North America|2|56.5,24 mervrail|40,50 anglor07
+2003627005|1902|Central America, from the Century Atlas|The Century Company||North America|2|32,60 nicanal|89,87 panama03

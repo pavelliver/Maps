@@ -215,3 +215,9 @@ east-southeast-asia|2019585154|Harbin|The scan shows two pieces with a gap.
 europe|2018588067|Operations of the Grande Armée|The title itself tells the campaign and its year.
 east-southeast-asia|80691955|Edo, Bushū Toshima-gun Edo shōzu|Printed in 1682 but shows the castle tower that burned down in 1657, so it copies an older map and misleads.
 europe|85695467|Europe as a jigsaw puzzle, John Wallis|Printed in 1814 but shows Poland and Swedish Finland as before 1795, so it misleads.
+africa|2019589339|The Daily Mail commercial map of Africa, George Philip|The catalogue only guesses the year (1898?).
+americas|2016586048|The river Roosevelt, Roosevelt-Rondon expedition|Cândido Rondon died in 1958, so the map is still protected in Europe.
+middle-east|2022590160|Armenia, H. F. B. Lynch and Felix Oswald|The co-author Felix Oswald may have lived until 1958; the rights in Europe are not certain.
+americas|2001620477|São Paulo, Alexandre Cococi and L. Fructuoso Costa|The makers' years of death are not known, so the rights in Europe are unclear.
+africa|2016431301|Ethiopia, Kh. B. Papazian|The maker's year of death is not known, so the rights in Europe are unclear.
+americas|2003682784|Railways of Brazil, Ernesto Lassance Cunha and others|The makers' years of death are not known, so the rights in Europe are unclear.

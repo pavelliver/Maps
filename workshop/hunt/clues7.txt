@@ -1,0 +1,24 @@
+80691918|1865|Japan, by Matsukawa Hanzan|Matsukawa Hanzan|1882|Japan|2|56.5,63.5 edo68|66,24.5 eztip
+2011593626|1866|Railways of Europe, by Theodor König|Theodor König||Europe|2|54.6,72.4 rome70|55,62 venetia66
+99447786|1868|Asiatic Russia, by Alexey Ilyin|Alexey Ilyin|1889|Europe|2|80,70 primorye60|24,80 turkestan67|55,60 transsib
+2015591054|1870|The Dominion of Canada, by John Bartholomew|John Bartholomew|1893|Europe|1|68,80 dominion67|84.5,44 pei73
+2003627063|1871|Brazil and Guiana, by G. W. and C. B. Colton|G. W. and C. B. Colton and Company|1916|North America|2|50,77 parana53|8,42 acre03
+2006629397|1872|China, Korea and Japan, by August Petermann|August Petermann|1878|Europe|2|31,29.5 yellowr2|33.5,82 taiwan95
+2006626498|1873|Korea, by the Japanese navy|Hydrographic office of the Japanese navy||Japan|3|1.2,58 jpnavy|45,65 korea76
+2021668550|1875|North-east Africa and Arabia, by August Petermann|August Petermann|1878|Europe|2|28.5,29 suez69b|17,61 mahdi|89,20 shammar
+2018694067|1875|Eastern Siberia, by Peter Kropotkin|Peter Kropotkin|1921|Europe|2|88,19 kropot|74,12.5 sakh75
+2003627047|1876|The Hawaiian Islands, by William DeWitt Alexander|William DeWitt Alexander, drawn by H. Giles|1913|Oceania|2|26,54 hawsurvey|79,68 hawaii98
+2012586603|1878|Paris, by the Institut géographique de Paris|Institut géographique de Paris, drawn by Édouard Dumas-Vorzet||Europe|1|31,51 expo78|33.5,55 eiffel89|58,14 arr60
+2004629229|1879|Afghanistan, by Jackson and Wyndham|Captains Jackson and Wyndham||North America|2|80,10 roberts78|17,29 merv84
+2021668609|1879|Central Asia and Afghanistan, by James Wyld|James Wyld|1887|Europe|2|26,36 merv84|70,29 kokand76
+2013593217|1881|Europe, by Richard Andree|Richard Andree|1912|Europe|2|61,74 erumelia|40.3,60.5 alsace71|57,83 thessaly81
+2006626070|1881|Persia and Afghanistan, by Rand McNally|Rand McNally and Company||North America|2|60,17 merv84|74,68 baluch
+2005625312|1881|Oahu, by the Hawaiian Government Survey|Hawaiian Government Survey||Oceania|2|76,20 hawsurvey|51,79 pearl87
+2006635259|1881|The Mexican National Railway|Mexican National Construction Company||North America|2|60,13.5 palmer80|49,45 mexrail84
+2008621656|1881|Eastern Indochina, by Jules-Léon Dutreuil de Rhins|Jules-Léon Dutreuil de Rhins|1894|Europe|2|64,16 tonkin83|63,84 cochin62|85,89 dutreuil
+2009580109|1882|Egypt and Palestine, by George May Powell|George May Powell||North America|2|65,69.5 suez69b|83,42 egypt82
+2005625334|1883|The languages of Africa, by Ravenstein and Cust|Ernst Georg Ravenstein, for Robert Needham Cust|1913|Europe|2|21,75 cust83|52,60 berlin84
+gm71005225|1884|Shanghai, by Xu Yucang|Xu Yucang||China|2|27,48 shwall|28,27 frcon49
+2013593034|1886|The Eastern question, by Edward Stanford|Edward Stanford|1904|Europe|2|14.5,40.3 erumelia2|72.4,51 merv84b
+2003627060|1886|Colombia, by Erhard brothers|Erhard brothers||Europe|2|20,33 panama03|81,83 colomb86
+2005625310|1886|The island of Hawaii, by the Hawaiian Government Survey|Hawaiian Government Survey||Oceania|2|76,74.5 hawsurvey|57,48 lava81

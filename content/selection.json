@@ -455,7 +455,7 @@
    130,
    110,
    4120,
-   3110
+   3030
   ],
   "covers": []
  },
@@ -1009,37 +1009,6 @@
   ]
  },
  {
-  "item": "2022590160",
-  "part": "middle-east",
-  "title": "Map of Armenia and adjacent countries",
-  "published": [
-   "London : Edward Stanford, 1901."
-  ],
-  "makers": [
-   "lynch, h. f. b. (harry finnis blosse)",
-   "edward stanford ltd",
-   "oswald, felix",
-   "shawe, w."
-  ],
-  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7150:g7150:ct011940/full/!7000,7000/0/default.jpg",
-  "sha256": "e98319bbb751eacc5830b1e8c0e561ee0af98dc1e262c8cfd6b8b1c78f5034af",
-  "crop": [
-   130,
-   380,
-   6790,
-   3960
-  ],
-  "covers": [
-   [
-    1080,
-    798,
-    122,
-    56,
-    "1901"
-   ]
-  ]
- },
- {
   "item": "2010593205",
   "part": "middle-east",
   "title": "Ana Vatan : [Turkey]",
@@ -1416,21 +1385,6 @@
   ]
  },
  {
-  "item": "2016431301",
-  "part": "africa",
-  "title": "YaʼItyop̣yā kārtā : Moʻā ʼanbasā zaʼemnagada Yehudā",
-  "published": [
-   "[Addis Ababa?] : Papazian, 1923."
-  ],
-  "makers": [
-   "papazian, kh. b."
-  ],
-  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8330:g8330:ct002308/full/!7000,7000/0/default.jpg",
-  "sha256": "0f99bb25fc33f8767fe2b8fc17098a088a4150ba185456e89e5ed0066ab8a31d",
-  "crop": null,
-  "covers": []
- },
- {
   "item": "2013593206",
   "part": "central-south-asia",
   "title": "L'Inde de ç̧à et de là le Gange ou est l'Empire du Grand Mogol et pays circonvoisins tirée de purchas et de diverses relations les plus nouvelles",
@@ -1672,7 +1626,12 @@
   ],
   "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7820:g7820:ct005079/full/full/0/default.jpg",
   "sha256": "d62b17c11860e89cd40fb1e8c6737825214bcc8f701388dc36e7318f282e2786",
-  "crop": null,
+  "crop": [
+   249,
+   332,
+   5101,
+   4215
+  ],
   "covers": []
  },
  {
@@ -2278,21 +2237,6 @@
   "covers": []
  },
  {
-  "item": "2019589339",
-  "part": "africa",
-  "title": "The \"Daily Mail\" commercial map of Africa : the Cape-Town to Cairo route",
-  "published": [
-   "London : George Philip & Son, [1898?]"
-  ],
-  "makers": [
-   "george philip & son"
-  ],
-  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8200:g8200:ct011329/full/!7000,7000/0/default.jpg",
-  "sha256": "8fdb56956363809d21052192af1a61de2b2d71e9cc436a782364ca0ac1e3c98b",
-  "crop": null,
-  "covers": []
- },
- {
   "item": "2021668541",
   "part": "europe",
   "title": "Geographical Map of Modern Northern Greece.",
@@ -2482,35 +2426,6 @@
     66,
     40,
     "library stamp 1916"
-   ]
-  ]
- },
- {
-  "item": "85695467",
-  "part": "europe",
-  "title": "Wallis's New map of Europe divided into its empires kingdoms &c. : from the latest astronomical observations",
-  "published": [
-   "London : Ino. Wallis, [1814]"
-  ],
-  "makers": [
-   "wallis, j. (john)",
-   "mc intyre"
-  ],
-  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5701:g5701a:ct006151/full/!7000,7000/0/default.jpg",
-  "sha256": "130983bc1cbf804df3d406f8bcc33253d6af3d2cee6e0029b6092fb463ce71bb",
-  "crop": [
-   84,
-   105,
-   5425,
-   4515
-  ],
-  "covers": [
-   [
-    928,
-    1546,
-    80,
-    54,
-    "April 6th 1814"
    ]
   ]
  },
@@ -3795,39 +3710,6 @@
   ]
  },
  {
-  "item": "2003682784",
-  "part": "americas",
-  "title": "Carta da viação ferrea do Brasil",
-  "published": [
-   "S[ão] Paulo : Secção Geographica Artistica da Compa. Lith. Hartmann-Reichenbach, 1910."
-  ],
-  "makers": [
-   "cunha, ernesto a. lassance",
-   "luiz, eugenio dilermando e.",
-   "calmon, miguel",
-   "roosevelt, belle",
-   "gama, alipio",
-   "roosevelt, theodore"
-  ],
-  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5401:g5401p:br000060/full/!7000,7000/0/default.jpg",
-  "sha256": "699ecf9a9cb7ef2fa4d4b273aca3d25be5fbb709f416a303093df38d3c9e9bb6",
-  "crop": [
-   105,
-   100,
-   5040,
-   4773
-  ],
-  "covers": [
-   [
-    4350,
-    4530,
-    175,
-    90,
-    "1910"
-   ]
-  ]
- },
- {
   "item": "87691568",
   "part": "americas",
   "title": "America",
@@ -4205,19 +4087,6 @@
    6510,
    4440
   ],
-  "covers": []
- },
- {
-  "item": "80691955",
-  "part": "east-southeast-asia",
-  "title": "Bushū Toshima-gun Edo shōzu",
-  "published": [
-   "[Japan : s.n.], Tenwa 2 [1682]"
-  ],
-  "makers": [],
-  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7964:g7964t:ct002119/full/!7000,7000/0/default.jpg",
-  "sha256": "7e3af48c74a6ea41a1ca61d4c7a0833d035c569d2121fda931a4729cd869023f",
-  "crop": null,
   "covers": []
  },
  {
@@ -6022,6 +5891,13 @@
     220,
     89,
     "1856"
+   ],
+   [
+    2680,
+    551,
+    200,
+    127,
+    "pencilled number 1667"
    ]
   ]
  },
@@ -6967,64 +6843,6 @@
     258,
     46,
     "earlier editions 1901, 1905, 1908, 1910"
-   ]
-  ]
- },
- {
-  "item": "2001620477",
-  "part": "americas",
-  "title": "Planta guia da cidade de São Paulo",
-  "published": [
-   "[S.l.], 1913."
-  ],
-  "makers": [
-   "cococi, alexandre mariano",
-   "companhia lithographica hartmann-reichenbach",
-   "costa, l. fructuoso"
-  ],
-  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5404:g5404s:ct000632/full/full/0/default.jpg",
-  "sha256": "b7a2aaa24a1c4f52c40dee64955df0b1c51571b9de3de58a724d6ff98574fcf3",
-  "crop": [
-   34,
-   25,
-   6694,
-   5048
-  ],
-  "covers": [
-   [
-    6494,
-    4851,
-    113,
-    60,
-    "1913"
-   ]
-  ]
- },
- {
-  "item": "2016586048",
-  "part": "americas",
-  "title": "Reconhecimento do Rio Roosevelt",
-  "published": [
-   "[Rio de Janeiro?] : Expedição Roosevelt-Rondon, [1914]"
-  ],
-  "makers": [
-   "roosevelt-rondon scientific expedition"
-  ],
-  "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5402:g5402r:ct01212301/full/!7000,7000/0/default.jpg",
-  "sha256": "535f53fc6251d206c33c7c2871d5a0266a59d02b99dbe1b523a1ac98b30d5eaa",
-  "crop": [
-   115,
-   105,
-   4349,
-   6790
-  ],
-  "covers": [
-   [
-    2218,
-    2912,
-    173,
-    104,
-    "1914"
    ]
   ]
  },

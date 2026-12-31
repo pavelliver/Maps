@@ -1288,5 +1288,53 @@
   "item": "2018588067",
   "title": "Operations of the Grande Armée",
   "reason": "The title itself tells the campaign and its year."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "80691955",
+  "title": "Edo, Bushū Toshima-gun Edo shōzu",
+  "reason": "Printed in 1682 but shows the castle tower that burned down in 1657, so it copies an older map and misleads."
+ },
+ {
+  "part": "europe",
+  "item": "85695467",
+  "title": "Europe as a jigsaw puzzle, John Wallis",
+  "reason": "Printed in 1814 but shows Poland and Swedish Finland as before 1795, so it misleads."
+ },
+ {
+  "part": "africa",
+  "item": "2019589339",
+  "title": "The Daily Mail commercial map of Africa, George Philip",
+  "reason": "The catalogue only guesses the year (1898?)."
+ },
+ {
+  "part": "americas",
+  "item": "2016586048",
+  "title": "The river Roosevelt, Roosevelt-Rondon expedition",
+  "reason": "Cândido Rondon died in 1958, so the map is still protected in Europe."
+ },
+ {
+  "part": "middle-east",
+  "item": "2022590160",
+  "title": "Armenia, H. F. B. Lynch and Felix Oswald",
+  "reason": "The co-author Felix Oswald may have lived until 1958; the rights in Europe are not certain."
+ },
+ {
+  "part": "americas",
+  "item": "2001620477",
+  "title": "São Paulo, Alexandre Cococi and L. Fructuoso Costa",
+  "reason": "The makers' years of death are not known, so the rights in Europe are unclear."
+ },
+ {
+  "part": "africa",
+  "item": "2016431301",
+  "title": "Ethiopia, Kh. B. Papazian",
+  "reason": "The maker's year of death is not known, so the rights in Europe are unclear."
+ },
+ {
+  "part": "americas",
+  "item": "2003682784",
+  "title": "Railways of Brazil, Ernesto Lassance Cunha and others",
+  "reason": "The makers' years of death are not known, so the rights in Europe are unclear."
  }
 ]

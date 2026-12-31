@@ -15,7 +15,7 @@ F={
 'congpol':('The title names a Kingdom of Poland, in Russian and Polish. The Congress of Vienna gave it to the tsar in 1815.','Congress Poland',['1815']),
 'krakow':('Kraków has a border of its own. It was a free city from 1815 to 1846.','Free City of Cracow',['1815','1846']),
 'novict':('There is no trace of the great lakes of East Africa. Speke reached Lake Victoria in 1858.','Lake Victoria',['1858','Speke']),
-'monsieur':('The title calls Brué mapmaker to Monsieur, the brother of the king. He became King Charles X himself in 1824.','Charles X',['1824']),
+'monsieur':('The title calls Brué mapmaker to Monsieur, the brother of the king. He became King Charles X himself in 1824.','Charles X of France',['1824']),
 'maine20':('Maine is a state of its own. It separated from Massachusetts in 1820.','Maine',['1820']),
 'arkansas19':('Arkansas is marked as a territory. It was created in 1819.','Arkansas Territory',['1819']),
 'mexsp':('The title speaks of Spanish possessions next door. Mexico became independent in 1821.','Mexican War of Independence',['1821']),

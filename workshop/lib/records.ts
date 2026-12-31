@@ -20,7 +20,7 @@ export interface MapRecord {
 
 export const PARTS = ['world', 'europe', 'middle-east', 'africa', 'central-south-asia', 'east-southeast-asia', 'americas', 'oceania'];
 export const LICENCES = ['public domain', 'CC0', 'CC BY 4.0', 'CC BY 3.0'];
-export const FROM = ['Europe', 'North America', 'China', 'Japan', 'Korea', 'Ottoman world', 'Persian world', 'India', 'Africa', 'Latin America', 'Southeast Asia'];
+export const FROM = ['Europe', 'North America', 'China', 'Japan', 'Korea', 'Ottoman world', 'Persian world', 'India', 'Africa', 'Latin America', 'Southeast Asia', 'Oceania'];
 const MAPS = new URL('../../content/maps/', import.meta.url);
 
 export const readMaps = (): MapRecord[] => existsSync(MAPS)
