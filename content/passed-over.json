@@ -55,12 +55,6 @@
  },
  {
   "part": "middle-east",
-  "item": "2021668707",
-  "title": "Sixth map of Asia after Ptolemy, Mercator",
-  "reason": "The plate was reprinted for a century and the edition is not stated."
- },
- {
-  "part": "middle-east",
   "item": "2021668401",
   "title": "Holy Land, Heinrich Bünting",
   "reason": "Nothing on it narrows the year; pure luck."
@@ -142,18 +136,6 @@
   "item": "2021668597",
   "title": "Afghanistan and its neighbours, Carl Flemming",
   "reason": "Nearly the same subject and years as the War Office map of 1912."
- },
- {
-  "part": "east-southeast-asia",
-  "item": "2021668688",
-  "title": "Sumatra, Gastaldi for Ramusio",
-  "reason": "Printed again in 1565 and 1606; the edition is not stated."
- },
- {
-  "part": "east-southeast-asia",
-  "item": "2021668733",
-  "title": "Asia, Ortelius",
-  "reason": "The plate was reprinted for decades and the edition is not stated."
  },
  {
   "part": "east-southeast-asia",
@@ -508,12 +490,6 @@
   "item": "2017586288",
   "title": "Empire of the Great Turk, William Berry",
   "reason": "The catalogue says 1680, but the sheet is dedicated to James II, king from 1685."
- },
- {
-  "part": "middle-east",
-  "item": "2021668711",
-  "title": "Turcicum Imperium, Blaeu",
-  "reason": "The plate was reprinted for decades and the edition is not stated."
  },
  {
   "part": "middle-east",
@@ -925,12 +901,6 @@
  },
  {
   "part": "europe",
-  "item": "2021668532",
-  "title": "Wallachia, Serbia and Bulgaria, Mercator",
-  "reason": "The plate was reprinted for decades and the edition is not stated."
- },
- {
-  "part": "europe",
   "item": "2021668709",
   "title": "Europe, Hendrik Hondius",
   "reason": "The catalogue year 1620 does not fit; the sheet names a later publisher."
@@ -1060,5 +1030,263 @@
   "item": "85690166",
   "title": "Vienna, Joseph Daniel von Huber",
   "reason": "The scan shows only the upper half of the plan."
+ },
+ {
+  "part": "europe",
+  "item": "2021668455",
+  "title": "Valencia, Tomás Vicente Tosca",
+  "reason": "The scan shows only a quarter of the plan."
+ },
+ {
+  "part": "africa",
+  "item": "2021668694",
+  "title": "Oran, Matthaeus Seutter",
+  "reason": "The catalogue year 1750 is only a guess at a plate made after 1732."
+ },
+ {
+  "part": "africa",
+  "item": "90683990",
+  "title": "Table Bay",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "africa",
+  "item": "2019589113",
+  "title": "The river Senegal, Bellin",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "central-south-asia",
+  "item": "2013593205",
+  "title": "The East Indies with the roads, Thomas Jefferys",
+  "reason": "The scan shows four pieces with gaps."
+ },
+ {
+  "part": "middle-east",
+  "item": "2021668711",
+  "title": "Turkish Empire",
+  "reason": "The catalogue names Blaeu, the sheet itself Jan Jansson, so the year is in doubt."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "gm71005094",
+  "title": "Settsu province, Osaka region",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "83675011",
+  "title": "Atlas of Korea",
+  "reason": "The scan shows a book cover."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2025367040",
+  "title": "Bengal and Bihar, James Rennell",
+  "reason": "The scan shows two halves with a gap."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "73691546",
+  "title": "Islands between Formosa and the Philippines",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "oceania",
+  "item": "96682027",
+  "title": "Pacific Ocean, Aaron Arrowsmith",
+  "reason": "Two of nine sheets are missing."
+ },
+ {
+  "part": "oceania",
+  "item": "2017585865",
+  "title": "The South Sea, Nicolas de Fer",
+  "reason": "The scan shows four pieces with gaps."
+ },
+ {
+  "part": "middle-east",
+  "item": "2021668536",
+  "title": "Turkey in Europe, Pieter van der Aa",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "middle-east",
+  "item": "2012593220",
+  "title": "Mediterranean, William Heather",
+  "reason": "The catalogue says 1797, but the dedication gives Nelson a title he received in 1798."
+ },
+ {
+  "part": "middle-east",
+  "item": "2021668399",
+  "title": "Holy Land, Hendrik Hondius",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "middle-east",
+  "item": "2004629154",
+  "title": "Ancient Assyria, Philippe de la Rue",
+  "reason": "Shows antiquity; nothing narrows the year of printing."
+ },
+ {
+  "part": "middle-east",
+  "item": "94681976",
+  "title": "A child's map of the ancient world, Alice York",
+  "reason": "The maker's year of death is not known, so the rights in Europe are unclear."
+ },
+ {
+  "part": "middle-east",
+  "item": "2021590502",
+  "title": "Bible lands, Sunday School Board",
+  "reason": "Shows antiquity; nothing narrows the year of printing."
+ },
+ {
+  "part": "middle-east",
+  "item": "2021668693",
+  "title": "Jerusalem, Nicolaes Visscher",
+  "reason": "The catalogue says 1756, long after the publisher's death."
+ },
+ {
+  "part": "middle-east",
+  "item": "2009582796",
+  "title": "Tehran under Naser al-Din Shah",
+  "reason": "The catalogue year 1889 does not match the year 1309 it quotes, which is 1891 or 1892."
+ },
+ {
+  "part": "world",
+  "item": "99463788",
+  "title": "World, drawn by a pupil in 1811",
+  "reason": "The scan is only 3,478 pixels wide, below the limit of 4,000."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "gm71005068",
+  "title": "The 23 provinces of the Great Qing",
+  "reason": "The catalogue only gives the earliest possible year."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2006629017",
+  "title": "Korea and the Bohai coast, Japanese army survey",
+  "reason": "The scan shows pieces with a gap."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2019585138",
+  "title": "Plan of Dalny",
+  "reason": "The catalogue only gives \"around 1899\"."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2019588123",
+  "title": "Canton, Daniel Vrooman",
+  "reason": "Too faint to read."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "73692130",
+  "title": "Hong Kong from the anchorage",
+  "reason": "A view, not a map."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2003627000",
+  "title": "Macao from the sea",
+  "reason": "A view, not a map."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2007627808",
+  "title": "Isothermal lines of China",
+  "reason": "Torn, and nothing on it narrows the year."
+ },
+ {
+  "part": "africa",
+  "item": "2016432163",
+  "title": "Submarine blockade areas, Wagner and Debes",
+  "reason": "The scan shows two sheets with a gap."
+ },
+ {
+  "part": "europe",
+  "item": "2018588041",
+  "title": "The Portuguese Douro, Joseph James Forrester",
+  "reason": "Much too long and low for a phone screen."
+ },
+ {
+  "part": "europe",
+  "item": "92684034",
+  "title": "Offensive of the Saint-Mihiel salient",
+  "reason": "The sheet names November 1918 in its subject; nothing is left to guess."
+ },
+ {
+  "part": "europe",
+  "item": "2026355003",
+  "title": "Georgian Military Road",
+  "reason": "Half profile, half plan; nothing on it narrows the year."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "gm71002481",
+  "title": "The Qing empire, Li Zhaoluo",
+  "reason": "One part of a larger map, with empty areas."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "gm71002478",
+  "title": "The island of Hainan",
+  "reason": "The catalogue only gives the latest possible year."
+ },
+ {
+  "part": "americas",
+  "item": "00556406",
+  "title": "Frontier of New Spain, José de Urrutia",
+  "reason": "The scan shows four sheets with gaps."
+ },
+ {
+  "part": "americas",
+  "item": "2010593343",
+  "title": "Hispaniola, Thomas Kitchin",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "americas",
+  "item": "2004629010",
+  "title": "Mexico, d'Anville and Santini",
+  "reason": "Nothing on it narrows the year; pure luck."
+ },
+ {
+  "part": "oceania",
+  "item": "2005625316",
+  "title": "Molokai, Hawaiian Government Survey",
+  "reason": "There are already three maps from this survey."
+ },
+ {
+  "part": "central-south-asia",
+  "item": "2013593027",
+  "title": "Central Asia, Colton",
+  "reason": "The same map as the Colton map of Afghanistan that is already in the game."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2007627526",
+  "title": "Asia, F. L. Güssefeld",
+  "reason": "There are already three maps by this publisher."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2018588187",
+  "title": "Bangkok, land survey",
+  "reason": "One sheet of a series, mostly empty."
+ },
+ {
+  "part": "east-southeast-asia",
+  "item": "2019585154",
+  "title": "Harbin",
+  "reason": "The scan shows two pieces with a gap."
+ },
+ {
+  "part": "europe",
+  "item": "2018588067",
+  "title": "Operations of the Grande Armée",
+  "reason": "The title itself tells the campaign and its year."
  }
 ]
