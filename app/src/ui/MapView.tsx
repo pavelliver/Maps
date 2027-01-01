@@ -18,13 +18,15 @@ export function MapView({ source, ratio, marks = [], describe, handle, children 
   const key = JSON.stringify(source);
   useEffect(() => {
     const v = OpenSeadragon({
-      element: box.current!, tileSources: source as never, showNavigationControl: false, immediateRender: false, blendTime: 0.15, imageLoaderLimit: 6, maxImageCacheCount: 120, drawer: 'canvas', visibilityRatio: 0.75, constrainDuringPan: true, minZoomImageRatio: 1, viewportMargins: under() ? { top: 50 } : undefined, maxZoomPixelRatio: 2.5,
+      element: box.current!, tileSources: source as never, showNavigationControl: false, immediateRender: false, blendTime: 0.15, imageLoaderLimit: 6, tileRetryMax: 30, tileRetryDelay: 1200, maxImageCacheCount: 120, drawer: 'canvas', visibilityRatio: 0.75, constrainDuringPan: true, minZoomImageRatio: 1, viewportMargins: under() ? { top: 50 } : undefined, maxZoomPixelRatio: 2.5,
       animationTime: calm() ? 0 : 0.6, springStiffness: 9, zoomPerScroll: 1.25, gestureSettingsMouse: { clickToZoom: false, dblClickToZoom: true }, gestureSettingsTouch: { clickToZoom: false, dblClickToZoom: true, flickEnabled: true }, preserveImageSizeOnResize: false,
     });
     // The game uses the keyboard for typing years, so the viewer must not react to it.
     Object.assign((v as unknown as { innerTracker: object }).innerTracker, { keyHandler: null, keyDownHandler: null });
     v.addOnceHandler('tile-drawn', () => setOpen(true)); v.addOnceHandler('open', () => { if (typeof source !== 'string') setOpen(true); });
-    view.current = v; return () => { v.destroy(); view.current = null; };
+    // A phone may lose its signal for a moment. The viewer asks again until the map is there.
+    let again = 0; v.addHandler('open-failed', () => { clearTimeout(again); again = window.setTimeout(() => v.open(source as never), 1200); });
+    view.current = v; return () => { clearTimeout(again); v.destroy(); view.current = null; };
   }, [key]);
   useEffect(() => {
     const v = view.current; if (!v) return;

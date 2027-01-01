@@ -9,8 +9,8 @@ const want = process.argv.slice(2), all = !want.length;
 const { url, stop } = await startServer(), b = await chromium.launch(), t0 = Date.now(), sec = () => `${((Date.now() - t0) / 1000).toFixed(0)} s`;
 type P = any; let bad = 0; const check = (ok: boolean, what: string) => { if (!ok) { bad++; console.log('  WRONG:', what); } };
 async function phone(name: string, o: object = {}) {
-  const c = await b.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, ...o }), p: P = await c.newPage(); p.setDefaultTimeout(20_000); p.errs = []; p.keys = new Set(); p.who = name;
-  p.on('console', (m: P) => { if (m.type() === 'error' && !/ERR_INTERNET_DISCONNECTED|WebSocket connection/.test(m.text())) p.errs.push(m.text().slice(0, 200)); }); p.on('pageerror', (e: Error) => p.errs.push(e.message)); p.on('request', (r: P) => { const m = /\/m\/([a-z]{12})\.dzi/.exec(r.url()); if (m) p.last = m[1]; });
+  const c = await b.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, ...o }), p: P = await c.newPage(); p.setDefaultTimeout(20_000); p.errs = []; p.lost = new Set(); p.keys = new Set(); p.who = name;
+  p.on('console', (m: P) => { if (m.type() === 'error' && !/ERR_INTERNET_DISCONNECTED|WebSocket connection|ERR_FAILED|^Tile |Unable to open/.test(m.text())) p.errs.push(m.text().slice(0, 200)); }); p.on('pageerror', (e: Error) => p.errs.push(e.message)); p.on('response', (x: P) => { if (x.url().includes('/m/')) { if (x.ok()) p.lost.delete(x.url()); else p.lost.add(x.url()); } }); p.on('request', (r: P) => { const m = /\/m\/([a-z]{12})\.dzi/.exec(r.url()); if (m) p.last = m[1]; });
   return p;
 }
 const shot = (p: P, n: string) => p.screenshot({ path: `out/play/${n}.png` });
@@ -18,6 +18,16 @@ const type = async (p: P, y: string) => { for (const d of y) await p.locator('.k
 const round = (p: P, n: number) => p.waitForFunction((k: number) => document.querySelector('.count b')?.textContent?.startsWith(`${k}/`) && document.querySelector('.keys'), n);
 const skip = async (p: P) => { await p.waitForSelector('.reveal'); await p.locator('.scale').tap(); await p.waitForSelector('.round.now'); };
 
+/** Every picture that failed has to have arrived in the end. */
+const arrived = (p: P) => check(!p.lost.size, `${p.who}: pictures that never arrived: ${[...p.lost].slice(0, 3).join(' ')}`);
+/** The line is cut for four seconds just as the first map starts to load. Afterwards the map must be there, sharp, by itself. */
+async function signal() {
+  const p = await phone('Cut'); let cut = true; const sharp = new Set<string>(); await p.route('**/m/**', (r: P) => (cut ? r.abort('internetdisconnected') : r.continue()));
+  p.on('response', (r: P) => { const m = /_files\/(1\d)\//.exec(r.url()); if (m && r.ok()) sharp.add(r.url()); });
+  await p.goto(url); await p.getByRole('button', { name: 'Play alone' }).tap(); await round(p, 1); await p.waitForTimeout(4000); cut = false;
+  const back = await p.waitForSelector('.scan.open', { timeout: 15_000 }).then(() => true, () => false); for (let i = 0; i < 3; i++) { await p.getByRole('button', { name: 'Zoom in' }).tap(); await p.waitForTimeout(500); } for (let i = 0; i < 40 && sharp.size < 2; i++) await p.waitForTimeout(200); await shot(p, 'cut'); check(back, 'the map did not come back after a short loss of signal'); check(sharp.size > 1, `only ${sharp.size} sharp pictures after the loss of signal`);
+  console.log(sec(), 'line cut while a map loads:', back ? 'the map came back' : 'NO MAP', sharp.size, 'sharp pictures'); await p.context().close();
+}
 async function alone() {
   const p = await phone('solo'); await p.goto(url); await p.waitForTimeout(600); await shot(p, 'home_first');
   await p.getByRole('button', { name: 'Play alone' }).tap(); await round(p, 1); check(await p.locator('.timer').count() === 0, 'alone starts without a clock');
@@ -61,7 +71,7 @@ async function room(size: number) {
   const table = await Promise.all(live.map((p) => p.locator('.standings li').evaluateAll((x: HTMLElement[]) => x.map((l) => [l.querySelector('i')!.textContent, l.querySelector('span')!.textContent, l.querySelector('b')!.textContent].join(' '))))); const same = table.map((t, i) => t.map((l: string) => l.replace(' You ', ` ${live[i].who} `)).join(', ')); check(new Set(same).size === 1, `different standings:\n   ${same.join('\n   ')}`);
   const totals = table[0].map((l: string) => Number(l.split(' ').at(-1)!.replace('−', '-'))); check(totals.every((t: number, i: number) => !i || t >= totals[i - 1]), 'lowest total first'); if (size === 5) await shot(lead, 'result_room');
   await lead.getByRole('button', { name: 'Play again' }).tap(); await Promise.all(live.map((p) => p.waitForSelector('.lobby'))); if (live.length > 1) { await lead.getByRole('button', { name: 'Start the game' }).tap(); await Promise.all(live.map((p) => round(p, 1))); }
-  for (const p of live) check(!p.errs.length, `${p.who}: ${p.errs.join(' | ')}`); console.log(sec(), `${size} phones: ${same[0]}`); await Promise.all(ps.map((p) => p.context().close()));
+  for (const p of live) { check(!p.errs.length, `${p.who}: ${p.errs.join(' | ')}`); arrived(p); } console.log(sec(), `${size} phones: ${same[0]}`); await Promise.all(ps.map((p) => p.context().close()));
 }
 async function doors() {
   const p = await phone('door'); await p.goto(`${url}/QQQQ`); await p.locator('#name').fill('Zoe'); await p.getByRole('button', { name: 'Join room QQQQ' }).tap(); await p.getByText('This room does not exist').waitFor(); await shot(p, 'no_room'); await p.getByRole('button', { name: 'Home' }).tap(); await p.waitForSelector('.home'); check(new URL(p.url()).pathname === '/', 'address goes home');
@@ -69,5 +79,5 @@ async function doors() {
   const s = await phone('small', { viewport: { width: 360, height: 740 }, colorScheme: 'dark' }); await s.goto(url); await s.waitForTimeout(400); await shot(s, 'home_small'); const l = await phone('land', { viewport: { width: 844, height: 390 } }); await l.goto(url); await l.waitForTimeout(400); await shot(l, 'home_land');
   for (const x of [p, d, s, l]) { check(!x.errs.length, `${x.who}: ${x.errs.join(' | ')}`); check(!(await x.evaluate(() => document.documentElement.scrollWidth > innerWidth)), `${x.who} scrolls sideways`); await x.context().close(); }
 }
-try { const jobs = [...(all || want.includes('alone') ? [alone(), doors()] : []), ...[2, 5].filter((n) => all || want.includes(String(n))).map(room)]; const r = await Promise.allSettled(jobs); if (all || want.includes('8')) r.push(...(await Promise.allSettled([room(8)]))); for (const x of r) if (x.status === 'rejected') { bad++; console.log('  FAILED:', String(x.reason.message).split('\n').slice(0, 4).join(' ')); } } finally { await b.close(); stop(); }
+try { const jobs = [...(all || want.includes('alone') ? [alone(), doors(), signal()] : []), ...(want.includes('signal') ? [signal()] : []), ...[2, 5].filter((n) => all || want.includes(String(n))).map(room)]; const r = await Promise.allSettled(jobs); if (all || want.includes('8')) r.push(...(await Promise.allSettled([room(8)]))); for (const x of r) if (x.status === 'rejected') { bad++; console.log('  FAILED:', String(x.reason.message).split('\n').slice(0, 4).join(' ')); } } finally { await b.close(); stop(); }
 console.log(bad ? `${bad} problems` : 'all games passed', 'after', sec()); process.exit(bad ? 1 : 0);
