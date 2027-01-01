@@ -305,3 +305,11 @@ The guide has no entry on countdowns; that part is my own design.
 | Only maps that have passed every check: 62 | The library's own rights statement has been read for these; for the others its website is not answering at the moment |
 
 **Proof.** `tests/browser/table.ts` plays it with a stand-in for claude.ai's room: alone, and with 2, 5 and 8 phones, with a reload, a slow phone and a leading phone that leaves in round 6. All end with the same standings. Not tested: several real people on claude.ai.
+
+## Online at Cloudflare with 62 maps (1 January 2027)
+
+| Choice | Why |
+|---|---|
+| The maps go up as static files with the game, not into picture storage (R2) | 62 maps are about 11,800 files; the free limit is 20,000. Requests for static files are free and are not counted, so a game costs only its room. Beyond about 100 maps R2 is needed |
+| `npm run release` checks the records, builds and uploads | One command, and it stops if a picture file is missing |
+| A map counts as copied only when its stamp is written last | A copy made while a map was still being cut left 130 of its 213 picture files out. The browser test found it |

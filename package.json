@@ -15,7 +15,8 @@
     "preview": "vite build --mode preview && node workshop/preview.ts dist/preview && mv dist/preview/preview.html dist/preview/index.html",
     "build": "vite build && node workshop/site.ts",
     "dev": "npm run build && wrangler dev",
-    "table": "node workshop/table.ts && vite build --mode table --outDir ../dist/tb && cp -r dist/tb/assets dist/table/ && cp dist/tb/table.html dist/table/index.html && rm -r dist/tb"
+    "table": "node workshop/table.ts && vite build --mode table --outDir ../dist/tb && cp -r dist/tb/assets dist/table/ && cp dist/tb/table.html dist/table/index.html && rm -r dist/tb",
+    "release": "npm run maps && npm run build && wrangler deploy"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261229.1",

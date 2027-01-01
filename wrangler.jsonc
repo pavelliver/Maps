@@ -3,8 +3,9 @@
   "name": "year-of-the-map",
   "main": "server/worker.ts",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "dist/site", "binding": "ASSETS", "run_worker_first": ["/api/*", "/m/*"], "not_found_handling": "single-page-application" },
+  "assets": { "directory": "dist/site", "binding": "ASSETS", "run_worker_first": ["/api/*"], "not_found_handling": "single-page-application" },
   "durable_objects": { "bindings": [{ "name": "ROOM", "class_name": "Room" }] },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Room"] }]
-  // For the release (Task 10): an R2 bucket named MAPS that holds out/maps. Without it the maps come from dist/site/m.
+  // The maps are static files in dist/site/m: free and not counted as requests. The limit is 20,000 files, about 100 maps.
+  // For more maps (Task 10): an R2 bucket bound as MAPS that holds out/maps, and "/m/*" added to run_worker_first.
 }
