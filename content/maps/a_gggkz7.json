@@ -38,7 +38,7 @@
       "source": "https://en.wikipedia.org/wiki/Ahmad_al-Mansur"
     },
     {
-      "text": "Jodocus Hondius signed this map. He published Mercator's atlas again in 1606.",
+      "text": "Jodocus Hondius printed this map. He published Mercator's atlas again in 1606.",
       "x": 6020,
       "y": 4434,
       "source": "https://en.wikipedia.org/wiki/Jodocus_Hondius"
@@ -52,7 +52,7 @@
   "licence": "public domain",
   "rights": "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse.",
   "checked": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
   }
 }

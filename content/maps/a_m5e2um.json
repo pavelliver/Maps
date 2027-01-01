@@ -1,0 +1,73 @@
+{
+  "id": "a_m5e2um",
+  "kind": "antique",
+  "part": "east-southeast-asia",
+  "region": "east-southeast-asia",
+  "title": "Beiping, by Wenya press",
+  "firstYear": 1930,
+  "lastYear": 1930,
+  "difficulty": 2,
+  "maker": {
+    "name": "Wenya press, Beiping",
+    "died": null,
+    "from": "China"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7824:g7824b:ct001947/full/!7000,7000/0/default.jpg",
+    "sha256": "6e1b74fbab99b4591dc622a9913ee0bafe9ca7f7746c900237ae2ca5d5e4b45a",
+    "width": 4949,
+    "height": 7000,
+    "crop": {
+      "x": 49,
+      "y": 140,
+      "w": 4850,
+      "h": 6629
+    },
+    "patches": [
+      {
+        "x": 3260,
+        "y": 6440,
+        "w": 417,
+        "h": 185,
+        "says": "中華民國十九年 (1930)"
+      },
+      {
+        "x": 4451,
+        "y": 6564,
+        "w": 109,
+        "h": 71,
+        "says": "1959 (1959)"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "xevysfvykapp",
+    "reveal": "yrggiwedoesx"
+  },
+  "clues": [
+    {
+      "text": "The large characters say Beiping. Beijing had this name from 1928 to 1949.",
+      "x": 3860,
+      "y": 560,
+      "source": "https://en.wikipedia.org/wiki/Names_of_Beijing"
+    },
+    {
+      "text": "The old palace is open as a museum. The last emperor had to leave it in 1924.",
+      "x": 2474,
+      "y": 3150,
+      "source": "https://en.wikipedia.org/wiki/Palace_Museum"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2006458554/",
+    "says": "[Beijing] : Beiping wen ya she fa xing, Minguo 19 [1930]"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+  "checked": {
+    "date": "2027-01-01",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "a_4tnty3",
+  "kind": "antique",
+  "part": "africa",
+  "region": "africa",
+  "title": "Africa by treaty, by the British Foreign Office",
+  "firstYear": 1909,
+  "lastYear": 1909,
+  "difficulty": 2,
+  "maker": {
+    "name": "Drawn by R. W. Brant for the British Foreign Office",
+    "died": null,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8m:g8200m:g8200m:gct00004:ca000001/full/!7000,7000/0/default.jpg",
+    "sha256": "89cc4e90634230df44d3e85a1bfb127660cbbd368c7517a038d5a7108b87a5ef",
+    "width": 6424,
+    "height": 7000,
+    "crop": {
+      "x": 150,
+      "y": 285,
+      "w": 6240,
+      "h": 6440
+    },
+    "patches": [
+      {
+        "x": 6087,
+        "y": 6494,
+        "w": 120,
+        "h": 78,
+        "says": "1996 (1996)"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "gjbbyqjjdkjh",
+    "reveal": "sdualetjtctt"
+  },
+  "clues": [
+    {
+      "text": "The key says Belgian Congo. Belgium took it over from its king in 1908.",
+      "x": 1092,
+      "y": 6300,
+      "source": "https://en.wikipedia.org/wiki/Belgian_Congo"
+    },
+    {
+      "text": "Orange lines mark the German colonies. Germany lost them in the First World War.",
+      "x": 2955,
+      "y": 5460,
+      "source": "https://en.wikipedia.org/wiki/German_colonial_empire"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/99446110/",
+    "says": "London : Printed for H. M. Stationery off., by Harrison and sons, 1909."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+  "checked": {
+    "date": "2027-01-01",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

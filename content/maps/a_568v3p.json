@@ -1,0 +1,66 @@
+{
+  "id": "a_568v3p",
+  "kind": "antique",
+  "part": "africa",
+  "region": "africa",
+  "title": "South Africa, by George H. Walker",
+  "firstYear": 1899,
+  "lastYear": 1899,
+  "difficulty": 1,
+  "maker": {
+    "name": "George H. Walker and Company",
+    "died": null,
+    "from": "North America"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8500:g8500:ct003079/full/full/0/default.jpg",
+    "sha256": "e7de94da0ec69ad3cbfb53e26f5caf9fdd28e32d3146982d176559ca36e39c25",
+    "width": 6805,
+    "height": 5740,
+    "crop": {
+      "x": 360,
+      "y": 370,
+      "w": 6150,
+      "h": 4980
+    },
+    "patches": [
+      {
+        "x": 5620,
+        "y": 5248,
+        "w": 135,
+        "h": 72,
+        "says": "Copyright 1899"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "bpvtbcmflvop",
+    "reveal": "lbpletjyttys"
+  },
+  "clues": [
+    {
+      "text": "The South African Republic is independent. Britain defeated it in the war of 1899 to 1902.",
+      "x": 5104,
+      "y": 1435,
+      "source": "https://en.wikipedia.org/wiki/South_African_Republic"
+    },
+    {
+      "text": "The land in the west is German. Germany took it in 1884.",
+      "x": 953,
+      "y": 1378,
+      "source": "https://en.wikipedia.org/wiki/German_South_West_Africa"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2009582410/",
+    "says": "Boston : Geo. H. Walker & Co., 1899."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+  "checked": {
+    "date": "2027-01-01",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

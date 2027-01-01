@@ -1,0 +1,58 @@
+{
+  "id": "a_h234qc",
+  "kind": "antique",
+  "part": "africa",
+  "region": "africa",
+  "title": "Cairo, by the Survey of Egypt",
+  "firstYear": 1920,
+  "lastYear": 1920,
+  "difficulty": 3,
+  "maker": {
+    "name": "Survey of Egypt",
+    "died": null,
+    "from": "Africa"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8304:g8304c:ct002478/full/!7000,7000/0/default.jpg",
+    "sha256": "735457d0f6f2dca992610b20777fa7a4616cbbe481fb83ad115c7693fb1b1133",
+    "width": 7000,
+    "height": 5257,
+    "crop": {
+      "x": 400,
+      "y": 445,
+      "w": 6070,
+      "h": 4390
+    },
+    "patches": [],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "rxfxkmfcntfx",
+    "reveal": "deoeayocwzmw"
+  },
+  "clues": [
+    {
+      "text": "Barracks of the British army stand by the Nile. Egypt was a British protectorate from 1914 to 1922.",
+      "x": 1939,
+      "y": 2303,
+      "source": "https://en.wikipedia.org/wiki/Sultanate_of_Egypt"
+    },
+    {
+      "text": "A bridge leads from the city to the island. It was built from 1869 to 1871 and replaced by a new one in 1931.",
+      "x": 1820,
+      "y": 2429,
+      "source": "https://en.wikipedia.org/wiki/Qasr_El_Nil_Bridge"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2009580102/",
+    "says": "[Cairo] : Survey of Egypt, 1920."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+  "checked": {
+    "date": "2027-01-01",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

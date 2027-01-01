@@ -33,9 +33,9 @@
   },
   "clues": [
     {
-      "text": "Hormuz is shown as the key to the Gulf. Portugal lost it to Persia and England in 1622.",
-      "x": 2800,
-      "y": 2273,
+      "text": "Hormuz lies at the mouth of the Gulf. Portugal lost it to Persia and England in 1622.",
+      "x": 2930,
+      "y": 2112,
       "source": "https://en.wikipedia.org/wiki/Hormuz_Island"
     },
     {
@@ -53,7 +53,7 @@
   "licence": "public domain",
   "rights": "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse.",
   "checked": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
   }
 }

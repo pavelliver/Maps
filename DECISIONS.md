@@ -319,3 +319,16 @@ Address: https://play.year-of-the-map.workers.dev
 | A phone that is silent for 24 seconds is away | A locked phone does not say goodbye. Without a time limit everyone would have waited for it. Found by running the tests against the live server |
 | `GAME_URL=https://… NODE_USE_ENV_PROXY=1` runs the same tests against the live server | The internet behaves differently from this computer |
 | Neutral address | Nothing in it points to the owner |
+
+## 100 maps, and a second check (1 January 2027)
+
+| Choice | Why |
+|---|---|
+| 38 maps added, chosen to even out centuries and parts of the world; 31 of 100 makers are from outside Europe | The first 62 leaned on the 1500s and on Europe |
+| Each of the 100 was looked at a second time: the sheet as players see it, with every clue spot enlarged next to its text | The brief asks for a second check from scratch |
+| Of 50 new candidates 7 were dropped | The thing a clue speaks of could not be confirmed on the sheet, or the sheet was a later reprint (Oahu 1881) |
+| Of the 62 maps already online 14 were corrected | One clue was plainly wrong (the Suez Canal is drawn on the map of 1869), one map still showed its year (1566, on a curved ribbon), the others had a pin beside the spot, a loose wording or a later date in pencil. That is more than 1 in 20, so the enlarged second look is now part of the method for every further map |
+| A search by machine in eight directions was tried and dropped | It did not find the 1566 in a control, so it proves nothing. All maps whose year has no cover, but which the catalogue dates without brackets, were searched by eye instead: title, notes, margins |
+| A map whose picture changes gets new file names | Phones keep pictures for a year |
+
+193 further maps wait in `content/waiting`. They need the library's rights note and the second look.

@@ -1,0 +1,66 @@
+{
+  "id": "a_squ3s7",
+  "kind": "antique",
+  "part": "central-south-asia",
+  "region": "central-south-asia",
+  "title": "Tartary, by Guillaume Delisle",
+  "firstYear": 1706,
+  "lastYear": 1706,
+  "difficulty": 2,
+  "maker": {
+    "name": "Guillaume Delisle",
+    "died": 1726,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7270:g7270:mf000003/full/!7000,7000/0/default.jpg",
+    "sha256": "372dccdc06c5706fa82d2400fc6e9d40ff76632f38d7ce5ba5506d3390fb8929",
+    "width": 7000,
+    "height": 4989,
+    "crop": {
+      "x": 500,
+      "y": 130,
+      "w": 5960,
+      "h": 4500
+    },
+    "patches": [
+      {
+        "x": 1260,
+        "y": 4046,
+        "w": 106,
+        "h": 66,
+        "says": "1706"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "juyksnnyizde",
+    "reveal": "lrvifnzykmcn"
+  },
+  "clues": [
+    {
+      "text": "A note names the treaty of Nipchou. At Nerchinsk, Russia and China agreed on their border in 1689.",
+      "x": 5390,
+      "y": 1547,
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Nerchinsk"
+    },
+    {
+      "text": "Kamchatka is missing in the far east. Cossacks under Atlasov reached it in 1697.",
+      "x": 5950,
+      "y": 1197,
+      "source": "https://en.wikipedia.org/wiki/Vladimir_Atlasov"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/99446168/",
+    "says": "[S.l.], 1706."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+  "checked": {
+    "date": "2027-01-01",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

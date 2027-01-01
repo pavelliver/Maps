@@ -1,0 +1,73 @@
+{
+  "id": "a_qvs78f",
+  "kind": "antique",
+  "part": "east-southeast-asia",
+  "region": "east-southeast-asia",
+  "title": "The Chinese Empire, by Samuel Wells Williams",
+  "firstYear": 1847,
+  "lastYear": 1847,
+  "difficulty": 2,
+  "maker": {
+    "name": "Samuel Wells Williams",
+    "died": 1884,
+    "from": "North America"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7820:g7820:ct005083/full/!7000,7000/0/default.jpg",
+    "sha256": "851133de8a2d722955b6317a5b4c41e5046ac9d42ad5e1c8d3dd9b3bb6b7fdc3",
+    "width": 7000,
+    "height": 4888,
+    "crop": {
+      "x": 56,
+      "y": 73,
+      "w": 6888,
+      "h": 4741
+    },
+    "patches": [
+      {
+        "x": 6276,
+        "y": 3654,
+        "w": 171,
+        "h": 76,
+        "says": "1847"
+      },
+      {
+        "x": 4416,
+        "y": 4613,
+        "w": 280,
+        "h": 62,
+        "says": "library stamp 1918"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "zxmhccaovlrh",
+    "reveal": "dtszcempecij"
+  },
+  "clues": [
+    {
+      "text": "Small maps show the harbours that were open to foreigners. China had to open five of them in 1842.",
+      "x": 700,
+      "y": 3910,
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Nanking"
+    },
+    {
+      "text": "The land north of the Amur belongs to China. Russia took it in 1858.",
+      "x": 5250,
+      "y": 733,
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Aigun"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2006629423/",
+    "says": "[New York] : S.W. Williams, c1847."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+  "checked": {
+    "date": "2027-01-01",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

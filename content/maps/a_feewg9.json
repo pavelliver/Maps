@@ -35,8 +35,8 @@
   "clues": [
     {
       "text": "Sea monsters fill the northern sea. They come from the Carta marina of Olaus Magnus, printed in 1539.",
-      "x": 840,
-      "y": 2261,
+      "x": 534,
+      "y": 2395,
       "source": "https://en.wikipedia.org/wiki/Carta_marina"
     },
     {
@@ -54,7 +54,7 @@
   "licence": "public domain",
   "rights": "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse.",
   "checked": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
   }
 }

@@ -48,8 +48,8 @@
     },
     {
       "text": "Hungary is drawn with many battle scenes. The Ottomans won the battle of Mohács in 1526.",
-      "x": 6020,
-      "y": 3329,
+      "x": 6182,
+      "y": 3005,
       "source": "https://en.wikipedia.org/wiki/Battle_of_Moh%C3%A1cs"
     }
   ],
@@ -61,7 +61,7 @@
   "licence": "public domain",
   "rights": "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse.",
   "checked": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
   }
 }

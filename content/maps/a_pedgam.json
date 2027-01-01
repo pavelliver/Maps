@@ -1,0 +1,66 @@
+{
+  "id": "a_pedgam",
+  "kind": "antique",
+  "part": "europe",
+  "region": "europe",
+  "title": "Sweden and Finland, by Samuel Gustaf Hermelin",
+  "firstYear": 1797,
+  "lastYear": 1797,
+  "difficulty": 1,
+  "maker": {
+    "name": "Samuel Gustaf Hermelin, engraved by Fredrik Akrel",
+    "died": 1820,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:01:22:5:wdl_01225:cart325163/full/!7000,7000/0/default.jpg",
+    "sha256": "f5946e4e8aff095c2e5a35ffd4c8dbd2293b4964fc70849821bf2cf5d19f1eb6",
+    "width": 7000,
+    "height": 6236,
+    "crop": {
+      "x": 760,
+      "y": 260,
+      "w": 5890,
+      "h": 5620
+    },
+    "patches": [
+      {
+        "x": 2115,
+        "y": 1418,
+        "w": 342,
+        "h": 208,
+        "says": "1961 in ink"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "ulpcgrtboinj",
+    "reveal": "eyaluioqvghj"
+  },
+  "clues": [
+    {
+      "text": "The map is dedicated to King Gustav Adolf. He ruled Sweden from 1792 to 1809.",
+      "x": 1750,
+      "y": 1060,
+      "source": "https://en.wikipedia.org/wiki/Gustav_IV_Adolf"
+    },
+    {
+      "text": "Finland belongs to Sweden. Russia took it in 1809.",
+      "x": 4340,
+      "y": 3243,
+      "source": "https://en.wikipedia.org/wiki/Finland_under_Swedish_rule"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2021668391/",
+    "says": "[place of publication not identified] : [publisher not identified], 1797."
+  },
+  "credit": "World Digital Library, National Library of Brazil",
+  "licence": "public domain",
+  "rights": "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse.",
+  "checked": {
+    "date": "2027-01-01",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "a_24vbdp",
+  "kind": "antique",
+  "part": "americas",
+  "region": "americas",
+  "title": "America, by Henry Overton",
+  "firstYear": 1711,
+  "lastYear": 1711,
+  "difficulty": 1,
+  "maker": {
+    "name": "Henry Overton",
+    "died": 1751,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3290:g3290:ct007295/full/!7000,7000/0/default.jpg",
+    "sha256": "63e2e63db5c3cfd39e5ad1d5ab58cfc15ea97a3cfadc320e3bae46f388bf4741",
+    "width": 6999,
+    "height": 4487,
+    "crop": {
+      "x": 70,
+      "y": 202,
+      "w": 6824,
+      "h": 4083
+    },
+    "patches": [
+      {
+        "x": 1255,
+        "y": 3836,
+        "w": 108,
+        "h": 60,
+        "says": "1711 left"
+      },
+      {
+        "x": 6390,
+        "y": 1598,
+        "w": 124,
+        "h": 72,
+        "says": "1711 right"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "bpwmkvxkjprn",
+    "reveal": "rdejoyxehcms"
+  },
+  "clues": [
+    {
+      "text": "The map is dedicated to Queen Anne, who ruled from 1702 to 1714.",
+      "x": 1050,
+      "y": 3679,
+      "source": "https://en.wikipedia.org/wiki/Anne,_Queen_of_Great_Britain"
+    },
+    {
+      "text": "California is drawn as an island. Father Kino showed around 1700 that it is not, and expeditions of 1774 to 1776 settled it.",
+      "x": 2590,
+      "y": 1481,
+      "source": "https://en.wikipedia.org/wiki/Island_of_California"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/87691568/",
+    "says": "London : Printed & sold by Henry Overton at the White Horse without Newgate, 1711."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+  "checked": {
+    "date": "2027-01-01",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

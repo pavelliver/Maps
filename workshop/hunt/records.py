@@ -1,6 +1,6 @@
 # Turns the hunt's notes into map records in content/maps. Stops at anything that is missing.
 import json,re,os,glob,secrets,sys,urllib.parse,datetime
-import notes
+import notes,second
 R='/home/user/maps/content/maps/';OUT=[]
 F={}
 for f in sorted(glob.glob('facts*.py')): d={};exec(open(f).read(),d);F.update(d['F'])
@@ -32,6 +32,13 @@ for f in sorted(glob.glob('clues*.txt'),key=lambda x:int(re.findall(r'\d+',x)[0]
           windowEvidence=dict(catalogueLink=f'https://www.loc.gov/item/{i}/',says='; '.join(m['pub'])),
           credit=f'World Digital Library, {holder}' if holder else 'Library of Congress, Geography and Map Division',licence='public domain',rights=rights,
           checked=dict(date=today,result='Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources'))
-        json.dump(rec,open(R+rec['id']+'.json','w'),ensure_ascii=False,indent=2);n+=1
+        second.fix(i,rec)
+        # Only maps that passed everything lie in content/maps; the others wait.
+        there,wait=R+rec['id']+'.json',R.replace('/maps/','/waiting/',1) if False else '/home/user/maps/content/waiting/'+rec['id']+'.json'
+        if i in second.OUT:
+            for q in (there,wait):
+                if os.path.exists(q): os.remove(q)
+            continue
+        json.dump(rec,open(there if os.path.exists(there) else wait,'w'),ensure_ascii=False,indent=2);n+=1
 json.dump(ids,open('ids.json','w'))
 print(n,'records written;',len(missing),'still without the library record')

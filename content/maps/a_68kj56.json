@@ -1,0 +1,80 @@
+{
+  "id": "a_68kj56",
+  "kind": "antique",
+  "part": "europe",
+  "region": "europe",
+  "title": "Soviet Russia, by the United States Army",
+  "firstYear": 1922,
+  "lastYear": 1922,
+  "difficulty": 1,
+  "maker": {
+    "name": "United States Army",
+    "died": null,
+    "from": "North America"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7001:g7001f:ct007695/full/full/0/default.jpg",
+    "sha256": "968698afc1211bc341f9e46bc6c2af6f55bc71eb69bbd3df7ad97e1c6b2c3182",
+    "width": 3582,
+    "height": 5636,
+    "crop": {
+      "x": 287,
+      "y": 366,
+      "w": 2973,
+      "h": 4734
+    },
+    "patches": [
+      {
+        "x": 2370,
+        "y": 4406,
+        "w": 220,
+        "h": 80,
+        "says": "1922"
+      },
+      {
+        "x": 2885,
+        "y": 4731,
+        "w": 375,
+        "h": 104,
+        "says": "received stamp 1922"
+      },
+      {
+        "x": 2992,
+        "y": 4873,
+        "w": 262,
+        "h": 133,
+        "says": "stamp 1958"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "cnyvctsjxcem",
+    "reveal": "wbbocjiqtcmh"
+  },
+  "clues": [
+    {
+      "text": "The title says Russian Socialist Federated Soviet Republic. The Soviet Union was founded in December 1922.",
+      "x": 2160,
+      "y": 4361,
+      "source": "https://en.wikipedia.org/wiki/Soviet_Union"
+    },
+    {
+      "text": "Poland is a neighbour of Soviet Russia. The border between them was fixed at Riga in 1921.",
+      "x": 591,
+      "y": 2621,
+      "source": "https://en.wikipedia.org/wiki/Peace_of_Riga"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2017586294/",
+    "says": "[Washington, D.C.?] : Reproduced by Military Intelligence Division, General Staff, U.S. Army, [1922]; © 1922"
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+  "checked": {
+    "date": "2027-01-01",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

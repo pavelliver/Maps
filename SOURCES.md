@@ -1,6 +1,6 @@
 # Sources
 
-Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
+Generated from the records in `content/maps`. Do not edit by hand. 100 maps.
 
 ## 1507: The whole world, by Martin Waldseemüller
 
@@ -25,7 +25,7 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Hidden on the sheet: nothing, no year on it
 - Clue 1: South America is called Mundus Novus, the New World. The name America was first used in 1507. [source](https://en.wikipedia.org/wiki/Naming_of_the_Americas)
 - Clue 2: This land is labelled Bimini. Juan Ponce de León reached Florida in 1513 on a voyage said to look for it. [source](https://en.wikipedia.org/wiki/Bimini)
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1519: The China Sea, from the Miller Atlas
 
@@ -37,7 +37,7 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Hidden on the sheet: margins cropped
 - Clue 1: The sea off China is still the Great Gulf of the ancients, drawn from hearsay. The first Portuguese reached China in 1513. [source](https://en.wikipedia.org/wiki/Jorge_%C3%81lvares)
 - Clue 2: Japan is missing. The first Europeans landed there in 1543. [source](https://en.wikipedia.org/wiki/Nanban_trade)
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1519: The Indian Ocean, from the Miller Atlas
 
@@ -49,7 +49,7 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Hidden on the sheet: margins cropped
 - Clue 1: Portuguese ships cross the Indian Ocean. Vasco da Gama was the first to reach India by sea, in 1498. [source](https://en.wikipedia.org/wiki/Vasco_da_Gama)
 - Clue 2: Portuguese flags fly as far as the Malay coast. Portugal took Malacca in 1511. [source](https://en.wikipedia.org/wiki/Capture_of_Malacca_(1511))
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1525: Arabia after Ptolemy, by Willibald Pirckheimer
 
@@ -61,7 +61,7 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Hidden on the sheet: margins cropped
 - Clue 1: This is the Arabia of Ptolemy, who wrote around the year 150. Printed editions with maps began in 1477. [source](https://en.wikipedia.org/wiki/Geography_(Ptolemy))
 - Clue 2: This print belongs to the translation by Willibald Pirckheimer, published in 1525. [source](https://en.wikipedia.org/wiki/Willibald_Pirckheimer)
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1531: The world in two hearts, by Oronce Fine
 
@@ -73,7 +73,7 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Hidden on the sheet: Anno 1531
 - Clue 1: A huge southern continent fills the south. Cook's second voyage, 1772 to 1775, proved it was not there. [source](https://en.wikipedia.org/wiki/Terra_Australis)
 - Clue 2: The strait at the tip of South America is open. Magellan sailed through it in 1520. [source](https://en.wikipedia.org/wiki/Strait_of_Magellan)
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1538: The world in two hearts, by Gerard Mercator
 
@@ -85,7 +85,7 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Hidden on the sheet: 1538; capta anno 1530
 - Clue 1: The name America stands on both the northern and the southern part. Mercator was the first to do this, in 1538. [source](https://en.wikipedia.org/wiki/Naming_of_the_Americas)
 - Clue 2: A huge southern continent fills the south. Cook's second voyage, 1772 to 1775, proved it was not there. [source](https://en.wikipedia.org/wiki/Terra_Australis)
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1541: India and Southeast Asia, by Lorenz Fries
 
@@ -109,7 +109,7 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Hidden on the sheet: margins cropped
 - Clue 1: Africa can be sailed around. Bartolomeu Dias rounded the Cape in 1488. [source](https://en.wikipedia.org/wiki/Bartolomeu_Dias)
 - Clue 2: South America is only a strip of coast. Cabral reached Brazil in 1500. [source](https://en.wikipedia.org/wiki/Pedro_%C3%81lvares_Cabral)
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1550: The whole world, by Sebastian Münster
 
@@ -122,7 +122,7 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Clue 1: A sea nearly cuts North America in two. Verrazzano believed he saw it in 1524. [source](https://en.wikipedia.org/wiki/Giovanni_da_Verrazzano)
 - Clue 2: The strait at the tip of South America is open. Magellan sailed through it in 1520. [source](https://en.wikipedia.org/wiki/Strait_of_Magellan)
 - Clue 3: This is the world map of Sebastian Münster's Cosmographia, first printed in 1544. [source](https://en.wikipedia.org/wiki/Cosmographia_(Sebastian_M%C3%BCnster))
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1556: Sumatra with south at the top, by Giacomo Gastaldi
 
@@ -134,7 +134,7 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Hidden on the sheet: nothing, no year on it
 - Clue 1: The names come from the voyage of the brothers Parmentier of Dieppe. They reached Sumatra in 1529. [source](https://en.wikipedia.org/wiki/Jean_Parmentier_(explorer))
 - Clue 2: South is at the top. The map was cut for the travel books of Ramusio, printed in Venice from 1550 on. [source](https://en.wikipedia.org/wiki/Giovanni_Battista_Ramusio)
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1559: Sea chart of Europe and the Mediterranean, by Mateu Prunes
 
@@ -167,10 +167,10 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Date in the catalogue: [place of publication not identified] : [publisher not identified], 1566.
 - Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
 - Credit: World Digital Library, National Library of France
-- Hidden on the sheet: nothing, no year on it
+- Hidden on the sheet: 1566 on the ribbon
 - Clue 1: A large land stretches south of Java. It is typical of the maps made at Dieppe between the 1540s and 1560s. [source](https://en.wikipedia.org/wiki/Dieppe_maps)
 - Clue 2: Canada's great river is there, with French names. Jacques Cartier explored it from 1534. [source](https://en.wikipedia.org/wiki/Jacques_Cartier)
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1567: Hungary, by Matthias Zündt
 
@@ -182,7 +182,7 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Hidden on the sheet: M.D.LXVII; 1567
 - Clue 1: The middle of Hungary was under Ottoman rule. Buda fell to the sultan in 1541. [source](https://en.wikipedia.org/wiki/Siege_of_Buda_(1541))
 - Clue 2: Hungary is drawn with many battle scenes. The Ottomans won the battle of Mohács in 1526. [source](https://en.wikipedia.org/wiki/Battle_of_Moh%C3%A1cs)
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1570: The Turkish Empire, by Abraham Ortelius
 
@@ -194,7 +194,7 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Hidden on the sheet: nothing, no year on it
 - Clue 1: Persia is ruled by the Sophy, as Europeans called the Safavid shahs. Their rule began in 1501. [source](https://en.wikipedia.org/wiki/Safavid_Iran)
 - Clue 2: Egypt counts as part of the Turkish empire. The Ottomans conquered it in 1517. [source](https://en.wikipedia.org/wiki/Ottoman%E2%80%93Mamluk_War_(1516%E2%80%931517))
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1571: Cologne, by Arnold Mercator
 
@@ -206,7 +206,7 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Hidden on the sheet: M.D.LXXI
 - Clue 1: A crane stands on the unfinished cathedral tower. Building stopped in the 1500s and began again in 1842. [source](https://en.wikipedia.org/wiki/Cologne_Cathedral)
 - Clue 2: Arnold Mercator drew this plan. He was the son of the famous Gerard Mercator and died in 1587. [source](https://en.wikipedia.org/wiki/Arnold_Mercator)
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1572: The northern lands with sea monsters, after Olaus Magnus
 
@@ -218,7 +218,7 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Hidden on the sheet: Anno M D LXXII
 - Clue 1: Sea monsters fill the northern sea. They come from the Carta marina of Olaus Magnus, printed in 1539. [source](https://en.wikipedia.org/wiki/Carta_marina)
 - Clue 2: The note names the printer Antonio Lafreri in Rome. He died in 1577. [source](https://en.wikipedia.org/wiki/Antonio_Lafreri)
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1575: Algiers, by Georg Braun and Frans Hogenberg
 
@@ -229,8 +229,8 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Credit: World Digital Library, Qatar National Library
 - Hidden on the sheet: margins cropped
 - Clue 1: A stone pier joins the islet to the town. The Ottomans took the Spanish fort on it in 1529 and built the harbour. [source](https://en.wikipedia.org/wiki/Pe%C3%B1%C3%B3n_of_Algiers)
-- Clue 2: People in local dress stand in front of the town. That is the style of the Civitates Orbis Terrarum, printed in Cologne from 1572. [source](https://en.wikipedia.org/wiki/Civitates_orbis_terrarum)
-- Checked: 2026-12-31, second check still to do
+- Clue 2: A man in local dress stands in front of the town. That is the style of the Civitates Orbis Terrarum, printed in Cologne from 1572. [source](https://en.wikipedia.org/wiki/Civitates_orbis_terrarum)
+- Checked: 2027-01-01, second check still to do
 
 ## 1578: Arabia after Ptolemy, by Gerard Mercator
 
@@ -242,7 +242,7 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Hidden on the sheet: nothing, no year on it
 - Clue 1: This is the Arabia of Ptolemy, who wrote around the year 150. Printed editions with maps began in 1477. [source](https://en.wikipedia.org/wiki/Geography_(Ptolemy))
 - Clue 2: The clear engraved lettering is Mercator's. He published his Ptolemy in 1578. [source](https://en.wikipedia.org/wiki/Gerardus_Mercator)
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1579: Asia, by Abraham Ortelius
 
@@ -255,7 +255,7 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Clue 1: Japan is on the map, but in an odd shape. The first Europeans landed there in 1543. [source](https://en.wikipedia.org/wiki/Nanban_trade)
 - Clue 2: New Guinea is on the map. It got this name in 1545. [source](https://en.wikipedia.org/wiki/New_Guinea)
 - Clue 3: China is drawn from Portuguese reports. Portugal settled at Macau in 1557. [source](https://en.wikipedia.org/wiki/Macau)
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1581: The New World, by André Thevet
 
@@ -268,7 +268,7 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Clue 1: André Thevet speaks to the reader here. He had been in the French colony in Brazil in 1555. [source](https://en.wikipedia.org/wiki/Andr%C3%A9_Thevet)
 - Clue 2: A huge southern continent fills the south. Cook's second voyage, 1772 to 1775, proved it was not there. [source](https://en.wikipedia.org/wiki/Terra_Australis)
 - Clue 3: New Guinea is on the map. It got this name in 1545. [source](https://en.wikipedia.org/wiki/New_Guinea)
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1589: Wallachia, Serbia and Bulgaria, by Gerard Mercator
 
@@ -280,7 +280,7 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Hidden on the sheet: margins cropped
 - Clue 1: A crescent stands over the title. Wallachia and its neighbours lay under the Ottoman sultan. [source](https://en.wikipedia.org/wiki/Wallachia)
 - Clue 2: The signature is that of Gerard Mercator, who died in 1594. [source](https://en.wikipedia.org/wiki/Gerardus_Mercator)
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1595: Goa, by Jan Huygen van Linschoten
 
@@ -292,7 +292,7 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Hidden on the sheet: 1595; ao. 1595; margins cropped
 - Clue 1: Goa was the capital of Portuguese India. Portugal took it in 1510. [source](https://en.wikipedia.org/wiki/Portuguese_conquest_of_Goa)
 - Clue 2: The Dutch text gives Jan Huygen van Linschoten as author. His book on the East came out in 1596. [source](https://en.wikipedia.org/wiki/Jan_Huyghen_van_Linschoten)
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1596: Arabia, Persia and India, by Henricus van Langren
 
@@ -302,9 +302,9 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
 - Credit: World Digital Library, Qatar National Library
 - Hidden on the sheet: margins cropped
-- Clue 1: Hormuz is shown as the key to the Gulf. Portugal lost it to Persia and England in 1622. [source](https://en.wikipedia.org/wiki/Hormuz_Island)
+- Clue 1: Hormuz lies at the mouth of the Gulf. Portugal lost it to Persia and England in 1622. [source](https://en.wikipedia.org/wiki/Hormuz_Island)
 - Clue 2: The map comes from Jan Huygen van Linschoten's book about the East. It was printed in 1596. [source](https://en.wikipedia.org/wiki/Jan_Huyghen_van_Linschoten)
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1596 to 1598: West Africa, by Arnold van Langren
 
@@ -316,7 +316,7 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Hidden on the sheet: margins cropped
 - Clue 1: The panels show Ascension and Saint Helena, stops on the Portuguese way to India. Saint Helena was found in 1502. [source](https://en.wikipedia.org/wiki/History_of_Saint_Helena)
 - Clue 2: The note says it was printed in London by John Wolfe. Linschoten's book came out in 1596, and in English in 1598. [source](https://en.wikipedia.org/wiki/Jan_Huyghen_van_Linschoten)
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1597: Amsterdam from above, by Pieter Bast
 
@@ -328,7 +328,7 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Hidden on the sheet: Anno 1597, twice; margins cropped
 - Clue 1: Fields still lie where Amsterdam's famous ring of canals runs. Digging began in 1613. [source](https://en.wikipedia.org/wiki/Canals_of_Amsterdam)
 - Clue 2: Merchant ships crowd the harbour. The first Dutch fleet to the East Indies came home in 1597. [source](https://en.wikipedia.org/wiki/First_Dutch_Expedition_to_the_East_Indies)
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1598: Guiana and the golden city, by Jodocus Hondius
 
@@ -337,10 +337,10 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Date in the catalogue: Amsterdam : [publisher not identified], 1598.
 - Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
 - Credit: World Digital Library, National Library of Brazil
-- Hidden on the sheet: 1594. 95 ende 1596; margins cropped
+- Hidden on the sheet: 1594. 95 ende 1596; pencilled 1953; margins cropped
 - Clue 1: A great lake lies in Guiana, with the golden city Manoa beside it. Raleigh searched for it in 1595. [source](https://en.wikipedia.org/wiki/Lake_Parime)
 - Clue 2: The note tells of people with their faces on their chests. Walter Raleigh brought this story back from Guiana. [source](https://en.wikipedia.org/wiki/Headless_men)
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1600: California, New Spain and Florida, by Gabriel Tatton
 
@@ -352,7 +352,7 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Hidden on the sheet: 1600
 - Clue 1: California is a peninsula, as it should be. From the 1620s many maps wrongly drew it as an island. [source](https://en.wikipedia.org/wiki/Island_of_California)
 - Clue 2: The coast north of Florida has no English towns. Jamestown was founded in 1607. [source](https://en.wikipedia.org/wiki/Jamestown,_Virginia)
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1602: The western half of a Chinese world map, by Matteo Ricci
 
@@ -377,7 +377,7 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Hidden on the sheet: nothing, no year on it
 - Clue 1: Ulster still has no English and Scottish towns. King James began to settle it in 1609. [source](https://en.wikipedia.org/wiki/Plantation_of_Ulster)
 - Clue 2: Ireland is split among the great families. Many of their chiefs fled the country in 1607. [source](https://en.wikipedia.org/wiki/Flight_of_the_Earls)
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1606: Fez and Morocco, by Jodocus Hondius
 
@@ -389,8 +389,8 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Hidden on the sheet: nothing, no year on it
 - Clue 1: The inset shows the Peñón de Vélez. Spain took this rock for good in 1564. [source](https://en.wikipedia.org/wiki/Pe%C3%B1%C3%B3n_de_V%C3%A9lez_de_la_Gomera)
 - Clue 2: Fez and Morocco are two kingdoms. The sons of Ahmad al-Mansur split the country after his death in 1603. [source](https://en.wikipedia.org/wiki/Ahmad_al-Mansur)
-- Clue 3: Jodocus Hondius signed this map. He published Mercator's atlas again in 1606. [source](https://en.wikipedia.org/wiki/Jodocus_Hondius)
-- Checked: 2026-12-31, second check still to do
+- Clue 3: Jodocus Hondius printed this map. He published Mercator's atlas again in 1606. [source](https://en.wikipedia.org/wiki/Jodocus_Hondius)
+- Checked: 2027-01-01, second check still to do
 
 ## 1610: Spain and Portugal, by Jodocus Hondius
 
@@ -403,7 +403,7 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Clue 1: The king's portrait is Philip III, who ruled Spain from 1598 to 1621. [source](https://en.wikipedia.org/wiki/Philip_III_of_Spain)
 - Clue 2: The dog and globe are the shop sign of Jodocus Hondius. He died in 1612. [source](https://en.wikipedia.org/wiki/Jodocus_Hondius)
 - Clue 3: Portugal is shown as part of Spain. One king ruled both from 1580 to 1640. [source](https://en.wikipedia.org/wiki/Iberian_Union)
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1611: The Low Countries as a lion, by Jodocus Hondius
 
@@ -415,7 +415,7 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Hidden on the sheet: Anno 1611
 - Clue 1: The Low Countries are drawn as a lion. The first Leo Belgicus appeared in 1583, during the revolt against Spain. [source](https://en.wikipedia.org/wiki/Leo_Belgicus)
 - Clue 2: North Holland is full of lakes. The largest, the Beemster, was pumped dry in 1612. [source](https://en.wikipedia.org/wiki/Beemster)
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1618: The whole world, by Jan Jansson
 
@@ -427,7 +427,7 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Hidden on the sheet: A° 1618
 - Clue 1: Tierra del Fuego is still part of the southern continent. Le Maire and Schouten sailed south of it in 1616. [source](https://en.wikipedia.org/wiki/Le_Maire_Strait)
 - Clue 2: The text lists all who had sailed around the world. The last is Joris van Spilbergen, home in 1617. [source](https://en.wikipedia.org/wiki/Joris_van_Spilbergen)
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1622: The Pacific, by Hessel Gerritsz
 
@@ -438,8 +438,8 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Credit: World Digital Library, National Library of France
 - Hidden on the sheet: CIƆ IƆC XXII
 - Clue 1: Ships can pass south of Tierra del Fuego. Le Maire and Schouten found that way in 1616. [source](https://en.wikipedia.org/wiki/Le_Maire_Strait)
-- Clue 2: Only a few pieces of Australia's coast are known. The first Dutch landing was in 1606. [source](https://en.wikipedia.org/wiki/Janszoon_voyage_of_1605%E2%80%9306)
-- Checked: 2026-12-31, second check still to do
+- Clue 2: This strip of coast, labelled Nueva Guinea, is the first part of Australia that was ever charted. Willem Janszoon did so in 1606. [source](https://en.wikipedia.org/wiki/Hessel_Gerritsz)
+- Checked: 2027-01-01, second check still to do
 
 ## 1639: The whole world, by Claes Jansz. Visscher
 
@@ -451,7 +451,7 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Hidden on the sheet: Anno 1639; pencilled 1639
 - Clue 1: Hudson Bay is on the map. Henry Hudson sailed into it in 1610. [source](https://en.wikipedia.org/wiki/Hudson_Bay)
 - Clue 2: A huge southern continent fills the south. Cook's second voyage, 1772 to 1775, proved it was not there. [source](https://en.wikipedia.org/wiki/Terra_Australis)
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1648: Ukraine with south at the top, by Guillaume de Beauplan
 
@@ -501,6 +501,30 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Clue 2: A note says that La Salle claimed the Mississippi for France. He reached its mouth in 1682. [source](https://en.wikipedia.org/wiki/Ren%C3%A9-Robert_Cavelier,_Sieur_de_La_Salle)
 - Checked: 2026-12-31, second check still to do
 
+## 1706: Tartary, by Guillaume Delisle
+
+- Maker: Guillaume Delisle (died 1726)
+- Library: [catalogue](https://www.loc.gov/item/99446168/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7270:g7270:mf000003/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: [S.l.], 1706.
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: 1706; margins cropped
+- Clue 1: A note names the treaty of Nipchou. At Nerchinsk, Russia and China agreed on their border in 1689. [source](https://en.wikipedia.org/wiki/Treaty_of_Nerchinsk)
+- Clue 2: Kamchatka is missing in the far east. Cossacks under Atlasov reached it in 1697. [source](https://en.wikipedia.org/wiki/Vladimir_Atlasov)
+- Checked: 2027-01-01, second check still to do
+
+## 1711: America, by Henry Overton
+
+- Maker: Henry Overton (died 1751)
+- Library: [catalogue](https://www.loc.gov/item/87691568/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3290:g3290:ct007295/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: London : Printed & sold by Henry Overton at the White Horse without Newgate, 1711.
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: 1711 left; 1711 right; margins cropped
+- Clue 1: The map is dedicated to Queen Anne, who ruled from 1702 to 1714. [source](https://en.wikipedia.org/wiki/Anne,_Queen_of_Great_Britain)
+- Clue 2: California is drawn as an island. Father Kino showed around 1700 that it is not, and expeditions of 1774 to 1776 settled it. [source](https://en.wikipedia.org/wiki/Island_of_California)
+- Checked: 2027-01-01, second check still to do
+
 ## 1719: The whole world, by Herman Moll
 
 - Maker: Herman Moll (died 1732)
@@ -527,6 +551,79 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Clue 3: Persia stretches from the Caucasus to Kandahar. The Safavid capital fell to the Afghans in 1722. [source](https://en.wikipedia.org/wiki/Safavid_Iran)
 - Checked: 2026-12-31, second check still to do
 
+## 1724: The Persian Empire, by Johann Baptist Homann
+
+- Maker: Johann Baptist Homann (died 1724)
+- Library: [catalogue](https://www.loc.gov/item/2004629243/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7620:g7620:ct001336/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: Norimbergae : Io. Baptista Homann, [1724]
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: margins cropped
+- Clue 1: Homann calls himself geographer to the emperor. He got this title in 1715 and died in 1724. [source](https://en.wikipedia.org/wiki/Johann_Homann)
+- Clue 2: The Persian Empire is still whole. The Afghans took its capital Isfahan in 1722. [source](https://en.wikipedia.org/wiki/Siege_of_Isfahan)
+- Checked: 2027-01-01, second check still to do
+
+## 1734: The Philippines, by Pedro Murillo Velarde and Nicolás de la Cruz Bagay
+
+- Maker: Pedro Murillo Velarde, engraved by Nicolás de la Cruz Bagay (died 1771)
+- Library: [catalogue](https://www.loc.gov/item/2013585226/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8060:g8060:ct003137/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: Manila : [publisher not identified], 1734.
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: 1734; 1734. (1734)
+- Clue 1: Governor Valdés Tamón had this map made for King Philip V, who ruled Spain from 1700 to 1746. [source](https://en.wikipedia.org/wiki/Philip_V_of_Spain)
+- Clue 2: The Jesuit Pedro Murillo Velarde is named as the author. His map of 1734 was the first scientific one of the Philippines. [source](https://en.wikipedia.org/wiki/Murillo_Velarde_map)
+- Checked: 2027-01-01, second check still to do
+
+## 1743: Guinea and the land of the blacks, by the Homann heirs
+
+- Maker: Homann heirs, after Jean-Baptiste d'Anville (died 1782)
+- Library: [catalogue](https://www.loc.gov/item/96687096/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8735:g8735:ct000313/full/full/0/default.jpg)
+- Date in the catalogue: Norimb[ergæ] : Homannianorum Heredum, 1743.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: A. 1743 left; A. 1743 right; margins cropped
+- Clue 1: Dahomey rules Ardra and Juda. It conquered these two kingdoms in 1724 and 1727. [source](https://en.wikipedia.org/wiki/Dahomey)
+- Clue 2: The Niger is drawn as one river with the Senegal, flowing west. Mungo Park saw in 1796 that it flows east. [source](https://en.wikipedia.org/wiki/Mungo_Park_(explorer))
+- Clue 3: The title names Homann's heirs. The firm had this name from 1730 on. [source](https://en.wikipedia.org/wiki/Johann_Homann)
+- Checked: 2027-01-01, second check still to do
+
+## 1746: London, by John Rocque
+
+- Maker: John Rocque (died 1762)
+- Library: [catalogue](https://www.loc.gov/item/76696823/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5754:g5754l:ct004187/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: London, John Pine & John Tinney, 1746.
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: begun in March 1737; published October 1746
+- Clue 1: Westminster Bridge is drawn, but it was still being built. It opened in 1750. [source](https://en.wikipedia.org/wiki/Westminster_Bridge)
+- Clue 2: There is no bridge at Blackfriars. The first one opened in 1769. [source](https://en.wikipedia.org/wiki/Blackfriars_Bridge)
+- Checked: 2027-01-01, second check still to do
+
+## 1751: Switzerland with thirteen cantons, by Tobias Mayer
+
+- Maker: Tobias Mayer, for the Homann heirs (died 1762)
+- Library: [catalogue](https://www.loc.gov/item/92680589/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6040:g6040:ct002416c/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: Norimbergae : Homannianis Heredibus, 1751.
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: A. 1751; margins cropped
+- Clue 1: Switzerland has thirteen cantons. The number stayed the same from 1513 to 1798. [source](https://en.wikipedia.org/wiki/Old_Swiss_Confederacy)
+- Clue 2: Tobias Mayer drew this map and is called a professor in Göttingen. He went there in 1751 and died in 1762. [source](https://en.wikipedia.org/wiki/Tobias_Mayer)
+- Checked: 2027-01-01, second check still to do
+
+## 1762: The attack on Manila
+
+- Maker: Unknown British officer
+- Library: [catalogue](https://www.loc.gov/item/75692515/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8061:g8061s:ct000332/full/full/0/default.jpg)
+- Date in the catalogue: [1762]
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: October 1762; 1762 (1762); library stamp 1909
+- Clue 1: British ships attack Manila. They held the city from 1762 to 1764. [source](https://en.wikipedia.org/wiki/Battle_of_Manila_(1762))
+- Clue 2: Guns have opened a hole in the city wall. Spain got Manila back in 1764. [source](https://en.wikipedia.org/wiki/British_occupation_of_Manila)
+- Checked: 2027-01-01, second check still to do
+
 ## 1764: Siam, Tonkin, Pegu and Ava, by Jacques-Nicolas Bellin
 
 - Maker: Jacques-Nicolas Bellin (died 1772)
@@ -552,6 +649,18 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Clue 3: Crimea and the steppe form Little Tartary, a khanate that Russia annexed in 1783. [source](https://en.wikipedia.org/wiki/Crimean_Khanate)
 - Checked: 2026-12-31, second check still to do
 
+## 1771: The east coast of Australia, by James Cook
+
+- Maker: James Cook (died 1779)
+- Library: [catalogue](https://www.loc.gov/item/2021668444/), [scan](https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:06:77:5:wdl_06775:am005458/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: [place of publication not identified] : [publisher not identified], 1771.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: World Digital Library, University of Wisconsin-Milwaukee Libraries
+- Hidden on the sheet: 1770; margins cropped
+- Clue 1: The title calls Cook a lieutenant and commander of the Endeavour. That voyage ended in 1771. [source](https://en.wikipedia.org/wiki/First_voyage_of_James_Cook)
+- Clue 2: The east coast of Australia is drawn. Cook charted it in 1770. [source](https://en.wikipedia.org/wiki/James_Cook)
+- Checked: 2027-01-01, second check still to do
+
 ## 1779 to 1780: Japan, by Nagakubo Sekisui
 
 - Maker: Nagakubo Sekisui (died 1801)
@@ -576,6 +685,18 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Clue 2: Mysore reaches the west coast. That was the realm of Hyder Ali, who died in 1782. [source](https://en.wikipedia.org/wiki/Hyder_Ali)
 - Checked: 2026-12-31, second check still to do
 
+## 1783: The Amazon and New Granada, by Francisco Requena
+
+- Maker: Francisco Requena (died 1824)
+- Library: [catalogue](https://www.loc.gov/item/2003684535/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5200:g5200:lh001007/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: 1783.
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: Abril de 1783
+- Clue 1: New Granada is a viceroyalty. Spain set it up for good in 1739. [source](https://en.wikipedia.org/wiki/Viceroyalty_of_New_Granada)
+- Clue 2: The map plans the border between Spanish and Portuguese America agreed in 1777. [source](https://en.wikipedia.org/wiki/First_Treaty_of_San_Ildefonso)
+- Checked: 2027-01-01, second check still to do
+
 ## 1786: Africa with names in Armenian, by Elia Endasian
 
 - Maker: Elia Endasian, printed by the Armenian monks of San Lazzaro
@@ -587,6 +708,43 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Clue 1: Printed by the Armenian monks of San Lazzaro in Venice, who received that island in 1717. [source](https://en.wikipedia.org/wiki/Mekhitarists)
 - Clue 2: Elephants fill the unknown interior. The first European to describe the Niger inland reached it in 1796. [source](https://en.wikipedia.org/wiki/Mungo_Park_(explorer))
 - Checked: 2026-12-31, second check still to do
+
+## 1797: Dublin, by William Faden
+
+- Maker: William Faden (died 1836)
+- Library: [catalogue](https://www.loc.gov/item/2004626017/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5784:g5784d:ct000416/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: London : W. Faden ; Dublin : Sold by W. Allen & J. Archer, 1797.
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: 1797; January 2d 1797; margins cropped
+- Clue 1: The new Custom House stands on the north quay. It was finished in 1791. [source](https://en.wikipedia.org/wiki/The_Custom_House)
+- Clue 2: The Royal and Grand Canals circle the city. Work on the Royal Canal began in 1790. [source](https://en.wikipedia.org/wiki/Royal_Canal_of_Ireland)
+- Clue 3: The Four Courts stand by the river. They were built from 1786 to 1802. [source](https://en.wikipedia.org/wiki/Four_Courts)
+- Checked: 2027-01-01, second check still to do
+
+## 1797: Sweden and Finland, by Samuel Gustaf Hermelin
+
+- Maker: Samuel Gustaf Hermelin, engraved by Fredrik Akrel (died 1820)
+- Library: [catalogue](https://www.loc.gov/item/2021668391/), [scan](https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:01:22:5:wdl_01225:cart325163/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: [place of publication not identified] : [publisher not identified], 1797.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: World Digital Library, National Library of Brazil
+- Hidden on the sheet: 1961 in ink; margins cropped
+- Clue 1: The map is dedicated to King Gustav Adolf. He ruled Sweden from 1792 to 1809. [source](https://en.wikipedia.org/wiki/Gustav_IV_Adolf)
+- Clue 2: Finland belongs to Sweden. Russia took it in 1809. [source](https://en.wikipedia.org/wiki/Finland_under_Swedish_rule)
+- Checked: 2027-01-01, second check still to do
+
+## 1798: North Africa, by James Rennell
+
+- Maker: James Rennell (died 1830)
+- Library: [catalogue](https://www.loc.gov/item/2009583841/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8220:g8220:ct002741/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: [S.l. : s.n.], 1798.
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: 1798; margins cropped
+- Clue 1: A long mountain chain crosses Africa: the Mountains of Kong. Rennell drew them for the first time in 1798. [source](https://en.wikipedia.org/wiki/Mountains_of_Kong)
+- Clue 2: The title promises the progress of discovery in North Africa. Mungo Park came home from the Niger in 1797. [source](https://en.wikipedia.org/wiki/Mungo_Park_(explorer))
+- Checked: 2027-01-01, second check still to do
 
 ## 1802: Africa, by Aaron Arrowsmith
 
@@ -601,6 +759,70 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Clue 3: The great lakes are missing. Europeans reached Lake Tanganyika in 1858. [source](https://en.wikipedia.org/wiki/John_Hanning_Speke)
 - Checked: 2026-12-31, second check still to do
 
+## 1812: The seat of war in northern Europe, by John Stockdale
+
+- Maker: John Stockdale (died 1814)
+- Library: [catalogue](https://www.loc.gov/item/2018588030/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5700:g5700:fi000190r/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: London : Published by John Stockdale, Piccadilly, 25th July 1812.
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: 25th July 1812; library stamp 1916
+- Clue 1: The title speaks of the seat of war in the north. Napoleon marched into Russia in June 1812. [source](https://en.wikipedia.org/wiki/French_invasion_of_Russia)
+- Clue 2: Finland has the same colour as Russia. Sweden gave it up in 1809. [source](https://en.wikipedia.org/wiki/Treaty_of_Fredrikshamn)
+- Clue 3: Norway has the same colour as Denmark. They were split in 1814. [source](https://en.wikipedia.org/wiki/Treaty_of_Kiel)
+- Checked: 2027-01-01, second check still to do
+
+## 1813: Napoleon's march to Moscow, for Robert Ker Porter
+
+- Maker: Edward Orme, for Robert Ker Porter (died 1848)
+- Library: [catalogue](https://www.loc.gov/item/2015591084/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7011:g7011s:fi000087a/full/full/0/default.jpg)
+- Date in the catalogue: Paternoster Row [London] : Published ... by Longman, Hurst, Rees, Orme & Browne, June 4th 1813.
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: 1916 (1916); margins cropped
+- Clue 1: The marches of Napoleon's army are drawn all the way to Moscow. He entered the city in 1812. [source](https://en.wikipedia.org/wiki/French_occupation_of_Moscow)
+- Clue 2: The title names Robert Ker Porter. His book about the campaign in Russia came out in 1813. [source](https://en.wikipedia.org/wiki/Robert_Ker_Porter)
+- Checked: 2027-01-01, second check still to do
+
+## 1816: North and West Africa, by John H. Eddy
+
+- Maker: John H. Eddy (died 1817)
+- Library: [catalogue](https://www.loc.gov/item/2009583840/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8200:g8200:ct002739/full/full/0/default.jpg)
+- Date in the catalogue: New York : [s.n.], 1816.
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: 1816
+- Clue 1: The map belongs to the story of Captain James Riley. He was shipwrecked in 1815 and sold as a slave in the Sahara. [source](https://en.wikipedia.org/wiki/James_Riley_(captain))
+- Clue 2: A long mountain chain crosses West Africa: the Mountains of Kong. They first appeared on a map in 1798 and do not exist. [source](https://en.wikipedia.org/wiki/Mountains_of_Kong)
+- Clue 3: The mouth of the Niger is not known. The Lander brothers found it in 1830. [source](https://en.wikipedia.org/wiki/Niger_River)
+- Checked: 2027-01-01, second check still to do
+
+## 1820: The United States, by John Melish
+
+- Maker: John Melish (died 1822)
+- Library: [catalogue](https://www.loc.gov/item/2008622175/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3700:g3700:ct002320/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: Philadelphia : John Melish, 1820.
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: June 1820
+- Clue 1: Maine is a state of its own. It separated from Massachusetts in 1820. [source](https://en.wikipedia.org/wiki/Maine)
+- Clue 2: Arkansas is marked as a territory. It was created in 1819. [source](https://en.wikipedia.org/wiki/Arkansas_Territory)
+- Clue 3: The title speaks of Spanish possessions next door. Mexico became independent in 1821. [source](https://en.wikipedia.org/wiki/Mexican_War_of_Independence)
+- Checked: 2027-01-01, second check still to do
+
+## 1826: The United States of Mexico, by Henry S. Tanner
+
+- Maker: Henry Schenck Tanner (died 1858)
+- Library: [catalogue](https://www.loc.gov/item/2010593159/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd4:g4410:g4410:ct003214/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: Philadelphia : H.S. Tanner, 1826.
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: 1826; margins cropped
+- Clue 1: The title calls Mexico a republic. It has been one since the constitution of 1824. [source](https://en.wikipedia.org/wiki/1824_Constitution_of_Mexico)
+- Clue 2: Texas still belongs to Mexico. It broke away in 1836. [source](https://en.wikipedia.org/wiki/Republic_of_Texas)
+- Clue 3: California belongs to Mexico. The United States took it in 1848. [source](https://en.wikipedia.org/wiki/Treaty_of_Guadalupe_Hidalgo)
+- Checked: 2027-01-01, second check still to do
+
 ## 1826: Australia, New Guinea and New Zealand, by Adrien Brué
 
 - Maker: Adrien Hubert Brué (died 1832)
@@ -612,6 +834,43 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Clue 1: Tasmania is an island, cut off by Bass Strait. That was shown in 1798. [source](https://en.wikipedia.org/wiki/Bass_Strait)
 - Clue 2: No settlement stands in the south-west. The Swan River Colony, today's Perth, began in 1829. [source](https://en.wikipedia.org/wiki/Swan_River_Colony)
 - Checked: 2026-12-31, second check still to do
+
+## 1834: China, after d'Anville and Karl Gützlaff
+
+- Maker: Karl Gützlaff, after Jean-Baptiste d'Anville (died 1851)
+- Library: [catalogue](https://www.loc.gov/item/2006458642/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7820:g7820:ct005060/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: New York : Published by John P. Haven, 1834
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: 1834; 1905 (1905)
+- Clue 1: The title names the missionary Charles Gützlaff. He sailed along the coast of China for the first time in 1831. [source](https://en.wikipedia.org/wiki/Karl_G%C3%BCtzlaff)
+- Clue 2: Hong Kong is not marked. China gave it to Britain in 1842. [source](https://en.wikipedia.org/wiki/Treaty_of_Nanking)
+- Checked: 2027-01-01, second check still to do
+
+## 1839: The United States, by David H. Burr
+
+- Maker: David H. Burr (died 1875)
+- Library: [catalogue](https://www.loc.gov/item/98688304/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3700:g3700:rr000060/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: [London] : John Arrowsmith, [1839]
+- Licence: public domain. "The materials in Parallel Histories: Spain, the United States, and the American Frontier are in the public domain and are free to use and reuse."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: margins cropped
+- Clue 1: Oregon reaches as far as the map goes. Britain and the United States split it in 1846. [source](https://en.wikipedia.org/wiki/Oregon_Treaty)
+- Clue 2: Iowa is marked as a territory. It was created in 1838. [source](https://en.wikipedia.org/wiki/Iowa_Territory)
+- Clue 3: Texas does not belong to the United States. It joined them in 1845. [source](https://en.wikipedia.org/wiki/Texas_annexation)
+- Checked: 2027-01-01, second check still to do
+
+## 1847: The Chinese Empire, by Samuel Wells Williams
+
+- Maker: Samuel Wells Williams (died 1884)
+- Library: [catalogue](https://www.loc.gov/item/2006629423/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7820:g7820:ct005083/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: [New York] : S.W. Williams, c1847.
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: 1847; library stamp 1918; margins cropped
+- Clue 1: Small maps show the harbours that were open to foreigners. China had to open five of them in 1842. [source](https://en.wikipedia.org/wiki/Treaty_of_Nanking)
+- Clue 2: The land north of the Amur belongs to China. Russia took it in 1858. [source](https://en.wikipedia.org/wiki/Treaty_of_Aigun)
+- Checked: 2027-01-01, second check still to do
 
 ## 1848 to 1849: Africa in Ottoman Turkish, printed by the newspaper Hawadith
 
@@ -625,6 +884,54 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Clue 2: The middle of Africa is marked as unknown land. Europeans reached Lake Tanganyika in 1858. [source](https://en.wikipedia.org/wiki/John_Hanning_Speke)
 - Checked: 2026-12-31, second check still to do
 
+## 1854: Ezo, Sakhalin and the Kuril Islands, by Utagawa Sadahide
+
+- Maker: Utagawa Sadahide (died 1879)
+- Library: [catalogue](https://www.loc.gov/item/gm71005089/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7962:g7962h:ct001480/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: Edo : Harimaya Katsugorō, Kaei 7 [1854]
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: 嘉永七年甲寅四月 (1854); 癸丑初冬 (1853); 嘉永六年 (1853); margins cropped
+- Clue 1: Sakhalin and the Kuril Islands are drawn as part of Japan. Japan and Russia agreed on a border here for the first time in 1855. [source](https://en.wikipedia.org/wiki/Treaty_of_Shimoda)
+- Clue 2: The title calls the northern island Ezo. It was renamed Hokkaido in 1869. [source](https://en.wikipedia.org/wiki/Hokkaido)
+- Checked: 2027-01-01, second check still to do
+
+## 1855: The theatre of war between Turks and Russians, by Auguste-Henri Dufour
+
+- Maker: Auguste-Henri Dufour (died 1865)
+- Library: [catalogue](https://www.loc.gov/item/2021668540/), [scan](https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:82:0:wdl_11820:KKR-26/full/full/0/default.jpg)
+- Date in the catalogue: Paris : Gustava Barba, 1855.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: World Digital Library, National and University Library "St Kliment Ohridski" -- Skopje
+- Hidden on the sheet: margins cropped
+- Clue 1: The title speaks of the war between the Turks and the Russians. The Crimean War lasted from 1853 to 1856. [source](https://en.wikipedia.org/wiki/Crimean_War)
+- Clue 2: Greece ends south of Thessaly. It got Thessaly in 1881. [source](https://en.wikipedia.org/wiki/Convention_of_Constantinople_(1881))
+- Checked: 2027-01-01, second check still to do
+
+## 1858: Tehran, by the pupils of the Dar ul-Funun
+
+- Maker: Pupils of the Dar ul-Funun school
+- Library: [catalogue](https://www.loc.gov/item/2025370636/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7624:g7624t:ct012132/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: Tehran : [publisher not identified], 1275 [1858]
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: ۱۲۷۵ (1858); margins cropped
+- Clue 1: The city still lies inside its old walls. They were torn down around 1870. [source](https://en.wikipedia.org/wiki/Tehran)
+- Clue 2: The shah's citadel fills the north of the city. Naser al-Din Shah lived here from 1848 to 1896. [source](https://en.wikipedia.org/wiki/Naser_al-Din_Shah_Qajar)
+- Checked: 2027-01-01, second check still to do
+
+## 1863: Mexico, by Antonio García Cubas
+
+- Maker: Antonio García Cubas (died 1912)
+- Library: [catalogue](https://www.loc.gov/item/map61000230/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd4:g4410:g4410:ct001896/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: México : [Publisher not identified], 1863.
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: 1863; margins cropped
+- Clue 1: The title calls Mexico a republic. French troops set up an emperor here in 1864. [source](https://en.wikipedia.org/wiki/Second_Mexican_Empire)
+- Clue 2: The border with the United States includes the last piece that Mexico sold, in 1853. [source](https://en.wikipedia.org/wiki/Gadsden_Purchase)
+- Checked: 2027-01-01, second check still to do
+
 ## 1864: Roads and railways of Europe, by Andriveau-Goujon
 
 - Maker: J. Andriveau-Goujon
@@ -636,7 +943,7 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Clue 1: The pope still rules Rome and the land around it. Italian troops took Rome in 1870. [source](https://en.wikipedia.org/wiki/Capture_of_Rome)
 - Clue 2: Hanover is a kingdom with its own colour. Prussia swallowed it in 1866. [source](https://en.wikipedia.org/wiki/Kingdom_of_Hanover)
 - Clue 3: Savoy, around Chambéry, belongs to France, which received it in 1860. [source](https://en.wikipedia.org/wiki/Treaty_of_Turin_(1860))
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1869: Persia, Turkey in Asia and Afghanistan, by S. Augustus Mitchell Jr.
 
@@ -646,9 +953,9 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Licence: public domain. "Absent any such restrictions, these materials are free to use and reuse."
 - Credit: Library of Congress, Geography and Map Division
 - Hidden on the sheet: margins cropped
-- Clue 1: No canal cuts the Isthmus of Suez. It opened in November 1869. [source](https://en.wikipedia.org/wiki/Suez_Canal)
+- Clue 1: The Suez Canal is drawn and named. It opened in November 1869. [source](https://en.wikipedia.org/wiki/Suez_Canal)
 - Clue 2: Bukhara lies in Independent Tartary. It came under Russian control between 1868 and 1873. [source](https://en.wikipedia.org/wiki/Emirate_of_Bukhara)
-- Checked: 2026-12-31, second check still to do
+- Checked: 2027-01-01, second check still to do
 
 ## 1870: War map of Europe as seen through French eyes, by Paul Hadol
 
@@ -662,6 +969,30 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Clue 2: Denmark has lost its legs in Holstein, which it gave up after the war of 1864. [source](https://en.wikipedia.org/wiki/Second_Schleswig_War)
 - Checked: 2026-12-31, second check still to do
 
+## 1876: The Hawaiian Islands, by William DeWitt Alexander
+
+- Maker: William DeWitt Alexander, drawn by H. Giles (died 1913)
+- Library: [catalogue](https://www.loc.gov/item/2003627047/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd438:g4380:g4380:ct001051/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: [S.l.], 1876.
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: 1876; 1876 (1876)
+- Clue 1: The map comes from the Hawaiian Government Survey under W. D. Alexander. He became its head in 1871. [source](https://en.wikipedia.org/wiki/William_DeWitt_Alexander)
+- Clue 2: Hawaii is still a kingdom with its own government. The queen was overthrown in 1893. [source](https://en.wikipedia.org/wiki/Overthrow_of_the_Hawaiian_Kingdom)
+- Checked: 2027-01-01, second check still to do
+
+## 1879: Afghanistan, by Jackson and Wyndham
+
+- Maker: Captains Jackson and Wyndham
+- Library: [catalogue](https://www.loc.gov/item/2004629229/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7630:g7630:ct001158/full/full/0/default.jpg)
+- Date in the catalogue: New York : Jackson & Wyndham, 1879.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: 1879; in the year 1878; 1878, (1878)
+- Clue 1: The list names the British commanders, among them General Roberts. Their war in Afghanistan lasted from 1878 to 1880. [source](https://en.wikipedia.org/wiki/Second_Anglo-Afghan_War)
+- Clue 2: Merv and the desert around it are still free. Russia took the town in 1884. [source](https://en.wikipedia.org/wiki/Merv)
+- Checked: 2027-01-01, second check still to do
+
 ## 1884: Equatorial Africa, by the Institut national de géographie in Brussels
 
 - Maker: Institut national de géographie, Brussels
@@ -673,6 +1004,18 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Clue 1: Drawn for the International Association of the Congo, which became the Congo Free State in 1885. [source](https://en.wikipedia.org/wiki/Congo_Free_State)
 - Clue 2: Léopoldville is on the map. Stanley founded it in 1881. [source](https://en.wikipedia.org/wiki/Kinshasa)
 - Checked: 2026-12-31, second check still to do
+
+## 1884: Shanghai, by Xu Yucang
+
+- Maker: Xu Yucang
+- Library: [catalogue](https://www.loc.gov/item/gm71005225/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7824:g7824s:ct000648/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: Shanghai : Dian shi zhai, Qing Guangxu 10 nian jin shen [1884]
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: 光緒十年甲申 (1884); 乙亥 (1875); margins cropped
+- Clue 1: The old city still has its wall. It was torn down in 1912. [source](https://en.wikipedia.org/wiki/Old_City_of_Shanghai)
+- Clue 2: The red area is the French concession, as the note beside it says. France got it in 1849. [source](https://en.wikipedia.org/wiki/Shanghai_French_Concession)
+- Checked: 2027-01-01, second check still to do
 
 ## 1885: Afghanistan between the British and Russian empires, by G.W. & C.B. Colton
 
@@ -698,6 +1041,18 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Clue 1: The title counts 23 provinces of the Great Qing. Taiwan was a province only from 1887 to 1895. [source](https://en.wikipedia.org/wiki/Fujian-Taiwan_Province)
 - Clue 2: Korea is called Joseon. It became an empire with a new name in 1897. [source](https://en.wikipedia.org/wiki/Korean_Empire)
 - Checked: 2026-12-31, second check still to do
+
+## 1899: South Africa, by George H. Walker
+
+- Maker: George H. Walker and Company
+- Library: [catalogue](https://www.loc.gov/item/2009582410/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8500:g8500:ct003079/full/full/0/default.jpg)
+- Date in the catalogue: Boston : Geo. H. Walker & Co., 1899.
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: Copyright 1899; margins cropped
+- Clue 1: The South African Republic is independent. Britain defeated it in the war of 1899 to 1902. [source](https://en.wikipedia.org/wiki/South_African_Republic)
+- Clue 2: The land in the west is German. Germany took it in 1884. [source](https://en.wikipedia.org/wiki/German_South_West_Africa)
+- Checked: 2027-01-01, second check still to do
 
 ## 1899: Provinces of the Ottoman Empire, by R. Huber
 
@@ -737,6 +1092,18 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Clue 3: Tutuila in Samoa flies the American flag, raised there in 1900. [source](https://en.wikipedia.org/wiki/Tutuila)
 - Checked: 2026-12-31, second check still to do
 
+## 1902: Persia and Afghanistan, from the Century Atlas
+
+- Maker: The Century Company
+- Library: [catalogue](https://www.loc.gov/item/2004629036/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7620:g7620:ct001155/full/full/0/default.jpg)
+- Date in the catalogue: [S.l.] : The Century Co., 1902.
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: library stamp 1902; 1897 (1897); 1902, (1902); margins cropped
+- Clue 1: A railway passes through Merv. The Russians built it there in 1886. [source](https://en.wikipedia.org/wiki/Trans-Caspian_railway)
+- Clue 2: Persia is still one country without foreign zones. Britain and Russia divided it between them in 1907. [source](https://en.wikipedia.org/wiki/Anglo-Russian_Convention)
+- Checked: 2027-01-01, second check still to do
+
 ## 1908: The Philippine Islands, by Caspar W. Hodgson
 
 - Maker: Caspar W. Hodgson
@@ -750,6 +1117,30 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Clue 3: The sea border is labelled Paris Treaty Line, after the treaty of 1898. [source](https://en.wikipedia.org/wiki/Treaty_of_Paris_(1898))
 - Checked: 2026-12-31, second check still to do
 
+## 1909: Africa by treaty, by the British Foreign Office
+
+- Maker: Drawn by R. W. Brant for the British Foreign Office
+- Library: [catalogue](https://www.loc.gov/item/99446110/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd8m:g8200m:g8200m:gct00004:ca000001/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: London : Printed for H. M. Stationery off., by Harrison and sons, 1909.
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: 1996 (1996); margins cropped
+- Clue 1: The key says Belgian Congo. Belgium took it over from its king in 1908. [source](https://en.wikipedia.org/wiki/Belgian_Congo)
+- Clue 2: Orange lines mark the German colonies. Germany lost them in the First World War. [source](https://en.wikipedia.org/wiki/German_colonial_empire)
+- Checked: 2027-01-01, second check still to do
+
+## 1912: Tianjin with its foreign districts
+
+- Maker: Zhongdong lithographic works, Tianjin
+- Library: [catalogue](https://www.loc.gov/item/2003626668/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7824:g7824t:ct003615/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: Tianjin, China : Chung-Tung Litho Works, 1912.
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: handwritten Jan 1915; 宣統元年 (1909); 1912. (1912); margins cropped
+- Clue 1: One district by the river belongs to Germany. China took it back in 1917. [source](https://en.wikipedia.org/wiki/Foreign_concessions_in_Tianjin)
+- Clue 2: Wide straight streets run around the old city, where its wall used to be. Foreign troops had stormed it in July 1900. [source](https://en.wikipedia.org/wiki/Battle_of_Tientsin)
+- Checked: 2027-01-01, second check still to do
+
 ## 1917 to 1918: What Germany was said to want, a map by the National Security League
 
 - Maker: National Security League
@@ -762,3 +1153,75 @@ Generated from the records in `content/maps`. Do not edit by hand. 62 maps.
 - Clue 2: South Africa is a union, formed in 1910. [source](https://en.wikipedia.org/wiki/Union_of_South_Africa)
 - Clue 3: An American appeal against Germany in the middle of a war. The United States joined the First World War in April 1917. [source](https://en.wikipedia.org/wiki/American_entry_into_World_War_I)
 - Checked: 2026-12-31, second check still to do
+
+## 1920: Cairo, by the Survey of Egypt
+
+- Maker: Survey of Egypt
+- Library: [catalogue](https://www.loc.gov/item/2009580102/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8304:g8304c:ct002478/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: [Cairo] : Survey of Egypt, 1920.
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: margins cropped
+- Clue 1: Barracks of the British army stand by the Nile. Egypt was a British protectorate from 1914 to 1922. [source](https://en.wikipedia.org/wiki/Sultanate_of_Egypt)
+- Clue 2: A bridge leads from the city to the island. It was built from 1869 to 1871 and replaced by a new one in 1931. [source](https://en.wikipedia.org/wiki/Qasr_El_Nil_Bridge)
+- Checked: 2027-01-01, second check still to do
+
+## 1920: The border between Turkey and Armenia, by Woodrow Wilson
+
+- Maker: United States Geological Survey, for President Woodrow Wilson
+- Library: [catalogue](https://www.loc.gov/item/80695244/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7431:g7431f:ct000197/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: [Washington? D.C. : s.n.], 1920.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: pencilled 1919; 1919 (1919); margins cropped
+- Clue 1: The title says that President Woodrow Wilson fixed this border. He did so in November 1920, but it never came true. [source](https://en.wikipedia.org/wiki/Wilsonian_Armenia)
+- Clue 2: Syria and Mesopotamia are no longer part of Turkey. The Treaty of Sèvres of 1920 took them away. [source](https://en.wikipedia.org/wiki/Treaty_of_S%C3%A8vres)
+- Checked: 2027-01-01, second check still to do
+
+## 1922: Soviet Russia, by the United States Army
+
+- Maker: United States Army
+- Library: [catalogue](https://www.loc.gov/item/2017586294/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7001:g7001f:ct007695/full/full/0/default.jpg)
+- Date in the catalogue: [Washington, D.C.?] : Reproduced by Military Intelligence Division, General Staff, U.S. Army, [1922]; © 1922
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: 1922; received stamp 1922; stamp 1958; margins cropped
+- Clue 1: The title says Russian Socialist Federated Soviet Republic. The Soviet Union was founded in December 1922. [source](https://en.wikipedia.org/wiki/Soviet_Union)
+- Clue 2: Poland is a neighbour of Soviet Russia. The border between them was fixed at Riga in 1921. [source](https://en.wikipedia.org/wiki/Peace_of_Riga)
+- Checked: 2027-01-01, second check still to do
+
+## 1927: Turkey, the mother country
+
+- Maker: Kitaphane-yi Sudi, Istanbul
+- Library: [catalogue](https://www.loc.gov/item/2010593205/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7431:g7431f:ct003172/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: İstanbul : Kitaphane-yi Sûdî., 1927.
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: ١٩٢٧ (1927); margins cropped
+- Clue 1: The portrait shows Mustafa Kemal, later called Atatürk. He was president of Turkey from 1923 to 1938. [source](https://en.wikipedia.org/wiki/Mustafa_Kemal_Atat%C3%BCrk)
+- Clue 2: The words are written in Arabic letters. Turkey changed to Latin letters in 1928. [source](https://en.wikipedia.org/wiki/Turkish_alphabet)
+- Checked: 2027-01-01, second check still to do
+
+## 1930: The Soviet Far East and Manchuria
+
+- Maker: Transreklama, Moscow
+- Library: [catalogue](https://www.loc.gov/item/2018693937/), [scan](https://tile.loc.gov/image-services/iiif/public:gdc:2018693937:nmap065/full/full/0/default.jpg)
+- Date in the catalogue: Moscow, Russia : Izdanie Goskontory Moskva: "Transreklama" NKPS, Napechatano Krasnodar: tipo-litografii︠a︡ "Sevkavpoligraftresta"., 1930.
+- Licence: public domain. "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: Moscow 1930; margins cropped
+- Clue 1: The large portrait shows Vasily Blyukher. He commanded the Soviet army in the Far East from 1929 to 1938. [source](https://en.wikipedia.org/wiki/Vasily_Blyukher)
+- Clue 2: This railway through Manchuria belonged to China and the Soviet Union together. They fought over it in 1929. [source](https://en.wikipedia.org/wiki/Sino-Soviet_conflict_(1929))
+- Checked: 2027-01-01, second check still to do
+
+## 1930: Beiping, by Wenya press
+
+- Maker: Wenya press, Beiping
+- Library: [catalogue](https://www.loc.gov/item/2006458554/), [scan](https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7824:g7824b:ct001947/full/!7000,7000/0/default.jpg)
+- Date in the catalogue: [Beijing] : Beiping wen ya she fa xing, Minguo 19 [1930]
+- Licence: public domain. "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise."
+- Credit: Library of Congress, Geography and Map Division
+- Hidden on the sheet: 中華民國十九年 (1930); 1959 (1959); margins cropped
+- Clue 1: The large characters say Beiping. Beijing had this name from 1928 to 1949. [source](https://en.wikipedia.org/wiki/Names_of_Beijing)
+- Clue 2: The old palace is open as a museum. The last emperor had to leave it in 1924. [source](https://en.wikipedia.org/wiki/Palace_Museum)
+- Checked: 2027-01-01, second check still to do

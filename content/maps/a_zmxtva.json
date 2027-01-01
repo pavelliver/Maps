@@ -1,0 +1,66 @@
+{
+  "id": "a_zmxtva",
+  "kind": "antique",
+  "part": "europe",
+  "region": "europe",
+  "title": "Napoleon's march to Moscow, for Robert Ker Porter",
+  "firstYear": 1813,
+  "lastYear": 1813,
+  "difficulty": 1,
+  "maker": {
+    "name": "Edward Orme, for Robert Ker Porter",
+    "died": 1848,
+    "from": "Europe"
+  },
+  "scan": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7011:g7011s:fi000087a/full/full/0/default.jpg",
+    "sha256": "27e13fa7091fdf832acbe0e429c86556e1556151a929baba8292ed78b924f6d2",
+    "width": 5733,
+    "height": 5204,
+    "crop": {
+      "x": 130,
+      "y": 60,
+      "w": 5450,
+      "h": 4980
+    },
+    "patches": [
+      {
+        "x": 5235,
+        "y": 4823,
+        "w": 106,
+        "h": 66,
+        "says": "1916 (1916)"
+      }
+    ],
+    "searched": "Whole sheet by text recognition, margins at double size, title, imprint, notes and stamps by eye"
+  },
+  "files": {
+    "map": "lukrlqvlhtox",
+    "reveal": "nrhrayjgwrna"
+  },
+  "clues": [
+    {
+      "text": "The marches of Napoleon's army are drawn all the way to Moscow. He entered the city in 1812.",
+      "x": 5045,
+      "y": 2394,
+      "source": "https://en.wikipedia.org/wiki/French_occupation_of_Moscow"
+    },
+    {
+      "text": "The title names Robert Ker Porter. His book about the campaign in Russia came out in 1813.",
+      "x": 717,
+      "y": 1093,
+      "source": "https://en.wikipedia.org/wiki/Robert_Ker_Porter"
+    }
+  ],
+  "windowEvidence": {
+    "catalogueLink": "https://www.loc.gov/item/2015591084/",
+    "says": "Paternoster Row [London] : Published ... by Longman, Hurst, Rees, Orme & Browne, June 4th 1813."
+  },
+  "credit": "Library of Congress, Geography and Map Division",
+  "licence": "public domain",
+  "rights": "The content of the Library of Congress Geography and Map Division digitized collections is free to use and reuse unless a Rights Advisory statement is present that indicates otherwise.",
+  "checked": {
+    "date": "2027-01-01",
+    "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
+  }
+}

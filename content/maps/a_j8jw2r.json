@@ -41,8 +41,8 @@
     },
     {
       "text": "North Holland is full of lakes. The largest, the Beemster, was pumped dry in 1612.",
-      "x": 5325,
-      "y": 2355,
+      "x": 4915,
+      "y": 2432,
       "source": "https://en.wikipedia.org/wiki/Beemster"
     }
   ],
@@ -54,7 +54,7 @@
   "licence": "public domain",
   "rights": "The Library of Congress is unaware of any copyright or other restrictions in the World Digital Library Collection. Absent any such restrictions, these materials are free to use and reuse.",
   "checked": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "result": "Date, rights, covers and clues checked against the catalogue, the sheet and the linked sources"
   }
 }
