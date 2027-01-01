@@ -4,7 +4,7 @@ import { writePoints } from '../../../rules/points.ts';
 import { setSound, silence, sound, useSound, wakeSound } from '../sound.ts';
 import { T } from '../text.ts';
 import { isYear, Keys, Typed } from '../ui/Keys.tsx';
-import { MapView, type MapHandle, type Mark, type Source } from '../ui/MapView.tsx';
+import { firstPicture, MapView, type MapHandle, type Mark, type Source } from '../ui/MapView.tsx';
 import { REVEAL, Ruler, pinOrder } from '../ui/Ruler.tsx';
 import { Leave } from '../home/Leave.tsx';
 import { Burst } from './Burst.tsx';
@@ -97,4 +97,4 @@ function Count({ to, now }: { to: number; now: boolean }) {
 }
 const loaded = new Set<string>();
 /** The next map starts loading while the clues are read. */
-function preload(s: Source): void { const first = typeof s === 'string' ? s.replace(/\.dzi$/, '.webp') : s.url; if (loaded.has(first)) return; loaded.add(first); new Image().src = first; if (typeof s === 'string') void fetch(s).catch(() => {}); }
+function preload(s: Source): void { const first = firstPicture(s); if (loaded.has(first)) return; loaded.add(first); new Image().src = first; if (typeof s === 'string') void fetch(s).catch(() => {}); }

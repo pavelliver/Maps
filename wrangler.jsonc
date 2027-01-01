@@ -1,11 +1,13 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "year-of-the-map",
+  // The address is <name>.<name of the account>.workers.dev.
+  "name": "play",
   "main": "server/worker.ts",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "dist/site", "binding": "ASSETS", "run_worker_first": ["/api/*"], "not_found_handling": "single-page-application" },
+  "workers_dev": true,
+  "preview_urls": false,
   "durable_objects": { "bindings": [{ "name": "ROOM", "class_name": "Room" }] },
-  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Room"] }]
-  // The maps are static files in dist/site/m: free and not counted as requests. The limit is 20,000 files, about 100 maps.
-  // For more maps (Task 10): an R2 bucket bound as MAPS that holds out/maps, and "/m/*" added to run_worker_first.
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Room"] }],
+  // Pictures of the maps and the built game. Free up to 1 GB and 1,000 new files a day: about 200 maps. Beyond that: R2.
+  "kv_namespaces": [{ "binding": "FILES", "id": "3aad07c6b82f4d418c36625d8bf85c97" }]
 }

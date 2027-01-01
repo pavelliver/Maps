@@ -2,13 +2,14 @@ import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
+import { FIRST_LEVEL, PIECE } from '../../rules/pieces.ts';
 import type { MapRecord, Patch } from './records.ts';
 import { CACHE, sources } from './sources.ts';
 
 const AGENT = 'YearOfTheMapWorkshop/0.1 (historical map research; low volume)';
 export const MIN_LONG_SIDE = 4000;
-/** Larger scans are reduced to this. With quality 50 the smallest lettering stays sharp and 1,000 maps fit into 10 GB. */
-const MAX_LONG_SIDE = 7000, QUALITY = 50;
+/** Larger scans are reduced to this. With quality 50 the smallest lettering stays sharp and 1,000 maps fit into 10 GB. Three pieces of 2048 points side by side: few files, and a phone can still draw each one. */
+const MAX_LONG_SIDE = 3 * PIECE, QUALITY = 50;
 
 export async function fetchScan(url: string, sha256?: string): Promise<{ path: string; sha256: string }> {
   const dir = new URL('scans/', CACHE); mkdirSync(dir, { recursive: true });
@@ -45,8 +46,10 @@ export async function cutScan(m: MapRecord, path: string, out: string): Promise<
   mkdirSync(out, { recursive: true });
   const at = `${out}/${m.files.map}`;
   rmSync(`${at}_files`, { recursive: true, force: true });
-  await sharp(covered, { ...raw, limitInputPixels: false }).resize({ width: MAX_LONG_SIDE, height: MAX_LONG_SIDE, fit: 'inside', withoutEnlargement: true }).webp({ quality: QUALITY }).tile({ size: 512, overlap: 1, layout: 'dz' }).toFile(at);
-  rmSync(`${at}_files/vips-properties.xml`, { force: true });
+  await sharp(covered, { ...raw, limitInputPixels: false }).resize({ width: MAX_LONG_SIDE, height: MAX_LONG_SIDE, fit: 'inside', withoutEnlargement: true }).webp({ quality: QUALITY }).tile({ size: PIECE, overlap: 1, layout: 'dz' }).toFile(at);
+  // The viewer works out everything from width and height, and starts at the first level that is larger than the small picture.
+  for (const f of ['vips-properties.xml', ...Array.from({ length: FIRST_LEVEL }, (_, l) => String(l))]) rmSync(`${at}_files/${f}`, { recursive: true, force: true });
+  rmSync(`${at}.dzi`, { force: true });
   // A small picture that is shown while the tiles arrive.
   await sharp(covered, { ...raw, limitInputPixels: false }).resize({ width: 900, height: 900, fit: 'inside' }).webp({ quality: 60 }).toFile(`${at}.webp`);
   await Promise.all(inside.map((p, i) => sharp(bare, { ...raw, limitInputPixels: false }).extract({ left: p.x, top: p.y, width: p.w, height: p.h }).webp({ quality: 86 }).toFile(`${out}/${m.files.reveal}-${i}.webp`)));

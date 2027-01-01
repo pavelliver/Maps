@@ -4,6 +4,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import sharp from 'sharp';
+import { pieces } from '../rules/pieces.ts';
 import type { MapRecord } from '../workshop/lib/records.ts';
 import { coveredScan, cutScan } from '../workshop/lib/scan.ts';
 import { fetchSources } from '../workshop/lib/sources.ts';
@@ -19,12 +20,15 @@ test('a printed year is covered in every zoom level, kept apart for the reveal, 
   await cutScan(m, input, join(dir, 'out'));
   const files = readdirSync(join(dir, 'out'), { recursive: true }).map(String);
   assert.ok(files.includes('qwerty-0.webp') && !files.some((f) => /1639|properties/.test(f)));
-  for (const f of files.filter((x) => /\.(webp|dzi)$/.test(x))) {
+  for (const f of files.filter((x) => /\.webp$/.test(x))) {
     const b = readFileSync(join(dir, 'out', f)); assert.ok(!b.includes('1639') && !b.includes('Exif'), f);
   }
-  const levels = files.filter((f) => /_files\/\d+$/.test(f)).map((f) => Number(f.split('/').pop())), top = Math.max(...levels);
-  const t = await sharp(join(dir, 'out', `abcxyz_files/${top}/3_1.webp`)).stats();
-  assert.ok(t.channels[0].mean > 215, 'the black block still shows');
+  // Exactly the files that the viewer will ask for.
+  assert.deepEqual(files.filter((f) => f.startsWith('abcxyz') && f.endsWith('.webp')).sort(), pieces({ key: 'abcxyz', w: 4200, h: 1500 }).sort());
+  for (const [level, scale] of [[13, 1], [12, 2], [11, 4]]) { // the block lies at 2000 to 2300 across, which the edge between two pieces at 2048 cuts
+    const t = await sharp(join(dir, 'out', `abcxyz_files/${level}/0_0.webp`)).extract({ left: 2005 / scale | 0, top: 705 / scale | 0, width: 40 / scale | 0, height: 80 / scale | 0 }).stats();
+    assert.ok(t.channels[0].mean > 120, `the black block still shows at level ${level}`);
+  }
   const under = await sharp(join(dir, 'out', 'qwerty-0.webp')).stats();
   assert.ok(under.channels[0].mean < 60, 'the reveal does not show the original');
 });

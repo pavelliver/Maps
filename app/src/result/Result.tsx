@@ -10,8 +10,7 @@ import { MapView, type MapHandle, type Source } from '../ui/MapView.tsx';
 import { Points } from './Points.tsx';
 import './result.css';
 
-const small = (p: Picture) => `/m/${p.key}_files/9/0_0.webp`;
-export function Result({ view, online, say, onHome, thumb = small, source = (p) => `/m/${p.key}.dzi` }: { view: View; online: boolean; say: (s: Say) => void; onHome: () => void; thumb?: (p: Picture) => string; source?: (p: Picture) => Source }) {
+export function Result({ view, online, say, onHome, thumb, source }: { view: View; online: boolean; say: (s: Say) => void; onHome: () => void; thumb: (p: Picture) => string; source: (p: Picture) => Source }) {
   const game = view.game!, me = view.players.find((p) => p.id === view.you)!, host = view.players.find((p) => p.host) ?? me, mine = game.map((g) => g.guesses.find((x) => x.id === view.you)!), points = mine.map((g) => g.points);
   const [before] = useState(() => get('best')), fresh = view.alone && (!before || me.total < before.total), won = !view.alone && me.place === 1, shared = view.players.filter((p) => p.place === me.place).length > 1;
   const [open, setOpen] = useState<number | null>(null), head = useRef<HTMLHeadingElement>(null);

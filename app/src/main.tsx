@@ -9,6 +9,6 @@ const server: Service = {
   enter: (code, _alone, hello) => new Live(code, hello),
   code: () => /^\/([a-z]{4})$/i.exec(location.pathname)?.[1].toUpperCase() ?? null,
   address: (code) => { const p = code ? `/${code}` : '/'; if (location.pathname !== p) history.pushState(null, '', p); },
-  link: (code) => `${location.origin}/${code}`, source: (p) => `/m/${p.key}.dzi`, thumb: (p) => `/m/${p.key}_files/9/0_0.webp`,
+  link: (code) => `${location.origin}/${code}`, source: (p) => ({ at: '/m', key: p.key, w: p.w, h: p.h }), thumb: (p) => `/m/${p.key}.webp`,
 };
 createRoot(document.getElementById('app')!).render(<App on={server} />);

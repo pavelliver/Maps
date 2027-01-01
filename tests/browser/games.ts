@@ -10,7 +10,7 @@ const { url, stop } = await startServer(), b = await chromium.launch(), t0 = Dat
 type P = any; let bad = 0; const check = (ok: boolean, what: string) => { if (!ok) { bad++; console.log('  WRONG:', what); } };
 async function phone(name: string, o: object = {}) {
   const c = await b.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, ...o }), p: P = await c.newPage(); p.setDefaultTimeout(20_000); p.errs = []; p.lost = new Set(); p.keys = new Set(); p.who = name;
-  p.on('console', (m: P) => { if (m.type() === 'error' && !/ERR_INTERNET_DISCONNECTED|WebSocket connection|ERR_FAILED|^Tile |Unable to open/.test(m.text())) p.errs.push(m.text().slice(0, 200)); }); p.on('pageerror', (e: Error) => p.errs.push(e.message)); p.on('response', (x: P) => { if (x.url().includes('/m/')) { if (x.ok()) p.lost.delete(x.url()); else p.lost.add(x.url()); } }); p.on('request', (r: P) => { const m = /\/m\/([a-z]{12})\.dzi/.exec(r.url()); if (m) p.last = m[1]; });
+  p.on('console', (m: P) => { if (m.type() === 'error' && !/ERR_INTERNET_DISCONNECTED|WebSocket connection|ERR_FAILED|^Tile |Unable to open/.test(m.text())) p.errs.push(m.text().slice(0, 200)); }); p.on('pageerror', (e: Error) => p.errs.push(e.message)); p.on('response', (x: P) => { if (x.url().includes('/m/')) { if (x.ok()) p.lost.delete(x.url()); else p.lost.add(x.url()); } }); p.on('request', (r: P) => { const m = /\/m\/([a-z]{12})_files\/11/.exec(r.url()); if (m) p.last = m[1]; });
   return p;
 }
 const shot = (p: P, n: string) => p.screenshot({ path: `out/play/${n}.png` });
@@ -23,9 +23,9 @@ const arrived = (p: P) => check(!p.lost.size, `${p.who}: pictures that never arr
 /** The line is cut for four seconds just as the first map starts to load. Afterwards the map must be there, sharp, by itself. */
 async function signal() {
   const p = await phone('Cut'); let cut = true; const sharp = new Set<string>(); await p.route('**/m/**', (r: P) => (cut ? r.abort('internetdisconnected') : r.continue()));
-  p.on('response', (r: P) => { const m = /_files\/(1\d)\//.exec(r.url()); if (m && r.ok()) sharp.add(r.url()); });
+  p.on('response', (r: P) => { const m = /_files\/(1[23])\//.exec(r.url()); if (m && r.ok()) sharp.add(r.url()); });
   await p.goto(url); await p.getByRole('button', { name: 'Play alone' }).tap(); await round(p, 1); await p.waitForTimeout(4000); cut = false;
-  const back = await p.waitForSelector('.scan.open', { timeout: 15_000 }).then(() => true, () => false); for (let i = 0; i < 3; i++) { await p.getByRole('button', { name: 'Zoom in' }).tap(); await p.waitForTimeout(500); } for (let i = 0; i < 40 && sharp.size < 2; i++) await p.waitForTimeout(200); await shot(p, 'cut'); check(back, 'the map did not come back after a short loss of signal'); check(sharp.size > 1, `only ${sharp.size} sharp pictures after the loss of signal`);
+  const back = await p.waitForSelector('.scan.open', { timeout: 15_000 }).then(() => true, () => false); for (let i = 0; i < 3; i++) { await p.getByRole('button', { name: 'Zoom in' }).tap(); await p.waitForTimeout(500); } for (let i = 0; i < 40 && !sharp.size; i++) await p.waitForTimeout(200); await shot(p, 'cut'); check(back, 'the map did not come back after a short loss of signal'); check(sharp.size > 0, "no sharp picture after the loss of signal");
   console.log(sec(), 'line cut while a map loads:', back ? 'the map came back' : 'NO MAP', sharp.size, 'sharp pictures'); await p.context().close();
 }
 async function alone() {
@@ -34,7 +34,7 @@ async function alone() {
   let sum = 0; const keys = new Set<string>();
   for (let n = 1; n <= 10; n++) {
     await round(p, n); if (n === 4) { await p.reload(); await round(p, 4); }
-    await p.waitForSelector('.scan.open'); const key = await p.evaluate(() => performance.getEntriesByType('resource').map((r) => /\/m\/([a-z]{12})\.dzi/.exec(r.name)?.[1]).filter(Boolean)); const now = key.length > 1 ? p.last : key[0]; keys.add(now);
+    await p.waitForSelector('.scan.open'); const key = await p.evaluate(() => performance.getEntriesByType('resource').map((r) => /\/m\/([a-z]{12})_files\/11/.exec(r.name)?.[1]).filter(Boolean)); const now = key.length > 1 ? p.last : key[0]; keys.add(now);
     await type(p, n === 2 || n === 7 ? '1750' : '1800'); await skip(p); await p.waitForTimeout(120); const got = Number((await p.locator('.score b').first().innerText()).replace('−', '-').replace('+', '')); sum += got; await p.locator('.score .btn').tap();
   }
   await p.waitForSelector('.result'); await p.waitForTimeout(700); await shot(p, 'result_alone'); const total = Number((await p.locator('.result header .points > b').innerText()).replace('−', '-'));

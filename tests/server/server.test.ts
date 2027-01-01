@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { after, before, test } from 'node:test';
 import type { GameMap } from '../../rules/room.ts';
+import { pieces } from '../../rules/pieces.ts';
 import { makeRoom, Phone, startServer } from './local.ts';
 
 const atlas = new Map((JSON.parse(readFileSync('out/server/atlas.json', 'utf8')) as GameMap[]).map((m) => [m.key, m]));
@@ -29,12 +30,10 @@ test('three phones play whole games, and no message or file gives an answer away
       const m = atlas.get(key)!, bad = secrets(key);
       if (g === 0) {
         // The files a phone loads now: names, headers and contents.
-        const top = Math.ceil(Math.log2(Math.max(m.w, m.h)));
-        for (const f of [`${key}.dzi`, `${key}.webp`, `${key}_files/8/0_0.webp`, `${key}_files/${top}/1_1.webp`]) {
+        for (const f of pieces({ key, w: m.w, h: m.h })) {
           const r = await fetch(`${url}/m/${f}`); assert.equal(r.status, 200, f); const body = Buffer.from(await r.arrayBuffer()).toString('latin1'), head = JSON.stringify([...r.headers]); files++;
           for (const b of bad.filter((x) => x.length > 4)) assert.ok(!body.includes(b) && !head.includes(b), `${f} gives away ${b}`);
           assert.ok(!/Exif|<x:xmpmeta|ImageDescription/.test(body), `${f} carries notes`); assert.ok(!/last-modified/i.test(head));
-          if (f.endsWith('.dzi')) for (const y of [m.firstYear, m.lastYear]) assert.ok(!body.replace(/(Width|Height)="\d+"/g, '').includes(String(y)));
         }
       }
       ps[0].say({ t: 'guess', round: n, year: m.firstYear }); await ps[1].until((v) => v.round!.n === n && v.players[0].guessed);

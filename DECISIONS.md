@@ -308,8 +308,14 @@ The guide has no entry on countdowns; that part is my own design.
 
 ## Online at Cloudflare with 62 maps (1 January 2027)
 
+Address: https://play.year-of-the-map.workers.dev
+
 | Choice | Why |
 |---|---|
-| The maps go up as static files with the game, not into picture storage (R2) | 62 maps are about 11,800 files; the free limit is 20,000. Requests for static files are free and are not counted, so a game costs only its room. Beyond about 100 maps R2 is needed |
-| `npm run release` checks the records, builds and uploads | One command, and it stops if a picture file is missing |
-| A map counts as copied only when its stamp is written last | A copy made while a map was still being cut left 130 of its 213 picture files out. The browser test found it |
+| Pictures and the built game lie in Workers KV, and the server hands them out | Free up to 1 GB, 1,000 new files and 100,000 reads a day, no payment card. Static files with the Worker were the first plan, but their upload signs in with a pass of its own, which the key storage of the build machine replaces. R2 has to be switched on by hand in the dashboard first; it is needed beyond about 200 maps |
+| Pieces of 2048 points instead of 512, long side at most 6144 instead of 7000, no level below the small picture | 852 files instead of 12,000, and 2 to 12 requests for a map instead of dozens. Small lettering was compared on an emulated iPhone and stays sharp |
+| No description file (.dzi): the viewer works it out from width and height | One request less before the map shows |
+| A piece that failed is asked for again after a second | A phone that lost its signal for four seconds got no map for the whole round |
+| A phone that is silent for 24 seconds is away | A locked phone does not say goodbye. Without a time limit everyone would have waited for it. Found by running the tests against the live server |
+| `GAME_URL=https://… NODE_USE_ENV_PROXY=1` runs the same tests against the live server | The internet behaves differently from this computer |
+| Neutral address | Nothing in it points to the owner |

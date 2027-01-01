@@ -11,7 +11,7 @@ Needs Node 22.18 or newer.
 | `npm run maps` | fetches the scans, covers printed years, cuts zoom levels, checks every record |
 | `npm run dev` | builds the game and starts it with its server on this computer (needs `npm run maps` first) |
 | `npm run preview` | a playable round without a server, in `dist/preview`. It contains the answers |
-| `npm run release` | checks the maps, builds the game and puts it online at Cloudflare. Needs a key in `CLOUDFLARE_API_TOKEN` |
+| `npm run release` | checks the maps, builds the game, sends new files and updates the game at Cloudflare. Needs `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` |
 | `npm run table` | the whole game as one page without a server, in `dist/table`, for claude.ai. It contains the answers |
 | `npm run sheet` | a page with every map, its year, clues and sources, in `dist/sheet` |
 | `npm run sources` | writes `SOURCES.md` from the records |
